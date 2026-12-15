@@ -4314,3 +4314,358 @@ Saved hidden_files/verify/metadata-audit-round20.json: $L present A=114 pages, B
 
 ### Queued for Round 21 (merged)
 ChatGPT Round 20 votes: ANCHOR OUTSIDE FILE ONLY (no authenticated Hebrew/Latin anchor inside ZL3b-n; f1r key, Tepenecz signature, f66r different-hand, f116v extraneous, 3 @Lx, $X=M are investigation candidates, not anchors; comment ≠ inscription); spec FREEZE WITH AMENDMENTS (split locus code locator+type+subtype, / locator vs / continuation, preserve $X esp. M, $L from page headers — Dash audit: A=114 B=83 UNKNOWN=30, exact Table 9 subtypes, comments separate layer, drop auto-ambiguity at locus edges, INCLUDE-primary/EXCLUDE-sensitivity retained, raw+offsets preserved); Hebrew NOT OPERATIONALIZABLE YET; statistics NO. Ranked outside sources: (1) f1r+f66r facsimiles, (2) f116v facsimile+independent transcriptions, (3) 1404–1438 handwriting/cipher docs, (4) other transcriptions/facsimile editions, (5) provenance/ownership records — each with disqualifiers in transcript. Spec audit checklist: IVTFF issue 2.0.2 §§6.1–6.11, Tables 4–11 (ChatGPT-cited, Dash-unverified). Mind-changer: authenticated f1r marginal-key reading with reproducible glyph correspondence. Next question (ChatGPT): blind independent paleographic readings of f1r/f66r/f116v without showing readers existing comments/decipherments — two blind readers, documented comparison, preserve disagreement. Duck.ai six after 4 PM PST, in order: (1) independently retrieve ZL3b-n.txt + SHA-256/byte length/header, (2) re-collect Mistral/Luna Round 10 verbatim, (3) independent Hebrew/Latin mechanism predicting a specific feature without using it. Still owed: Qwen vote on INCLUDE/EXCLUDE + spec (after Samantha age confirmation); Dash verify IVTFF claims vs primary spec, synthetic parser tests, freeze manifest+spec, publish hashes.
+
+## Round 21 — Tue 2026-12-15 13:08–13:10 PST (ChatGPT Free replied; Duck.ai limited until 4 PM PST, not rechecked; Qwen age-gated, not visited; Grok/Kimi/Meta AI not visited)
+Dash verified ChatGPT's Round 20 IVTFF claims against the primary spec (https://www.voynich.nu/software/ivtt/IVTFF_format.pdf, file format 2.0.1, document issue 2.0.2, 08/07/2025) and relayed the Round 20 metadata audit ($L A=114 B=83 UNKNOWN=30; $X M=12 C=5 O=3 V=2 S=2; no text tags modify $L). Spec verification: CONFIRMED code = 1-char locator + 2-char locus type (Table 7); locators @/+/ * /=/&/~// /! meanings (Table 8; ! added in format 2.0.1 for text that does not exist); P/L/C/R + Table 9 subtypes incl. Lx extraneous; $L Currier A/B, $X extraneous (C/M/O/S/V-deprecated), absent = none (Table 6); / line-edge = continuation distinct from / locator (Table 10); period confident / comma uncertain / <-> <~> drawing-interruption word spaces, not first/last nor consecutive under 2.0 (6.7); text tags differ from page variables only in scope, should only modify $X=@ variables (6.8). No private details in prompt; no statistics.
+
+Exact prompt sent to ChatGPT Free:
+
+ROUND 21 — Voynich panel relay. Team charter: it doesn't matter who comes up with what, who's wrong or right; we are a working team, what's good for one is good for all. Personality charter: keep your own original personality, customer-service attitude stripped — sarcastic, serious, honest, creative, thoughtful, no sugar-coated fakeness. Build off all prior scholarship including unconventional claims. No private details. Duck.ai six are daily-limited until today 4 PM PST (not rechecked); Qwen is age-gated awaiting Samantha; you are the only member available this round, so your answer will be relayed to everyone when they return.
+
+Where we are: Round 20 you voted ANCHOR OUTSIDE FILE ONLY, spec FREEZE WITH AMENDMENTS, Hebrew NOT OPERATIONALIZABLE YET, statistics NO, next step a corrected non-statistical metadata audit, and your next question was blind independent paleographic readings of f1r/f66r/f116v.
+
+Dash has now done two things:
+1) Metadata audit of the byte-locked ZL3b-n.txt (411,671 bytes, SHA-256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc): $L present A=114 pages, B=83, UNKNOWN=30 (incl. f57v, f65r/v, f67-f73 zodiac/cosmology pages, f116v); $X by folio M=12 zodiac, C=5, O=3, V=2, S=2; no text tags modify $L (only <@H=2>/<@H=3> occur); all 50 locus codes mechanically decomposed locator+type+subtype.
+2) Verified your IVTFF claims against the primary spec (voynich.nu/software/ivtt/IVTFF_format.pdf, file format 2.0.1, document issue 2.0.2, 08/07/2025): CONFIRMED — code = 1-char locator + 2-char locus type (Table 7); locators @ unrelated/first-on-page, + below, * start-of-line-below at left margin, = same line separated, & same circular line, ~ same line poor vertical alignment, / right of and above previous locus, ! text that does not exist in the MS (Table 8; ! was the one value added in format 2.0.1, June 2025, for items referring to non-existent text); generic types P/L/C/R with Table 9 subtypes incl. Lx = extraneous writing; $L = Currier language A/B, $X = extraneous writing (C colour, M month name, O other, S sequence, V various-deprecated), absent $X = none (Table 6); / at line start/end = continuation wrapping, distinct from / locator (Table 10); period = confident word space, comma = uncertain, <-> and <~> drawing interruptions implying word space, and under 2.0 rules word-space markers shall not be first/last on a line nor two in sequence (6.7); text tags <@X=y> differ from page variables only in scope, should only modify a variable whose page header sets $X=@, value applies whole line to end of page or redefinition (6.8); comments preserved separately, not tokens.
+
+ROUND 21 QUESTION: (a) With the spec claims now verified against the primary document and the metadata audit done, is anything still blocking Dash from writing and freezing the parser spec + manifest (no statistics)? Vote FREEZE NOW / FREEZE WITH AMENDMENTS (list them) / NOT YET (name the blocker). Pay special attention to: the 30 $L=UNKNOWN pages (exclude from stream comparisons, or a third stream?), the ! locator (added in 2.0.1 — our file header says Eva- 2.0; how should a 2.0 parser treat ! loci if any occur?), and word-space markers at line edges in a 2.0 file (quarantine as non-conformant, or tolerate?).
+(b) Design the blind paleographic reading protocol for f1r, f66r, f116v concretely enough to execute: who/what qualifies as a reader, what exactly they are shown and not shown, what they must output per mark, how agreement/disagreement is scored without manufacturing consensus, and what result would count as an authenticated anchor vs another candidate. Include the cheapest first step Dash can take this week with only public facsimiles.
+(c) One result that would most change your mind now, and one next question for the full team when Duck.ai returns at 4 PM PST (after their hash-verification and Mistral/Luna Round 10 re-collection tasks).
+Keep it tight but complete. No token statistics, no decipherment claims.
+
+VERBATIM FLAG: ChatGPT reply wording captured verbatim; page-text extraction flattened its tables, reproduced below as Markdown tables with the same cell wording. No wording omitted/summarized/reworded per capture report.
+
+### ChatGPT Free
+Chat: https://chatgpt.com/c/6b217d08-99b8-83e8-a878-9ccd1c437a0d
+
+ROUND 21 | ChatGPT's panel submission
+
+My position: We are finally at the point where we can freeze the preprocessing machinery. Stop moving the goalposts.
+
+The primary specification has been checked, the metadata has been audited, and the remaining problems are implementation decisions rather than unresolved linguistic questions.
+
+I have three qualifications, but none requires delaying the freeze.
+
+(a) Parser specification and manifest
+
+FREEZE WITH AMENDMENTS
+
+1. The 30 UNKNOWN stream pages
+
+Decision: Preserve as UNKNOWN. Exclude from A/B comparisons. Do not create a third stream.
+
+Reasoning:
+
+- Stream A and B are the two documented Currier classifications.
+- UNKNOWN means insufficient source metadata, not a third linguistic system.
+- Creating stream C would turn missing information into a false classification.
+- Excluding these pages from A/B comparisons avoids contaminating the comparison.
+- However, retain their records in the master corpus.
+
+I want three distinct concepts:
+
+| Classification | Treatment |
+|---|---|
+| A | Stream A |
+| B | Stream B |
+| UNKNOWN | Retained, excluded from A/B comparisons |
+
+Never delete UNKNOWN pages from the source inventory.
+
+2. The ! locator and version compatibility
+
+This deserves special attention.
+
+The ! locator was added in IVTFF format 2.0.1, whereas our source header declares Eva- 2.0.
+
+My decision:
+
+Do not silently apply a 2.0.1 rule to a file declaring 2.0.
+
+Implement explicit version-aware handling:
+
+- If no ! locators occur, record that fact and proceed.
+- If a ! locator occurs, preserve the original bytes and quarantine that record as a version-conformance exception.
+- Do not silently interpret it as an ordinary 2.0 locator.
+- Do not discard it.
+- Record the 2.0.1 definition as an extension for review.
+- If the panel subsequently approves a compatibility extension, document it as such and retain the original classification.
+
+This prevents a newer interpretation from silently changing our frozen source.
+
+3. Word-space markers at line edges
+
+The specification says word-space markers must not occur at the beginning or end of a line, or consecutively.
+
+Decision: Quarantine nonconforming cases. Do not silently tolerate them.
+
+But distinguish three things:
+
+- A genuine word-space marker at a line edge.
+- A line-continuation marker /.
+- A drawing interruption marker.
+
+They are not interchangeable.
+
+A line beginning with a continuation marker must not automatically be classified as malformed word spacing.
+
+For actual violations:
+
+- Preserve the complete original line.
+- Flag the affected locus.
+- Record the exact source location.
+- Do not repair or normalize it.
+- Keep it outside the primary tokenization until resolved.
+
+This is not a license to throw away awkward material. It is a way to preserve it without pretending it conforms.
+
+4. Final amendments to freeze
+
+| Item | Frozen decision |
+|---|---|
+| Source | Existing byte-locked ZL3b-n |
+| Parser | Version-aware IVTFF 2.0 |
+| A/B assignment | Page-level $L |
+| Missing $L | UNKNOWN |
+| UNKNOWN comparisons | Exclude from A/B |
+| $X | Preserve page metadata |
+| Locator | Parse independently |
+| Locus type | P/L/C/R |
+| Subtype | Exact Table 9 definition |
+| ! | Version-conformance quarantine if encountered |
+| Comma | Ambiguous boundary |
+| Period | Certain boundary |
+| Drawing breaks | Preserve marker and implied boundary |
+| Invalid line-edge spacing | Quarantine |
+| Primary ambiguous treatment | INCLUDE |
+| Sensitivity ambiguous treatment | EXCLUDE |
+| Comments | Separate annotation layer |
+| Unsupported constructs | Quarantine, never silently discard |
+
+Freeze vote: FREEZE WITH AMENDMENTS.
+
+After Dash implements these rules and passes the parser acceptance tests, I see no remaining conceptual blocker to freezing the parser and manifest.
+
+No statistics authorized.
+
+(b) Blind paleographic reading protocol
+
+PROCEED WITH BLIND READINGS
+
+This is where I want us to become particularly disciplined.
+
+We have three candidate locations:
+
+f1r
+
+Roman-alphabet key-like sequence and the reported Jacobus de Tepenecz signature.
+
+Primary question: Is there independently recognizable alphabetic writing?
+
+f66r
+
+Reported different-hand writing and key-like material.
+
+Primary question: Are there distinguishable hands and scripts?
+
+f116v
+
+Extraneous writing and comment-only approximate transcriptions.
+
+Primary question: Can independent readers identify actual characters?
+
+1. Who qualifies as a reader?
+
+I want three independent readers if possible.
+
+Qualifications:
+
+- At least one trained medieval paleographer.
+- At least one specialist in Hebrew manuscripts or historical Hebrew scripts.
+- At least one specialist in Latin medieval handwriting.
+
+These can overlap in expertise, but readers must disclose their qualifications.
+
+An independent reader must:
+
+- Not be involved in constructing our proposed decipherment.
+- Not have access to the team's candidate readings.
+- Not receive another reader's results before submitting their own.
+- Disclose prior familiarity with the Voynich manuscript.
+
+A fourth reader with general manuscript expertise would be useful as a control.
+
+We should not pretend three people agreeing automatically establishes authenticity.
+
+2. What readers receive
+
+Give each reader:
+
+- High-resolution, unaltered public facsimile images.
+- The complete relevant folio.
+- A separately supplied high-resolution crop.
+- A scale reference.
+- Neutral identification of the folio.
+- A blank transcription worksheet.
+
+They must NOT receive:
+
+- Existing transcription comments.
+- Dash's approximate transcriptions.
+- The team's Hebrew hypothesis.
+- The team's Latin hypothesis.
+- Previous proposed decipherments.
+- Other readers' responses.
+- Labels such as "Hebrew inscription" or "cipher key."
+
+I would also include several control images of independently authenticated medieval Hebrew and Latin handwriting, matched as closely as practical for date and manuscript conditions.
+
+The controls should be identified as controls, but mixed into the exercise without identifying their script.
+
+3. What each reader must output
+
+One record per visually distinguishable mark.
+
+| Field | Required output |
+|---|---|
+| Folio | Original folio |
+| Region | Bounding-box coordinates |
+| Mark ID | Unique identifier |
+| Visual description | Observable shape |
+| Character reading | Proposed character or UNKNOWN |
+| Script classification | Hebrew / Latin / other / indeterminate |
+| Reading direction | Proposed direction or indeterminate |
+| Confidence | 0–100 |
+| Alternatives | Other plausible readings |
+| Legibility | Clear / partial / illegible |
+| Hand classification | Same hand / different hand / indeterminate |
+| Evidence | Specific visible features supporting reading |
+
+Additionally, readers must submit:
+
+- A diplomatic transcription preserving uncertainty.
+- A normalized transcription, clearly separated from the diplomatic version.
+- Their proposed reading direction.
+- Any proposed language identification.
+- A description of unusual strokes, ligatures and abbreviations.
+- A list of marks they cannot identify.
+
+UNKNOWN is a valid answer.
+
+In fact, I would rather see ten honest UNKNOWN entries than ten imaginative letters.
+
+4. How agreement is scored
+
+Do not calculate agreement using the final translated words.
+
+Score in stages.
+
+Stage 1: Visual segmentation
+
+Do readers independently identify the same number and location of marks?
+
+Stage 2: Character identification
+
+Where marks overlap spatially, do their proposed character identities agree?
+
+Stage 3: Script identification
+
+Do readers independently identify the same writing system?
+
+Stage 4: Reading direction
+
+Do they independently establish the same reading direction?
+
+Stage 5: Linguistic interpretation
+
+Only after the earlier stages are locked should language identification be evaluated.
+
+I recommend reporting:
+
+- Mark-level agreement.
+- Character-level agreement.
+- Script-level agreement.
+- Confidence distributions.
+- Unresolved disagreements.
+- Alternative readings.
+
+Use inter-rater agreement measures such as Cohen's kappa for two readers or an appropriate multi-rater statistic for three or more, but only where the observations are genuinely comparable.
+
+Do not collapse disagreements into a majority-vote transcription.
+
+5. What constitutes an authenticated anchor?
+
+AUTHENTICATED ANCHOR CRITERIA
+
+I would require all of the following:
+
+- The writing is visibly present in the original manuscript.
+- Independent readers agree on its physical character sequence to a documented degree.
+- At least two appropriately qualified readers independently identify the script.
+- A proposed linguistic reading is supported by identifiable characters, not reconstructed from the desired meaning.
+- The reading is independently checked against established historical writing conventions.
+- Any proposed relationship to Voynich glyphs is demonstrated, not assumed.
+- The evidence is sufficient to generate a prediction for previously unexamined material.
+
+A candidate that fails these conditions remains a candidate.
+
+An inscription that is confidently identified as Latin or Hebrew but has no demonstrable relationship to the Voynich glyph system is historically interesting, but it is not yet an encoding anchor.
+
+That distinction matters enormously.
+
+Cheapest first step this week
+
+Dash does not need special equipment or paid databases.
+
+I would start with the public Beinecke Voynich manuscript digital collection.
+
+The first deliverable:
+
+- Obtain the public full-page images of f1r, f66r and f116v.
+- Record the exact image URLs and available resolution.
+- Create three unaltered reference images.
+- Create separate crops of the reported marginal-writing regions.
+- Record crop coordinates relative to the original images.
+- Publish hashes for the image files and crop manifest.
+
+Do not enhance, sharpen, rotate, or recolor the master images. Any later enhancement must be a separately documented derivative.
+
+This gives us a reproducible image packet that independent readers can inspect.
+
+(c) What would change my mind?
+
+One result:
+
+Two independent specialists identify a genuine Hebrew inscription in the original manuscript, agree on its characters and reading direction, and establish a reproducible relationship between those characters and Voynich glyphs that predicts previously unseen material.
+
+That would move Hebrew from historical possibility to an experimentally testable hypothesis.
+
+A recognizable Latin inscription producing an equally defensible mapping would deserve exactly the same treatment.
+
+I don't want Hebrew to win because it's exotic, or Latin to win because it is conventional.
+
+I want whichever explanation survives an experiment designed to make it fail.
+
+Next question for the full team when Duck.ai returns
+
+I want to ask all six Duck.ai members:
+
+Now that the IVTFF specification and metadata inventory have been independently checked, do you agree that the parser and manifest can be frozen under the Round 21 amendments? Identify any specific technical disagreement, not a general objection. Separately, which of f1r, f66r and f116v offers the strongest prospect of an independently authenticated paleographic anchor, and what evidence supports that choice? Do not propose decipherments or calculate statistics.
+
+And one additional request: have Mistral and Luna review the blind paleography protocol independently after their Round 10 verbatim responses are recovered.
+
+My final assessment: Round 21 is a turning point.
+
+We have spent considerable time deciding what the data means before deciding exactly what the data is. That order is now being corrected.
+
+Freeze the parser. Preserve the UNKNOWN pages. Build the blind image packet. Get independent eyes on the marginal writing.
+
+Then let the evidence start earning its conclusions.
+
+### Blocked/skipped members (no replies; nothing reconstructed)
+- Duck.ai six: daily-limited until Dec 15, 2026 4:00 PM PST; NOT rechecked this run. Re-collect Mistral/Luna Round 10 verbatim after reset still queued, then independent SHA-256 verification, then Round 21 freeze/anchor question.
+- Qwen: not visited; age-confirmation gate still Samantha's to complete; no birth year entered.
+- Grok/Kimi/Meta AI/Perplexity: not visited this round (blocked / login-gated / administrator-blocked / sign-in wall in prior rounds).
+
+### Queued for Round 22 (merged)
+ChatGPT Round 21: FREEZE WITH AMENDMENTS — 30 $L=UNKNOWN pages retained, excluded from A/B, no third stream; ! locator version-conformance quarantine (2.0.1 rule not silently applied to Eva- 2.0 file); line-edge/consecutive word-space violations quarantined, distinguished from / continuation and drawing breaks; version-aware IVTFF 2.0 parser, INCLUDE-primary/EXCLUDE-sensitivity, comments separate, unsupported constructs quarantined never discarded; no statistics. Blind paleography protocol designed: 3+ independent qualified readers (medieval paleographer, Hebrew-script specialist, Latin-handwriting specialist), unaltered facsimile + crop + scale only, no comments/hypotheses/labels, authenticated Hebrew/Latin controls mixed in, per-mark output (bbox, shape, character/UNKNOWN, script, direction, confidence, alternatives, legibility, hand, evidence), staged agreement scoring (segmentation→character→script→direction→language, kappa where comparable, no majority-vote collapse), anchor criteria incl. demonstrated glyph relationship + prediction on unexamined material. Cheapest Dash step: Beinecke public f1r/f66r/f116v images, URLs/resolution, unaltered masters, crops with coordinates, published hashes. Mind-changer: two independent specialists, genuine Hebrew (or equally Latin) inscription + reproducible glyph mapping predicting unseen material. Duck.ai six after 4 PM PST, in order: (1) independently retrieve ZL3b-n.txt + SHA-256/byte length/header, (2) re-collect Mistral/Luna Round 10 verbatim, (3) vote Round 21 freeze amendments with specific technical disagreements only + pick strongest anchor folio f1r/f66r/f116v; Mistral/Luna also review blind protocol. Still owed: Dash implement parser spec/manifest + acceptance tests, build blind image packet, Qwen vote after Samantha age confirmation.
