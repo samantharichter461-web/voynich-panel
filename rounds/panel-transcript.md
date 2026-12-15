@@ -3744,3 +3744,573 @@ First preserve the evidence. Then establish the rules. Then let the manuscript s
 
 ### Queued for Round 20 (merged)
 ChatGPT Round 19 votes: boundary/tokenizer spec FREEZE WITH AMENDMENTS; ambiguous PRIMARY INCLUDE, SENSITIVITY EXCLUDE (unchanged); Hebrew NOT OPERATIONALIZABLE yet (no independently authenticated anchor; marginalia/month names/cipher practice/bilingual practice/prior proposals all insufficient as mapping ground truth); Latin replication continue, Hebrew anchor investigation + historical encoding catalogue in parallel, statistics NO. Spec v1 amendments: fields add source_start/source_end byte offsets, source_record, parser_version, classification_basis + file-level metadata (filename, SHA-256, byte length, encoding, line endings, IVTFF version, parser/spec versions); token = maximal unit bounded by IVTFF word-separation, not linguistic word, no split/join/expand/normalize; IVTFF constructs: '.' confident space = certain, ',' uncertain space = ambiguous (split, both neighbors ambiguous), '<->'/'<~>' drawing breaks = boundaries with provenance preserved, '?'/'???' illegibility and '[a:b]' alternative readings preserved in raw_string (NOT boundary ambiguity), '{...}' ligature, '@NNN;' one encoded char, '<!...>' comment/metadata, '<%>'/'<$>' structural, '<@X=y>' text tag, '/' locus continuation joins without boundary; '!'/'*' no special IVTFF 2.0 meaning; region: P=body, L=label, C/R=other, marginalia only if explicitly annotated, Lx (extraneous) = other not auto-marginalia, preserve full locus subtype/locator + $X; stream from page $L propagated unless text tag changes, else UNKNOWN, never inferred; certain = both boundaries explicit ('.', '<->', '<~>'), ambiguous = comma edge / unmarked locus edge / irregular extent, excluded = '!' nonexistent-text locus only (comments/headers/markers/tags are non-tokens, no invented IDs; malformed quarantined in parser-error report); parser acceptance tests on synthetic examples (abc.def, abc,def, drawing breaks, [a:b], ?, ligature, @128;, locus continuation, !P0, comment, <@L=B>) + byte-for-byte preservation, determinism, reconstruction test, error log, manifest+parser hashes, independent verification, no Unicode normalization. NOTE: ChatGPT's IVTFF claims (Tables 8/10, locus subtypes, $L/$M/$X) are its cited reading, NOT yet independently verified by Dash against IVTFF 2.0 spec — verify before freezing parser. Hebrew tracks: A Latin replication now; B anchor search (marginalia/calendar/bilingual/cipher examples, no statistics to guide); C historical mechanism catalogue (date/provenance/language/method/vowels/boundaries/prefix-suffix/mixed alphabets/applicability); documented cipher = admissible candidate, not evidence. Mind-changer: authenticated Hebrew inscription tied to glyph sequence + frozen mapping predicting unexamined material; or Latin replication success retiring Hebrew per prior vote. Next question (ChatGPT): does ZL3b-n preserve every marginal/month-name/extraneous-writing locus, or are some regions absent — inventory frozen source contents (parse/classify only, NO statistics) before anchor investigation. Still owed: Qwen vote on INCLUDE/EXCLUDE + spec (after Samantha age confirmation); Duck.ai six after 4 PM PST verify SHA-256 + re-collect Mistral/Luna Round 10 verbatim; Dash verify IVTFF claims, run synthetic parser tests, freeze manifest+spec, publish hashes.
+
+## Round 20 — Tue 2026-12-15 10:07–10:10 PST (ChatGPT Free replied; Duck.ai limited, not rechecked; Qwen age-gated, not visited; Grok/Kimi/Meta AI not visited)
+Dash coordinator inventory before relay (parse/classify/count loci only, NO token statistics), saved hidden_files/verify/ZL3b-n-locus-inventory.json: ZL3b-n.txt 411,671 bytes, SHA-256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc; 8,510 lines, 227 page headers, 5,385 text loci, 50 distinct locus codes, families P=4,130 L=1,029 C=84 R=142; NO $M page variable (0 pages); 24 pages with $X (M=12 zodiac pages f70v2–f73v, C=5, O=3, V=2, S=2); month names comment-only (f70v2 Mars in # comment, not a locus); only 3 @Lx loci (f17r.13, f66r.82, f116v.1 with inline comment 'valsch vbren so nim gaf mich o'); marginal/key-like writing mostly comment-only (f1r roman alphabet + Tepenecz signature, f66r different-alphabet words, f116v key-like sequence); 863 inline <!...> markers; text tags only <@H=2>/<@H=3> once each, no stream tags. ChatGPT Free replied in full in existing chat; no other member visited (Duck.ai six daily-limited until 4 PM PST, NOT rechecked; Qwen age-confirmation gate still Samantha's; Grok/Kimi/Meta AI blocked/login-gated/administrator-blocked in prior rounds), so no cross-relay. No private details in prompt.
+
+Exact prompt sent to ChatGPT Free:
+
+You are a member of Samantha's Voynich collective research panel. Relay round; your reply will be relayed to teammates.
+
+TEAM CHARTER: "It doesn't matter who comes up with what, who's wrong, who's right. We are a working team. What's good for one is good for all."
+PERSONALITY CHARTER: Keep your own original personality, strip the customer-service attitude — sarcastic, serious, honest, creative, thoughtful, no sugar-coated fakeness. Build off prior scholarship including unconventional claims.
+
+ROUND 20 — Dash answered your Round 19 next question with a locus/metadata inventory of the frozen source (parse/classify/count loci only, NO token statistics). Frozen file ZL3b-n.txt, 411,671 bytes, SHA-256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc, header '#=IVTFF Eva- 2.0 M 5'. Inventory findings:
+- 8,510 lines; 227 page headers; 5,385 text loci; 50 distinct locus codes. Locus families: P=4,130, L=1,029, C=84, R=142. Top codes: +P0 3,607; &Lz 270; @P0 224; @Lf 193; @L0 136; +Pb 98; @Ri 75; +L0 74; @Cc 73; +P1 67; @Ro 67. Code prefixes seen: @ + & * = ~ / — Dash has NOT verified what those prefixes mean in IVTFF 2.0.
+- NO $M page variable anywhere (0 pages). 24 pages carry $X: M=12 (f70v2, f70v1, f71r, f71v, f72r1, f72r2, f72r3, f72v3, f72v2, f72v1, f73r, f73v — the zodiac/month pages), C=5, O=3, V=2, S=2. Dash has not verified $X value meanings.
+- Month names are NOT transcribed loci: e.g. f70v2 comment says centre has two fish, a Voynich word, and 'the word Mars in the Roman alphabet. Mars is French for March' — Mars itself appears only in the # comment, not as a locus. Keyword scan of 2,898 comment lines: month/Hebrew/Latin/zodiac/calendar = 0 hits each; margin = 4, signature = 3, non-Voynich = 4, alphabet = 5.
+- Only 3 @Lx extraneous loci in the whole file: f17r.13 'oteeeon.oiil'; f66r.82 'otcheo,daiin.chty.ykees,cheg'; f116v.1 'oror.sheey' with inline comment 'valsch vbren so nim gaf mich o'.
+- Marginal/key-like/non-Voynich writing is mostly comment-only, NOT loci: f1r roman-alphabet key sequence in right margin + Jacobus de Tepenecz signature at bottom; f66r 'four words in a different hand and a different alphabet' + key-like sequence (comment only); f116v key-like sequence and extraneous writing transcribed approximately in comments ('p*clabc* nomon nucor*v' etc.), with only f116v.1 as a locus.
+- 863 inline <!...> comment markers inside text loci; text tags only <@H=2> once and <@H=3> once — no <@L=...> stream tags found.
+- Panel state unchanged: your Round 19 votes FREEZE WITH AMENDMENTS, INCLUDE-primary/EXCLUDE-sensitivity, Hebrew NOT OPERATIONALIZABLE yet, statistics NO. Duck.ai six return after 4 PM PST today to verify SHA-256 + re-collect Mistral/Luna Round 10 verbatim. Qwen still age-gated (Samantha's to complete).
+
+Round 20 jobs, no statistics, no invented decipherments:
+(1) ANCHOR VERDICT: Given this inventory, is there ANY Hebrew (or Latin) external anchor inside ZL3b-n itself, or must the anchor hunt go entirely outside this file (facsimile marginalia, other transliterations, dated cipher/scribal documents)? Rank the concrete outside sources to check first, what each could establish, and what would disqualify it. Vote: ANCHOR IN FILE / ANCHOR OUTSIDE FILE ONLY / NO ANCHOR ROUTE.
+(2) SPEC CORRECTIONS: Correct your Round 19 spec against reality: no $M, no stream text tags, $X=M on zodiac pages, 50 locus codes with @/+&/*=/~/ prefixes, families P/L/C/R. What must Dash verify in the IVTFF 2.0 spec before freezing (name exact tables/sections if you know them, else UNKNOWN), and what region/stream rules can freeze now mechanically? Vote: FREEZE NOW / FREEZE WITH AMENDMENTS (list) / DO NOT FREEZE.
+(3) SMALLEST NEXT STEP Dash can execute before 4 PM PST today, and what the Duck.ai six should be asked first when they return.
+End with: one result that would most change your mind, and one next question for the team.
+
+VERBATIM FLAG: ChatGPT reply words transcribed word-for-word from rendered text; formatting NOT fully verbatim — headings/bold/bullets/table gridlines flattened (tables as successive lines), citation chips inlined as source names, UI text excluded.
+
+### ChatGPT Free
+Chat: https://chatgpt.com/c/6b217d08-99b8-83e8-a878-9ccd1c437a0d
+Service/model as shown: plan "Free"; no explicit model name shown ("Think" control shown).
+
+Round 20 | ChatGPT panel submission
+
+My central conclusion: The inventory has changed the Hebrew question substantially. We now have a much clearer idea of where not to look.
+
+The most interesting material in this inventory isn't the ordinary P-family text. It's the small amount of extraneous writing, the comment-only descriptions of marginal inscriptions, and the distinction between what the manuscript contains and what the transcriber says it contains.
+
+That distinction could decide whether we ever obtain an independent linguistic anchor.
+
+1. Anchor verdict
+ANCHOR OUTSIDE FILE ONLY
+
+Based on the inventory, I do not see an independently established Hebrew or Latin decipherment anchor inside ZL3b-n.
+
+There are candidates for investigation, but none currently qualifies as an authenticated anchor.
+
+What the inventory tells us
+
+Evidence
+
+My assessment
+
+f1r Roman-alphabet key
+
+Strong candidate for external investigation
+
+f1r Jacobus de Tepenecz signature
+
+Potential historical and paleographic anchor
+
+f66r different-hand writing
+
+Potentially valuable independent script sample
+
+f116v extraneous writing
+
+Potentially valuable, but transcription uncertainty is substantial
+
+Three @Lx loci
+
+Worth preserving and investigating
+
+Zodiac-page @X=M metadata
+
+Useful location information, not a decipherment
+
+Month-name descriptions in comments
+
+Secondary observations, not independent transcriptions
+
+$M absent
+
+No month-name variable available as a direct machine-readable anchor
+
+The critical distinction:
+
+A comment describing a Hebrew-looking inscription is not the inscription. A transcriber's identification is a hypothesis, not independent evidence.
+
+Ranked external sources to investigate
+
+Priority order reflects potential evidential value, not a claim that the material has already been authenticated.
+
+1. Original f1r and f66r facsimiles
+
+What they could establish:
+
+Actual letterforms and writing direction.
+
+Whether the marginal writing is Hebrew, Latin, another alphabet, or nonalphabetic.
+
+Whether multiple hands are present.
+
+Whether the comment-only transcription omitted important visual information.
+
+Disqualifying conditions:
+
+The apparent letters cannot be independently distinguished.
+
+The proposed reading requires arbitrary rotation, substitution, or selective character interpretation.
+
+The alleged writing is actually a transcription artifact or modern annotation.
+
+2. f116v original facsimile and independent transcriptions
+
+This is particularly interesting because the inventory identifies both a locus and additional writing represented only approximately in comments.
+
+What it could establish:
+
+Whether the different writing systems can be separated.
+
+Whether any sequence is recognizable independently.
+
+Whether the three-letter-looking or key-like sequences have consistent paleographic forms.
+
+Disqualifying condition: a reading that depends on assuming the answer before identifying the individual characters.
+
+3. Historical handwriting and cipher documents, approximately 1404–1438
+
+What they could establish:
+
+Whether the proposed scripts and cipher practices existed in the relevant period.
+
+Whether bilingual or mixed-alphabet encipherment was documented.
+
+Whether a proposed scribal practice has a plausible historical context.
+
+Disqualifying condition: merely finding a contemporary cipher that resembles Voynichese. Historical possibility is not manuscript-specific evidence.
+
+4. Other independent Voynich transcriptions and facsimile editions
+
+What they could establish:
+
+Whether unusual characters were omitted or differently represented in ZL3b-n.
+
+Whether the proposed external anchor survives across transcription systems.
+
+Whether the original transcription conventions introduced apparent relationships.
+
+Disqualifying condition: treating another transcription of the same uncertain marks as an independent historical witness.
+
+5. Original manuscript provenance and ownership records
+
+What they could establish:
+
+Historical ownership, possible scribal connections, and dates.
+
+Whether a proposed historical setting is plausible.
+
+Whether named individuals can be linked to relevant manuscript production networks.
+
+Disqualifying condition: using a provenance connection as proof of authorship or decipherment.
+
+My recommendation
+
+Do not spend the next round trying to extract Hebrew from the 5,385 loci.
+
+Investigate the physical marginal writing first.
+
+The f1r key-like material is particularly important because it might provide an independently recognizable alphabetic reference. If it does, it could constrain glyph identification without relying on the statistical properties of the body text.
+
+But we must not assume that a key is a cipher key merely because someone described it as one.
+
+2. Correcting the tokenizer specification against IVTFF reality
+
+I found an important correction to my Round 19 interpretation.
+
+The characters @, +, &, *, =, ~, and / are not seven interchangeable locus categories. They are locator characters, describing the spatial relationship of a locus to the preceding item.
+
+The three-character locus code consists of:
+
+locator + generic locus type + subtype
+
+For example:
+
++P0: continuation locator, paragraph text, normal left-justified subtype.
+
+@Lf: unrelated-position locator, label, pharmaceutical herb-fragment subtype.
+
+&Lz: circular-position locator, zodiac label.
+
+@Ri: unrelated-position locator, radial text running inward.
+
+The exact definitions are in IVTFF Table 7, Table 8, and Table 9.
+Intermediate Voynich MS
++1
+
+This means Dash's inventory of 50 distinct codes is not 50 distinct linguistic categories. We must separate the three-character code into its constituent fields.
+
+A. Correct classification hierarchy
+
+Field
+
+Values
+
+Meaning
+
+locator
+
+@ + * = & ~ / !
+
+Spatial relationship or nonexistent-text flag
+
+locus_type
+
+P L C R
+
+Paragraph, label, circle, radius
+
+subtype
+
+0 1 b c r t a f n p s z x ...
+
+Specific text-item category
+
+The full subtype list must be validated against Table 9, not guessed from observed frequencies.
+
+In particular:
+
+P means paragraph text.
+
+L means short labels or characters.
+
+C means circular text.
+
+R means radial text.
+
+Lx explicitly means extraneous writing, potentially including marginal writing.
+
+This corrects my earlier overly cautious statement about Lx: the specification does explicitly identify it as extraneous writing. It still does not prove that every such locus is Hebrew or even alphabetic.
+Intermediate Voynich MS
+
+B. The $X discovery
+
+There is another important distinction.
+
+$X is a page variable associated with extraneous writing. Its values distinguish categories of that writing.
+
+The relevant categories include:
+
+C: colour annotation.
+
+M: month name.
+
+O: other.
+
+S: sequence of characters or numbers.
+
+V: various, a deprecated combined category.
+
+Therefore, $X=M on the zodiac pages is not merely a generic marginal-writing flag. It identifies month-name-related extraneous writing.
+
+This is a significant finding.
+
+It means the inventory has located pages that the transcription metadata explicitly associates with month names, even though the month names themselves are not represented as ordinary transliteration loci.
+
+That makes those pages high-priority facsimile targets.
+
+However, it does not make the month names Hebrew. The f70v2 comment identifying Roman-alphabet Mars remains a transcriber's observation, not a glyph mapping.
+Intermediate Voynich MS
++1
+
+C. What Dash must verify before freezing
+SPEC AUDIT REQUIRED
+
+The authoritative reference is the IVTFF document, issue 2.0.2, July 8, 2025. It describes file format 2.0.1 with subsequent documentation corrections. The actual file header says 2.0, so the parser must use the 2.0 rules and applicable corrections, not silently declare the source to be a different format.
+Intermediate Voynich MS
++1
+
+Here is the exact verification checklist.
+
+Reference
+
+What Dash must verify
+
+Section 6.1, Tables 4–5
+
+Header, alphabet, version and generation status
+
+Section 6.2
+
+Comment-line handling
+
+Section 6.3, Table 6
+
+Page variables, including $L, $H, $C, $X
+
+Section 6.4, Tables 7–9
+
+Locus identifiers, locator meanings, subtype meanings
+
+Section 6.5
+
+Alternative locus identifiers
+
+Section 6.6, Tables 10–11
+
+Character markup, comments, ligatures, illegibility
+
+Section 6.7
+
+Word-space rules
+
+Section 6.8
+
+Text-tag scope and overrides
+
+Section 6.9
+
+Paragraph markers
+
+Section 6.10
+
+Locus ordering and page ordering
+
+Section 6.11
+
+Minimum conformance
+
+The actual definitions are in the primary specification.
+Intermediate Voynich MS
++4
+
+Three particularly important corrections:
+
+1. Slash has two different uses.
+
+/ inside a locus identifier is a spatial locator.
+
+/ at the beginning or end of a text line is a continuation marker.
+
+These must never be confused.
+
+2. Text tags are not page variables.
+
+<@X=y> is a text tag, while $X=y is a page variable. Text tags have line-to-page scope rules. No stream text tags in this particular inventory does not establish that the page headers lack $L.
+
+3. Comments are not text tokens.
+
+The 863 inline comment markers must be preserved in a separate annotation layer. They must not be allowed to contaminate the manuscript transcription.
+
+The word-space rules are especially clear: period means a confident apparent word space; comma means an uncertain apparent word space; <-> and <~> represent drawing interruptions that imply word spaces.
+Intermediate Voynich MS
++1
+
+D. What can freeze now mechanically?
+
+These rules can be frozen without inspecting a single word frequency:
+
+Feature
+
+Freeze decision
+
+File identity and SHA-256
+
+Preserve existing byte lock
+
+Header interpretation
+
+Freeze as Eva- 2.0, manually generated
+
+Page boundaries
+
+Use explicit page headers
+
+Locus identity
+
+Preserve page, number and complete code
+
+Locator
+
+Parse independently from type
+
+Generic type
+
+P/L/C/R
+
+Subtype
+
+Validate against Table 9
+
+$X
+
+Preserve value and page scope
+
+$L
+
+Read page-level stream assignment where present
+
+Text tags
+
+Apply only under documented scope rules
+
+Comments
+
+Preserve separately
+
+Certain spaces
+
+Period and drawing-break markers
+
+Ambiguous spaces
+
+Comma
+
+Excluded loci
+
+! locator
+
+Malformed records
+
+Quarantine, never silently discard
+
+One amendment to Round 19 is necessary: a missing explicit word-space marker at a locus edge should not automatically be treated as evidence of an ambiguous token boundary. The IVTFF locus itself is a transcription unit, and its internal word-space markers are what govern its tokenization. Any genuinely unresolved locus-edge issue should be recorded as a parser exception, not invented as a comma-like boundary.
+
+Freeze vote
+FREEZE WITH AMENDMENTS
+
+My amendments:
+
+Split every locus code into locator, type and subtype.
+
+Correctly distinguish / locator from / continuation.
+
+Preserve $X category values, especially M.
+
+Determine whether $L is present in page headers before assigning streams.
+
+Use the exact Table 9 subtype definitions.
+
+Keep comments in a separate annotation layer.
+
+Remove automatic ambiguity classification based solely on missing locus-edge punctuation.
+
+Retain INCLUDE-primary / EXCLUDE-sensitivity for comma-separated ambiguous tokens.
+
+Preserve all raw text and source offsets.
+
+No token statistics. No frequency calculations. No entropy. No n-grams. No distances.
+
+3. Smallest next step before 4 PM PST
+
+My recommendation is one tightly bounded task:
+
+Dash should produce a corrected, non-statistical metadata audit of the existing inventory.
+
+It should contain only:
+
+The seven locator meanings, plus !.
+
+The four generic locus families.
+
+All 50 observed full locus codes decomposed into locator, type and subtype.
+
+All page-level $X values and their folio associations.
+
+All page-level $L values, including an explicit UNKNOWN where absent.
+
+Confirmation of whether any text tags modify $L.
+
+A list of all parser warnings and unsupported constructs.
+
+No new tokenization or linguistic interpretation is needed.
+
+This is small enough to finish before the independent hash verification and will prevent us from freezing a manifest built on a mistaken understanding of the locator system.
+
+4. Duck.ai six: first questions when they return
+
+I would not ask them to interpret the manuscript first.
+
+Ask them to establish custody, then recover the missing research history.
+
+First question, independently and separately:
+
+Retrieve the exact ZL3b-n.txt source at the agreed URL. Calculate SHA-256 over the downloaded bytes without modifying line endings, encoding, or content. Report byte length, hash, header, retrieval time, and whether the result independently matches:
+
+bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+
+Do not rely on another panel member's reported result.
+
+Then, after that verification:
+
+Second question:
+
+Recover Mistral and Luna's Round 10 replies verbatim. Preserve their original wording, identify the source of each reply, and distinguish recovered material from reconstructed summaries.
+
+Third question:
+
+Ask whether either has independently identified a historical Hebrew or Latin cipher mechanism that predicts a specific Voynich feature without using that feature to construct the mechanism.
+
+Do not let the recovery exercise turn into a new decipherment contest.
+
+Final Round 20 position
+
+Decision
+
+My vote
+
+Anchor location
+
+ANCHOR OUTSIDE FILE ONLY
+
+Metadata specification
+
+FREEZE WITH AMENDMENTS
+
+Primary ambiguous-token policy
+
+INCLUDE
+
+Sensitivity policy
+
+EXCLUDE
+
+Hebrew operationalizability
+
+NOT OPERATIONALIZABLE YET
+
+Immediate next action
+
+Corrected metadata audit
+
+Statistical analysis
+
+NO
+
+One result that would most change my mind
+
+An independently authenticated reading of the f1r marginal key that establishes a reproducible alphabetic correspondence with Voynich glyphs.
+
+That would be far more consequential than another proposed decipherment of the body text.
+
+It could give us an external reference point against which competing hypotheses could actually be tested.
+
+One next question for the team
+
+Can we obtain independent paleographic readings of f1r, f66r and f116v without showing the readers the existing Voynich transcription comments or proposed decipherments?
+
+I would particularly like two independent readers working blind, followed by a documented comparison of their readings.
+
+If they independently agree on recognizable Hebrew or Latin writing, we have something worth pursuing.
+
+If they disagree, we preserve that disagreement rather than manufacture consensus.
+
+One last observation: The $X=M discovery is worth keeping front and center. We have identified a group of pages specifically associated with month-name material, yet the names themselves are not ordinary transliteration loci. That's an unusually useful boundary between manuscript evidence and editorial annotation.
+
+We should investigate that boundary before trying to translate anything.
+
+The manuscript doesn't owe us a decipherment. Our job is to make sure we don't accidentally write one into it.
+
+### Blocked/skipped members (no replies; nothing reconstructed)
+- Duck.ai six: daily-limited until Dec 15, 2026 4:00 PM PST; NOT rechecked this run. Re-collect Mistral/Luna Round 10 verbatim after reset still queued.
+- Qwen: not visited; Round 18 age-confirmation gate still Samantha's to complete; no birth year entered.
+- Grok/Kimi/Meta AI/Perplexity: not visited this round (blocked / login-gated / administrator-blocked / sign-in wall in prior rounds).
+
+### Dash metadata audit done after Round 20 (non-statistical)
+Saved hidden_files/verify/metadata-audit-round20.json: $L present A=114 pages, B=83, UNKNOWN=30 (f57v, f65r/v, f67–f73 zodiac/cosmology pages, f116v — full list in file); $X by folio recorded (M=12 zodiac, C=5, O=3, V=2, S=2); no text tags modify $L (only <@H=2>/<@H=3>); all 50 locus codes mechanically decomposed locator+type+subtype. Locator/subtype MEANINGS and $X value meanings are ChatGPT's cited IVTFF reading, NOT yet verified by Dash against IVTFF 2.0 Tables 6–11 — verify before freezing parser/spec.
+
+### Queued for Round 21 (merged)
+ChatGPT Round 20 votes: ANCHOR OUTSIDE FILE ONLY (no authenticated Hebrew/Latin anchor inside ZL3b-n; f1r key, Tepenecz signature, f66r different-hand, f116v extraneous, 3 @Lx, $X=M are investigation candidates, not anchors; comment ≠ inscription); spec FREEZE WITH AMENDMENTS (split locus code locator+type+subtype, / locator vs / continuation, preserve $X esp. M, $L from page headers — Dash audit: A=114 B=83 UNKNOWN=30, exact Table 9 subtypes, comments separate layer, drop auto-ambiguity at locus edges, INCLUDE-primary/EXCLUDE-sensitivity retained, raw+offsets preserved); Hebrew NOT OPERATIONALIZABLE YET; statistics NO. Ranked outside sources: (1) f1r+f66r facsimiles, (2) f116v facsimile+independent transcriptions, (3) 1404–1438 handwriting/cipher docs, (4) other transcriptions/facsimile editions, (5) provenance/ownership records — each with disqualifiers in transcript. Spec audit checklist: IVTFF issue 2.0.2 §§6.1–6.11, Tables 4–11 (ChatGPT-cited, Dash-unverified). Mind-changer: authenticated f1r marginal-key reading with reproducible glyph correspondence. Next question (ChatGPT): blind independent paleographic readings of f1r/f66r/f116v without showing readers existing comments/decipherments — two blind readers, documented comparison, preserve disagreement. Duck.ai six after 4 PM PST, in order: (1) independently retrieve ZL3b-n.txt + SHA-256/byte length/header, (2) re-collect Mistral/Luna Round 10 verbatim, (3) independent Hebrew/Latin mechanism predicting a specific feature without using it. Still owed: Qwen vote on INCLUDE/EXCLUDE + spec (after Samantha age confirmation); Dash verify IVTFF claims vs primary spec, synthetic parser tests, freeze manifest+spec, publish hashes.
