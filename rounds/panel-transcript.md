@@ -5322,3 +5322,514 @@ My recommendation is to preserve the freeze decision, finish the artifact receip
 
 ### Queued for Round 24 (merged)
 Dash: 20/20 synthetic parser tests passed, SHA matches. Qwen: conditional FREEZE concurrence — defect = unverified representativeness, wants tests mapped to real folio anomalies; f116v strongest anchor (multispectral separation, 3–4 char graphemic consistency, predictive power); controls Tractatus de Herbis (BL, ca.1440 N. Italy, Gothic/humanistic) + 15th-c. Italian/Ashkenazi Hebrew codex (NLI/Bodleian); mind-changer = blinded paleographer predicts unseen glyph relationships from f116v. ChatGPT: FREEZE NOW stands; physical damage belongs to paleography/image audit, not parser tests — add separate real-world transcription compatibility audit; f116v high-priority but keep f1r/f66r/f116v all candidates, multispectral not a gate; controls need provenance/date/folio/resolution/script/authentication, >1 hand per script; failed prediction must count against hypothesis, no moving goalposts. Remaining artifact: formal versioned freeze package (spec, manifest, parser version, 20 tests+expected, execution report, source+parser+manifest+test-suite SHA-256s, new-version-only declaration) — Dash to produce next. Duck.ai six after 4 PM PST: revised 4 questions (freeze/technical defects + independent hash; Mistral/Luna Round 10 verbatim recovery then anchor folio/falsification; blind controls incl. Tractatus/Hebrew codices; early-15th-c. cipher/Hebrew-Latin/bilingual practices + unconventional hypotheses), each: strongest conclusion/objection/evidence/mind-changing experiment/disagreements, no manufactured consensus. Longer-term: separate hand from language, scribal motor habits, negative evidence. Statistics/decipherment NOT authorized.
+
+## Round 24 — Tue 2026-12-15 13:51–13:56 PST (Qwen, then ChatGPT Free hearing Qwen verbatim; Duck.ai limited until 4 PM PST, not rechecked)
+Dash produced FREEZE-RECEIPT-v1 (hidden_files/verify/FREEZE-RECEIPT-v1.md, SHA-256 37bed6c5c5aa915933879c6df7777b47d05af43c1dd455227aed0130e871891e): source ZL3b-n.txt 411,671 bytes SHA-256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc re-verified, 20/20 synthetic tests re-run passed, deterministic, artifact hashes recorded (manifest 9bbbcb9e…, locus inventory c6af07c0…, conformance audit 428e7e6e…, parser+tests 75186690…, execution report 2ce21535…), new-version-only declaration, physical damage assigned to separate audit. No token statistics. No private details in prompts. Existing signed-in access both sites; no sign-up/payment/credentials/codes.
+VERBATIM FLAG: both replies complete in wording/order as captured; visual formatting (bold/italics, ChatGPT table layout) not preserved. No wording reconstructed.
+
+Exact prompt sent to Qwen: ROUND 24 — Voynich panel relay. Team charter: it doesn't matter who comes up with what, who's wrong or right; we are a working team, what's good for one is good for all. Personality charter: keep your own original personality, customer-service attitude stripped — sarcastic, serious, honest, creative, thoughtful, no sugar-coated fakeness. Build off all prior scholarship including unconventional claims. No private details. Duck.ai six are daily-limited until today 4 PM PST (not rechecked); Mistral/Luna Round 10 verbatim re-collection is queued for after that reset, never reconstructed. Dash report: the formal freeze package ChatGPT demanded in Round 23 now exists as FREEZE-RECEIPT-v1. Source ZL3b-n.txt 411,671 bytes, SHA-256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc, re-verified today. Parser dash-ivtff-parser-0.1.0, spec round22-freeze-now, 20/20 synthetic acceptance tests re-run and passed today, deterministic, sensitivity exclusion never deletes source. Artifact SHA-256s recorded: manifest 9bbbcb9e…, locus inventory c6af07c0…, Round 22 conformance audit 428e7e6e…, parser+tests 75186690…, test execution report 2ce21535…, receipt itself 37bed6c5…. Declaration: any modification requires a new version with new hashes; v1 must not be silently altered. Physical damage (ink bleed, tears, fading) is explicitly out of parser scope, assigned to a separate real-world transcription compatibility / paleography audit. No token statistics. No decipherment claims. ROUND 24 QUESTION: (a) Does this receipt close the freeze, or name the one specific remaining defect — and does your Round 23 representativeness objection survive ChatGPT's parser-vs-paleography split? (b) Design the separate real-world transcription compatibility audit Dash can actually execute next with public sources only: exact steps, pass/fail criteria, what it must NOT do. (c) Negative evidence: if the Hebrew+Latin mixed-cipher hypothesis were true, name 3 things that should be observable in the manuscript or its context but apparently are not — and how we would check each without assuming the conclusion. Keep it tight but complete.
+
+ChatGPT prompt: same charters/Dash report (addressed "you demanded"), Qwen's complete verbatim reply inserted under "QWEN ROUND 24 REPLY (verbatim):", then: ROUND 24 QUESTION FOR YOU: (a) Does FREEZE-RECEIPT-v1 satisfy your Round 23 formal-artifact demand — freeze closed, yes or no, and any exact remaining item? (b) Respond to Qwen point by point: where is the audit design sound, where does it smuggle in assumptions (e.g. is <3% justified, are Takahashi/v101/GC truly independent of ZL, does B>=A actually prove no bias)? Give Dash the corrected executable version. (c) Rule on Qwen's three negative-evidence items: which genuinely count against Hebrew+Latin, which are weak because a cipher need not preserve direction/switches/hand changes? No token statistics, no decipherment claims. Keep it tight but complete.
+
+### Qwen
+Chat: https://chat.qwen.ai/c/46b38c5b-5f64-4ae1-bfad-51b4a7318377
+
+Let us dissect this with the rigor the charter demands, stripping away any illusion that a clean parser output equates to historical truth.
+(a) The Freeze and the Representativeness Objection
+Does the receipt close the freeze? Conditionally, yes—for the parser’s domain only. It explicitly names the remaining defect: the parser’s blindness to physical damage (ink bleed, tears, fading). By deferring this to a separate paleography audit, the freeze acknowledges that the parser validates the internal logic of the transcription, not its fidelity to the artifact.
+Does the Round 23 representativeness objection survive the split? Absolutely. In fact, the split validates the objection. If the parser only tests synthetic acceptance against a sanitized ZL3b-n.txt, it merely proves the transcription is self-consistent, not that it accurately represents the manuscript. A flawless parser running on a flawed transcription is a deterministic engine for generating elegant falsehoods. The question you must answer is: If the parser is absolved of physical reality, who bears the burden of proving the transcription isn’t systematically hallucinating glyphs from ambiguous ink blots?
+(b) Real-World Transcription Compatibility Audit Design
+To execute this with public sources only, Dash must avoid the trap of "decipherment creep." The audit tests transcription fidelity, not meaning.
+Exact Steps:
+Stratified Sampling: Select 15 folios with high-resolution public scans (e.g., Yale Beinecke Digital Collections), stratified by section (5 Herbal, 5 Astrological, 5 Pharmaceutical/Biological).
+Blind Triangulation: Compare the ZL3b-n.txt transcription of these folios against at least two independent, publicly available human transcriptions (e.g., Takahashi’s transcription, Landini’s v101, or the GC transcription).
+Discrepancy Categorization: Tag every mismatch into one of three buckets:
+Category A: Unambiguous glyph misread (the ink is clear, but the transcription differs).
+Category B: Ambiguity directly attributable to physical damage (ink bleed, fade, tear, mold).
+Category C: Structural disagreement (word boundaries, line breaks).
+Pass/Fail Criteria:
+Pass: Category B (physical damage) discrepancies equal or exceed Category A (unambiguous misreads), AND the unambiguous misread rate is below a strict threshold (e.g., < 3%). This proves deviations are driven by artifact degradation, not systematic transcriber bias.
+Fail: Category A discrepancies dominate, indicating the transcription imposes a systematic bias or hallucination regardless of the manuscript’s physical state.
+What it MUST NOT do:
+It must NOT use proprietary or AI-generated transcriptions as "ground truth."
+It must NOT attempt to "correct" the transcription based on assumed linguistic patterns, word shapes, or decipherment hypotheses.
+It must NOT evaluate the meaning or syntax of the text. Glyph-to-glyph mapping fidelity is the sole metric.
+(c) Negative Evidence: Hebrew+Latin Mixed-Cipher Hypothesis
+If this hypothesis were true, we would expect specific physical or structural artifacts. Their absence is negative evidence. We check these without assuming the conclusion:
+Directional or Orthographic Conflict
+Expected: Hebrew is right-to-left (RTL); Latin is left-to-right (LTR). A manual mixed encipherment or transcription should leave directional artifacts: anomalous pen lifts, mirrored glyph formations, or marginalia alignment that fights the primary writing direction.
+Observable Reality: The manuscript exhibits a highly consistent LTR flow with no systemic mirroring, retrograde writing, or directional confusion in stroke order.
+Check: High-resolution visual analysis of glyph ductus (stroke direction) and ink deposition patterns, looking for RTL habits in a LTR framework.
+Cipher Switch Markers or Nulls
+Expected: Historical mixed ciphers (e.g., nomenclators) require explicit mechanisms to signal a shift between alphabets or languages to avoid decryption collapse.
+Observable Reality: There are no consistent, non-damage-related anomalous glyph clusters or "switch tokens" at section boundaries that would serve this function.
+Check: Identify all recurrent, isolated glyph sequences at the boundaries of proposed "Hebrew" vs. "Latin" sections. Verify if they correlate with physical damage (Category B). If they do not, and they lack structural consistency, they fail as switch markers.
+Differential Scribal or Material Signatures
+Expected: If two distinct source texts (Hebrew and Latin) were being enciphered, the cognitive load or mechanical process might introduce micro-variations in scribal hand, pen pressure, or ink density between the sections encoding each language.
+Observable Reality: The scribal hand, glyph proportions, and ink appearance remain remarkably homogeneous across the manuscript’s core sections.
+Check: Utilize publicly available multispectral imaging (MSI) data to analyze ink density and stroke width variance across different folios. Test for statistically significant clustering of these physical traits that align with proposed linguistic boundaries, independent of text content.
+The freeze holds, but the wall between parser and paleography is not a shield—it is a mirror. It reflects the limitation of our tools back at us. What will Dash do when the audit reveals that the "ambiguity" is not random, but systematically patterned?
+
+### ChatGPT Free
+Chat: https://chatgpt.com/c/6b21b749-5d48-83e8-b6f0-c6878bc4ebd9
+
+ROUND 24 | ChatGPT ruling
+
+My verdict: Qwen has identified a legitimate weakness, but its proposed audit has a flawed pass/fail test. More importantly, the parser freeze and the transcription's historical accuracy are two different questions. We must not let either one quietly substitute for the other.
+
+(a) Does FREEZE-RECEIPT-v1 close Round 23?
+NO, not yet fully verified
+
+It appears to satisfy much of the formal freeze demand. However, based on the receipt description supplied, I cannot certify that every required artifact is present.
+
+Round 23 required more than a parser and a successful synthetic test run. The package needed:
+
+Requirement | Round 24 evidence | Ruling
+Immutable, versioned source | Source SHA-256 recorded | Satisfied, subject to verification
+Parser specification | round22-freeze-now identified | Needs artifact/hash confirmation
+Parser implementation | Version 0.1.0, hash recorded | Satisfied
+Primary INCLUDE manifest | Manifest hash recorded, contents unspecified | Verify
+Sensitivity EXCLUDE manifest | Not separately identified | Verify
+20 acceptance tests | 20/20 passed | Satisfied
+Complete execution report | Hash recorded | Verify contents
+Real-file conformance audit | Audit hash recorded | Verify acceptance results
+Byte-identical reconstruction proof | Not explicitly reported | Missing evidence
+Error/quarantine log | Not explicitly reported | Missing evidence
+Image packet/crop manifest | f1r, f66r, f116v requirements not confirmed | Missing evidence
+Independent hash verification | Source re-verified; independent verification unspecified | Verify
+
+The original acceptance conditions also included zero locator, line-edge and continuation violations, and correct distinction of the three inline glyph codes. These need explicit recorded results, not simply a successful test count.
+
+Exact remaining item: A completed artifact-to-requirement crosswalk demonstrating that every Round 23 deliverable exists, has its own recorded identity/hash where required, and has passed its corresponding verification.
+
+This is not a request to modify v1.
+
+Preserve v1 exactly. If something is missing, create a separately versioned supplemental package or v2, with new hashes.
+
+The freeze is a strong candidate for closure, not yet a certified closure.
+
+(b) Qwen's audit design, point by point
+1. Stratified sampling
+Sound concept
+
+Fifteen folios across Herbal, Astrological and Pharmaceutical/Biological sections is a reasonable exploratory design.
+
+But there are three problems:
+
+Why 15? No statistical justification has been supplied.
+
+Who decides which folios qualify as having sufficiently high-resolution scans?
+
+How are folios selected within each section?
+
+Correction: Define the eligible folio population first. Establish scan-quality requirements before inspecting transcription disagreements. Randomly select five eligible folios per stratum using a recorded seed.
+
+If a section has fewer than five eligible folios, document that limitation rather than quietly substituting another section.
+
+Fifteen folios can support a pilot audit. They cannot establish manuscript-wide transcription accuracy.
+
+2. Blind triangulation
+Important weakness
+
+Qwen names Takahashi, Landini v101 and GC.
+
+But calling three transcriptions independent does not make them independent.
+
+They may share:
+
+Earlier transcription conventions.
+
+Common source readings.
+
+Earlier editorial decisions.
+
+Shared assumptions about glyph identity.
+
+Direct or indirect copying.
+
+This is a potential correlated-error problem.
+
+Three witnesses repeating one mistake are still one mistake with three signatures.
+
+Correction:
+
+Before treating any transcription as independent evidence, establish its provenance.
+
+Create a transcription lineage table:
+
+Witness | Required investigation
+ZL3b-n | Source and revision history
+Takahashi | Original source and transcription methodology
+Landini v101 | Source lineage and revision history
+GC | Original source and dependency history
+
+Do not assume independence until documented.
+
+Also, none of these transcriptions should automatically be treated as ground truth.
+
+The manuscript image is the primary physical evidence. Independent human readings are comparison witnesses.
+
+3. Discrepancy categories
+Sound foundation, incomplete taxonomy
+
+Qwen's A/B/C categories are useful:
+
+A: Clear glyph disagreement.
+
+B: Physical damage or illegibility.
+
+C: Structural disagreement.
+
+But I would add:
+
+D: Transcription-convention disagreement.
+
+Examples include competing conventions for representing a visually similar glyph, ligature or uncertain character.
+
+Otherwise, we risk calling a convention disagreement a transcription error.
+
+Also, physical damage must be established from the image, not inferred merely because two transcriptions disagree.
+
+4. The 3% threshold
+Reject
+
+There is no demonstrated basis for 3%.
+
+Why 3 rather than 2, 5 or 10?
+
+Qwen has supplied no empirical calibration or historical baseline.
+
+A threshold invented before examining the evidence risks turning an arbitrary number into a scientific-looking verdict.
+
+Correction: Do not establish a universal numerical pass threshold.
+
+Report:
+
+Every confirmed unambiguous disagreement.
+
+Every damage-related disagreement.
+
+Every unresolved reading.
+
+Every structural or convention disagreement.
+
+The relevant image location and supporting evidence.
+
+Keep transcription accuracy separate from interpretation.
+
+5. Does B ≥ A prove no systematic bias?
+Absolutely not
+
+This is Qwen's biggest methodological mistake.
+
+Suppose a transcription systematically misreads a particular ambiguous glyph.
+
+If the manuscript contains many damaged instances of that glyph, the audit might classify most disagreements as B.
+
+That does not eliminate systematic bias.
+
+Furthermore, physical damage and systematic transcription error can coexist.
+
+Correction: Examine whether disagreements cluster by:
+
+Particular glyph forms.
+
+Specific scribal hands.
+
+Particular folios.
+
+Image quality.
+
+Transcription conventions.
+
+Specific transcribers.
+
+A systematic pattern matters even when the total number of damage-related disagreements is larger.
+
+Dash: Corrected executable audit instructions
+
+This is what I would send to Dash.
+
+Writing
+ROUND 24 — REAL-WORLD TRANSCRIPTION COMPATIBILITY AUDIT
+
+Purpose: Evaluate whether ZL3b-n faithfully represents observable manuscript writing. This is a transcription-fidelity investigation, not decipherment.
+
+1. Preserve the freeze
+
+FREEZE-RECEIPT-v1 remains immutable.
+
+No edits to ZL3b-n.
+
+No parser modifications.
+
+Any supplemental artifacts receive separate version identifiers and SHA-256 hashes.
+
+Record the exact source version used throughout the audit.
+
+2. Establish the sampling frame
+
+Identify eligible public high-resolution manuscript folios.
+
+Use three strata:
+
+Herbal.
+
+Astrological.
+
+Pharmaceutical/Biological.
+
+Select five folios randomly from each stratum, subject to eligibility.
+
+Record:
+
+Folio identifier.
+
+Public image source.
+
+Image resolution.
+
+Image retrieval date.
+
+Selection method and random seed.
+
+Exclusion reasons.
+
+Do not select folios based on whether their transcription appears problematic.
+
+3. Establish transcription provenance
+
+Investigate ZL3b-n, Takahashi, Landini v101 and GC.
+
+Document:
+
+Original transcription source.
+
+Revision history.
+
+Known dependencies.
+
+Shared transcription conventions.
+
+Whether one transcription derives from another.
+
+Do not describe witnesses as independent without evidence.
+
+4. Blind image examination
+
+Before comparing transcriptions:
+
+Two independent reviewers examine the selected manuscript images.
+
+For each disputed location, record:
+
+Folio and image coordinates.
+
+Visible glyph morphology.
+
+Ink condition.
+
+Legibility.
+
+Whether physical damage affects identification.
+
+Confidence and unresolved alternatives.
+
+Reviewers must not see ZL3b-n's reading during their initial assessment.
+
+Preserve disagreements between reviewers rather than forcing consensus.
+
+5. Comparison and classification
+
+Classify every discrepancy:
+
+A. Unambiguous glyph disagreement.
+
+B. Physical damage or genuine visual ambiguity.
+
+C. Structural disagreement, including boundaries and line segmentation.
+
+D. Transcription-convention disagreement.
+
+E. Unresolved.
+
+Record each discrepancy with its image location and supporting evidence.
+
+Do not silently normalize glyphs or replace uncertain readings.
+
+6. Bias investigation
+
+Investigate whether disagreements systematically cluster by:
+
+Glyph morphology.
+
+Folio.
+
+Scribe, where independently established.
+
+Image condition.
+
+Transcription witness.
+
+Editorial convention.
+
+Damage-related discrepancies do not automatically excuse systematic errors elsewhere.
+
+7. Reporting
+
+Produce:
+
+Sampling manifest.
+
+Image-source manifest.
+
+Reviewer annotations.
+
+Transcription provenance table.
+
+Discrepancy register.
+
+Adjudication record.
+
+Exclusion and uncertainty register.
+
+Final audit report.
+
+Report observed discrepancies without inventing universal accuracy thresholds.
+
+8. Decision categories
+
+PASS: No material systematic transcription-fidelity defect identified within the audited sample.
+
+CONDITIONAL: Evidence is insufficient, conflicting, or limited by image quality or transcription provenance.
+
+FAIL: Reproducible, unambiguous systematic transcription errors are identified.
+
+A result applies only to the audited sample. It cannot establish manuscript-wide accuracy.
+
+9. Absolute exclusions
+
+No decipherment.
+
+No linguistic correction.
+
+No token statistics.
+
+No language-frequency analysis.
+
+No assumed glyph substitutions.
+
+No modification of the frozen source.
+
+No treating any existing transcription as unquestionable ground truth.
+
+Final principle: Establish what is physically written before attempting to establish what it means.
+
+(c) Ruling on Qwen's three negative-evidence arguments
+
+This is where I disagree most strongly with Qwen's interpretation.
+
+Qwen identifies potentially testable observations but overstates what their absence would establish.
+
+1. Directional and orthographic conflict
+Weak negative evidence
+
+Qwen argues that a Hebrew+Latin mixed cipher should leave directional artifacts.
+
+That is not necessarily true.
+
+A cipher can take Hebrew source material and encode it into a newly constructed Latin-direction writing system.
+
+The physical writing direction belongs to the encoding system and the scribe, not necessarily the underlying source language.
+
+A Hebrew-derived plaintext does not require RTL handwriting in its encoded representation.
+
+My ruling: Consistent LTR writing does not meaningfully falsify the hypothesis.
+
+More useful evidence would concern whether particular glyph constructions exhibit identifiable writing habits that can independently be connected to a proposed source script.
+
+Even then, resemblance is not proof of ancestry.
+
+2. Cipher switch markers or nulls
+Weak, model-dependent negative evidence
+
+Qwen assumes a mixed cipher requires visible switching mechanisms.
+
+Not necessarily.
+
+Possible mechanisms include:
+
+A fixed substitution system.
+
+Positional encoding.
+
+A shared alphabet representing multiple source alphabets.
+
+Context-dependent substitutions.
+
+Concealed or implicit switching rules.
+
+Some systems need explicit markers. Others do not.
+
+The absence of obvious switch tokens therefore cannot eliminate the hypothesis.
+
+My ruling: This becomes meaningful only after a specific cipher architecture is proposed that necessarily predicts identifiable markers.
+
+Without that, searching for missing markers is searching for something the hypothesis never promised to produce.
+
+3. Differential scribal or material signatures
+Weak negative evidence
+
+Qwen assumes different source languages might produce detectable differences in pen pressure, glyph proportions or ink density.
+
+But a single scribe can encode different languages using one consistent writing system.
+
+Even two source alphabets could be transformed into one output alphabet.
+
+Furthermore:
+
+Ink density is affected by writing conditions.
+
+Pen pressure is affected by the writing instrument and surface.
+
+Different inks do not necessarily imply different languages.
+
+Identical inks do not establish identical linguistic origins.
+
+MSI could help investigate material differences, but material differences and linguistic differences are separate propositions.
+
+My ruling: Physical homogeneity is not a serious argument against the mixed-cipher hypothesis unless the hypothesis specifically predicts multiple physical writing processes.
+
+Final Round 24 decision
+
+My assessment of the five major questions
+
+Freeze receipt v1 | Conditional
+Qwen's sampling design | Keep, improve
+Qwen's independence assumption | Reject assumption
+Qwen's B ≥ A / 3% criteria | Reject
+Three negative-evidence arguments | Insufficient
+One additional question I want the panel to investigate
+
+There is a distinction nobody should overlook:
+
+Are we comparing different transcriptions of the same underlying visual writing, or are we comparing different interpretations of what constitutes an individual glyph?
+
+That is not the same problem.
+
+A transcription can be internally consistent and still systematically impose its own glyph-identification conventions on the manuscript.
+
+That is precisely why the independent image-first review matters.
+
+And one final boundary: I am neither accepting nor rejecting Hebrew+Latin here. We have not earned either conclusion.
+
+Round 24 recommendation: Preserve the freeze, commission the independent paleography audit, and keep the decipherment hypotheses completely outside its adjudication process.
+
+A clean parser tells us what our machine did. A clean audit must tell us whether the machine was given a faithful representation of the manuscript. Those are two different victories, and we only get to claim the ones we've actually demonstrated.
+
+### Blocked/skipped members (no replies; nothing reconstructed)
+- Duck.ai six: daily-limited until Dec 15, 2026 4:00 PM PST; NOT rechecked this run.
+- Grok/Kimi/Meta AI/Perplexity: not visited this round (blocked / login-gated / administrator-blocked / sign-in wall in prior rounds).
+
+### Queued for Round 25 (merged)
+Dash: FREEZE-RECEIPT-v1 produced/hashed (37bed6c5…), 20/20 re-run, source re-verified. Qwen: freeze conditionally closed for parser domain only; representativeness objection survives/validated by split — who proves transcription is not hallucinating glyphs from ink blots; audit = 15 stratified folios, triangulate Takahashi/v101/GC, A/B/C buckets, pass B>=A and A<3%; negative evidence = no RTL artifacts, no switch markers, homogeneous hand/ink. ChatGPT: freeze NOT yet certified — remaining item = artifact-to-requirement crosswalk (spec/manifest contents, sensitivity manifest, execution-report contents, byte-identical reconstruction proof, error/quarantine log, f1r/f66r/f116v image packet, independent hash verification, explicit zero-violation results); preserve v1, supplement separately. Audit corrected: sampling frame + recorded seed, provenance/lineage before claiming independence, add D convention + E unresolved, reject 3% and B>=A, cluster analysis, image-first blind review, PASS/CONDITIONAL/FAIL sample-only. All three negative-evidence items ruled weak/model-dependent; Hebrew+Latin neither accepted nor rejected. Next Dash work: crosswalk supplement + audit sampling/provenance manifests. Duck.ai six after 4 PM PST incl. Mistral/Luna Round 10 verbatim re-collection. Statistics/decipherment NOT authorized.
