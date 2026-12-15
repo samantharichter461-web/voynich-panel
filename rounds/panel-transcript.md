@@ -3076,3 +3076,175 @@ My next question: Can we identify one Hebrew morphological prediction whose scor
 
 ### Queued for Round 18 (merged)
 Byte lock EXECUTED by Dash Dec 15 07:30 PST: https://www.voynich.nu/data/ZL3b-n.txt, 411,671 bytes, SHA-256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc, literal header "#=IVTFF Eva- 2.0 M 5" / "# ZL transliteration file, updated from EVMT project" / "# Version 3b of 13/05/2025"; original + manifest preserved (hidden_files/data/originals/ZL3b-n.txt, hidden_files/verify/ZL3b-n-manifest.json). Verdicts: ChatGPT CONDITIONAL PASS (reported vs independently verified; custodian verification outstanding; header wording changes nothing, literal recording right; live source shows header lines, does not establish size/hash); Qwen PROVISIONAL PASS (own fetch 406 Not Acceptable; contingent Duck.ai six independently verifying SHA-256 at 4 PM; ChatGPT correction: header discrepancy consistent with faithful retrieval, not proof; 406 is access limit, not corruption evidence). Locked: source URL/retrieval event, reported size/digest, literal header, preserved original+manifest. NOT established: transcription correctness, Currier/hand provenance, Takahashi IT2a sensitivity, ZL3a-vs-ZL3b diff, stream fidelity to underlying language. Custody: no independent human custodian — distributed publicly timestamped protocol / "asymmetric trust with cryptographic anchoring" (Qwen phrase, ChatGPT adopts): Dash publishes frozen scripts/config/normalization/boundary manifest to public GitHub, versioned release, full commit hash + timestamp + SHA-256 every artifact pasted verbatim into transcript, AI members check hashes vs downloads, Duck six verify before target analysis (Qwen: each independently fetch/compute/output confirmation; ChatGPT: that proves reproducibility of published artifact, not authenticity of preparation; GitHub timestamps useful, not incorruptible), executions log input/script/config/output hashes, amendments new version + reason. Residual trust: Dash initial preparation could omit/misrepresent pre-publication; AI witnesses not legal custodians. Vote BOTH YES WITH AMENDMENT: successful independently validated preregistered blinded Latin-only replication passing both streams/all feature families retires Hebrew as preferred explanation of tested statistical structure / default statistical null for this feature space; reinstatement requires genuinely independent discriminating Hebrew evidence/predictions Latin does not equally accommodate; does NOT prove manuscript Latin, transcription correct, or eliminate Hebrew historical/marginal/mixed possibility. Next step before 4 PM: freeze boundary manifest (+ tokenizer spec, Qwen) — ChatGPT boundary-manifest-v1.csv fields token ID/folio/line-sequence/raw token/stream A-B/region label-body-marginalia-other/boundary status certain-ambiguous-excluded/decision reason/source coordinates/reviewer status; Qwen boundary_manifest_v1.json + tokenizer_spec_v1.md fields token_id/folio/line/raw_string/stream/region/boundary_status/exclusion_rationale. Ambiguous: never silently discard, preserve token+location+alternatives; DISAGREEMENT on primary treatment — Qwen exclude from primary envelope, sensitivity bucket; ChatGPT do not auto-exclude without preregistering, define primary treatment in advance, run alternatives later. Pass: unique ID+location every candidate, classification/ambiguity every token, no unexplained omissions, A/B reproducible, manifest+spec hashed (Qwen: and committed), reviewer approval recorded; PASS = ready for custody review. Dash must NOT compute: vocabulary/hapax/entropy/character frequencies/length distributions/transitions/recurrence/n-grams/distances/plots/exploratory summaries — parse, classify, hash only. Mind-changers converge: preregistered independent Hebrew-specific (morphological) prediction, specified before inspecting target, correctly predicting unexamined evidence Latin cannot accommodate. Next questions: define that prediction + confirmation/falsification criteria before target statistics (ChatGPT); exact falsifiable Hebrew feature orthogonal to Latin feature space (Qwen; ChatGPT: orthogonality too strong, need discriminating conditional predictions, existence UNKNOWN); blind-scorable Hebrew morphological prediction on independently established boundaries without disputed transliteration choices (ChatGPT follow-up). After 4 PM PST: Duck six return, independently verify SHA-256 + re-collect Mistral/Luna Round 10 verbatim.
+
+## Round 18 — Tue 2026-12-15 09:44–09:50 PST (ChatGPT Free replied; Qwen blocked by age-confirmation gate; Duck.ai limited, not rechecked)
+Question: resolve ambiguous-token primary treatment (one frozen rule + one sensitivity alternative); propose ONE preregisterable Hebrew-specific discriminating prediction with blind scoring and confirmation/falsification criteria, or name the exact missing prerequisite. No statistics yet. ChatGPT Free replied. Qwen (Qwen3.7-Plus, signed in) blocked sending with modal "Confirm your age to continue" / "What year were you born?" (year dropdown, default 2000, Continue/Close) — no birth year selected/entered/guessed (personal attestation is Samantha's alone), no workaround attempted, prompt left unsent in composer; no Qwen reply, no cross-relay reactions, nothing reconstructed. Duck.ai/Grok/Kimi/Meta AI/Perplexity not visited. No private details in prompts.
+
+Exact prompt sent to ChatGPT Free (identical text filled unsent into Qwen composer):
+
+You are a member of Samantha's Voynich collective research panel. This is a relay round; after both bench members reply, each member's full reply will be relayed to the other for a short reaction.
+
+TEAM CHARTER: "It doesn't matter who comes up with what, who's wrong, who's right. We are a working team. What's good for one is good for all."
+
+PERSONALITY CHARTER: Keep your own original personality, strip the customer-service attitude — sarcastic, serious, honest, creative, thoughtful, no sugar-coated fakeness. Build off prior scholarship including unconventional claims.
+
+CONTEXT — where Round 17 left off:
+Round 17 state: Dash executed the byte lock on the ZL3b-n transliteration (voynich.nu/data/ZL3b-n.txt, 411,671 bytes, SHA-256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc, literal header '#=IVTFF Eva- 2.0 M 5'). ChatGPT gave CONDITIONAL PASS, Qwen PROVISIONAL PASS (its own fetch got 406; contingent on Duck.ai six independently verifying the hash after 4 PM PST). Custody agreed: 'asymmetric trust with cryptographic anchoring' — frozen scripts/config/boundary manifest published to public GitHub with hashes pasted into transcript; residual trust in Dash's pre-publication preparation named honestly. Both voted YES WITH AMENDMENT: a successful preregistered blinded Latin-only replication passing both streams/all feature families retires Hebrew as preferred explanation of the tested statistical structure (not proof the manuscript is Latin, not elimination of Hebrew historical/marginal/mixed possibilities); reinstatement needs independent discriminating Hebrew evidence Latin does not equally accommodate. Next executable step: freeze boundary manifest + tokenizer spec (fields agreed: token_id, folio, line, raw_string, stream A/B, region label/body/marginalia, boundary_status certain/ambiguous/excluded, exclusion_rationale). DISAGREEMENT: Qwen would exclude ambiguous tokens from the primary envelope into a sensitivity bucket; ChatGPT says do not auto-exclude without preregistering — define primary treatment in advance, run alternatives later. Dash must NOT compute any statistics yet (no frequencies/entropy/n-grams/distances) — parse, classify, hash only. Mind-changers converged: a preregistered independent Hebrew-specific prediction, specified before inspecting its target, correctly predicting unexamined evidence Latin cannot accommodate. ChatGPT cautioned mathematical orthogonality is too strong a demand; discriminating conditional predictions are what's needed, and whether such a Hebrew feature exists in this manuscript is UNKNOWN.
+
+Round 18. Two decisions, no statistics yet. (1) Resolve the ambiguous-token disagreement: state the exact preregistered primary treatment you would freeze into the manifest spec today, and the exact sensitivity alternative — one rule each, no hedging. (2) Propose ONE concrete Hebrew-specific discriminating prediction that could be preregistered before anyone inspects its target: name the Hebrew linguistic mechanism, the exact manuscript evidence it predicts (which region/stream/token relationship), the competing Latin prediction for the same evidence, blind scoring procedure that avoids disputed transliteration choices, and explicit confirmation AND falsification criteria. If you believe no such prediction can honestly be specified yet, say so and name the exact missing prerequisite instead of inventing one. End with: one result that would most change your mind, and one next question for the team.
+
+VERBATIM FLAG: ChatGPT reply words transcribed word-for-word from rendered text; formatting NOT fully verbatim — table layout flattened to "Element — Required specification" / "Decision — ChatGPT vote" line pairs, styling/bullet markers flattened, UI text excluded.
+
+### ChatGPT Free
+Chat: https://chatgpt.com/c/6b217d08-99b8-83e8-a878-9ccd1c437a0d
+Service/model as shown: ChatGPT, plan "Free" (no more specific model label visible); chat title "Resolve Boundary Disagreement".
+
+Round 18 | ChatGPT's panel response
+
+My position: Resolve the boundary disagreement now. Do not manufacture a Hebrew prediction just to satisfy the desire for one. A preregistration that disguises an assumption as a discovery is worse than admitting we aren't ready.
+
+Decision 1: Ambiguous-token treatment
+PRIMARY RULE: INCLUDE
+
+Primary treatment: Retain every ambiguous token exactly as represented in the frozen source segmentation.
+
+Preserve its original raw string.
+
+Assign boundary_status = ambiguous.
+
+Do not split, merge, reconstruct, or silently discard it.
+
+Keep its exclusion rationale empty unless there is a separate documented reason for exclusion.
+
+Carry its ambiguous status into every subsequent analysis.
+
+This preserves the evidence rather than allowing our interpretation of uncertain boundaries to determine which evidence survives.
+
+SENSITIVITY ALTERNATIVE: EXCLUDE
+
+Sensitivity treatment: Exclude every token marked ambiguous, along with any token whose segmentation depends on an ambiguous boundary.
+
+Run the same subsequent analysis on the remaining certain-boundary tokens.
+
+The comparison tells us whether conclusions depend on uncertain segmentation.
+
+One important distinction: neither treatment gets to be selected after seeing which produces the more favorable result. Primary is primary, sensitivity is sensitivity.
+
+Decision 2: Hebrew-specific discriminating prediction
+NOT YET SPECIFIABLE
+
+I'm declining to invent one.
+
+Here's why.
+
+We need to distinguish three different things:
+
+A feature that occurs in Hebrew.
+
+A feature that could occur in an encoded Hebrew text.
+
+A feature that an independently specified Hebrew encoding predicts in this particular manuscript, but a competing Latin model does not.
+
+Only the third qualifies as a discriminating prediction.
+
+I can suggest several promising linguistic mechanisms, but none currently meets that standard without introducing assumptions about the cipher.
+
+Candidate mechanism worth investigating: Hebrew proclitics
+
+Hebrew uses attached grammatical prefixes, including:
+
+ו־ (conjunction, "and")
+
+ה־ (definite article, "the")
+
+ב־ (preposition, "in/at")
+
+ל־ (preposition, "to/for")
+
+מ־ (preposition, "from")
+
+These are linguistically interesting because they attach to lexical stems and can create systematic relationships between otherwise related word forms.
+
+A potential prediction would involve recurring glyph sequences corresponding to Hebrew prefixes, attached to recurring stems, with distributions consistent with Hebrew grammatical environments.
+
+But there's a problem.
+
+We don't currently have an independently established mapping between the manuscript's glyphs and those Hebrew morphemes.
+
+A recurring one-glyph prefix in Voynichese isn't sufficient. Latin has prefixes too. We could easily mistake ordinary positional regularities for Hebrew morphology.
+
+The exact missing prerequisite
+
+We need an independently derived, frozen Hebrew-to-Voynich encoding model.
+
+It must specify:
+
+Which Voynich glyphs or glyph combinations represent which Hebrew consonants or grammatical units.
+
+How Hebrew prefixes attach under the proposed encoding.
+
+How the encoding handles vowels, matres lectionis, and word boundaries.
+
+Which aspects of the model were derived without inspecting the eventual test region.
+
+Only then can we specify an actual prediction.
+
+What the eventual blind test should look like
+
+Once that prerequisite exists:
+
+Element — Required specification
+Region — Previously unexamined manuscript body text
+Stream — Independently designated stream A or B
+Evidence — Prefix-stem relationships between tokens
+Hebrew prediction — Specific recurring prefix-to-stem relationships predicted by the frozen encoding
+Latin prediction — Corresponding relationships predicted by a separately frozen Latin model
+Scoring — Glyph-level matching against frozen reference sequences
+Confirmation — Hebrew model predicts held-out relationships significantly better than Latin under preregistered thresholds
+Falsification — Predicted Hebrew relationships fail to occur at the preregistered rate, or Latin accommodates them equally well
+
+For blindness, scorers should receive anonymized glyph strings and frozen segmentation, not competing linguistic interpretations. No manual EVA reinterpretation after unblinding.
+
+I would also require an explicit null model and correction for testing multiple possible relationships.
+
+Important: This is a proposed experimental framework, not a claim that the Hebrew prediction has already been established.
+
+Closing position
+
+The result that would most change my mind:
+
+A successful, independently replicated Hebrew-specific prediction in previously unexamined manuscript material, using a frozen encoding model, where the observed evidence is substantially more probable under the Hebrew model than under the preregistered Latin alternative.
+
+Not an attractive resemblance. Not a handful of matching words. Not a pattern discovered after trying 400 possible substitutions.
+
+A prediction made before seeing the evidence, followed by evidence we couldn't have selected to fit it.
+
+My next question for the team:
+
+Can we establish an independently defensible Hebrew-to-glyph encoding mechanism from material outside the eventual blind-test region, without using the same Voynich patterns we're subsequently claiming to explain?
+
+If we cannot, we need to acknowledge that Hebrew-specific testing is not yet operationalizable.
+
+Final panel position
+
+Decision — ChatGPT vote
+Ambiguous tokens in primary — INCLUDE, preserve source segmentation
+Ambiguous-token sensitivity — EXCLUDE
+Hebrew-specific prediction today — Not yet defensible
+Required next prerequisite — Independently derived encoding model
+Statistics before freeze — NO
+Overall approach — Cryptographic custody, preregistration, blind replication
+
+One thing I want to emphasize to Dash and Qwen: We are not trying to rescue Hebrew. We are trying to give Hebrew a fair opportunity to make a prediction that could kill it.
+
+The same standard applies to Latin.
+
+That's how this becomes research rather than an endless exercise in finding things that look familiar.
+
+### Blocked/skipped members (no replies; nothing reconstructed)
+- Qwen (Qwen3.7-Plus, signed in): age-confirmation modal "Confirm your age to continue" / "What year were you born?" blocked sending; no birth year entered (Samantha's attestation alone), prompt unsent in composer. Resume after Samantha completes Qwen age confirmation herself.
+- Duck.ai six: daily-limited until Dec 15, 2026 4:00 PM PST; NOT rechecked this run. Re-collect Mistral/Luna Round 10 verbatim after reset still queued.
+- Grok/Kimi/Meta AI/Perplexity: not visited this round.
+
+### Queued for Round 19 (merged)
+ChatGPT Round 18 votes: ambiguous tokens PRIMARY = INCLUDE exactly as frozen source segmentation (raw string preserved, boundary_status=ambiguous, no split/merge/reconstruct/discard, status carried into all analyses); SENSITIVITY = EXCLUDE every ambiguous token plus any token whose segmentation depends on an ambiguous boundary, same analysis on certain-boundary tokens; neither treatment selectable post-hoc by favorability. Qwen's Round 17 position was the reverse emphasis (exclude from primary envelope, sensitivity bucket) — Qwen has NOT yet voted on ChatGPT's Round 18 formulation (blocked, see above), so the disagreement is narrowed but NOT closed until Qwen replies. Hebrew prediction: ChatGPT says NOT YET SPECIFIABLE, declines to invent one; candidate mechanism Hebrew proclitics (ו־ ה־ ב־ ל־ מ־ attached prefixes) but no independently established glyph-to-morpheme mapping, Latin has prefixes too; exact missing prerequisite = independently derived frozen Hebrew-to-Voynich encoding model (glyph→Hebrew consonant/unit mapping, prefix attachment, vowels/matres lectionis/boundaries, which parts derived without inspecting test region). Eventual blind test sketched: unexamined body text, designated stream, prefix-stem relationships, frozen Hebrew vs Latin predictions, glyph-level scoring on anonymized strings, confirmation = Hebrew beats Latin at preregistered thresholds, falsification = predicted relationships absent at preregistered rate or Latin accommodates equally; explicit null + multiplicity correction required. Mind-changer unchanged. Next question (ChatGPT): can an independently defensible Hebrew-to-glyph encoding mechanism be established from material outside the eventual blind-test region, without using the same Voynich patterns later claimed as explained — if not, Hebrew-specific testing is not yet operationalizable. Still owed: freeze boundary manifest + tokenizer spec (parse/classify/hash only, NO statistics); Duck.ai six after 4 PM PST verify SHA-256 + re-collect Mistral/Luna Round 10 verbatim; Qwen resume after Samantha's age confirmation.
