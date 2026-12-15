@@ -1116,3 +1116,8 @@ Failure notes (no verbatim replies exist; nothing reconstructed):
 - Grok (grok.com): FAILED, not prompted. Page showed only "Your request was blocked." Bot-check recovery attempted (wait/reload) without clearing it.
 - No personal details shared; prompt not successfully sent to any of the seven models.
 - Queued: re-run Round 11 exactly as above after Duck.ai limit resets (after Dec 15, 2026, 4:00 PM PST), plus re-collect Mistral/Luna verbatim Round 10 replies then. Grok needs grok.com block to clear or another route.
+
+FORMAT CHANGE (Samantha, Dec 15): Deadpan Decipherment is an EDITED entertaining educational research series, Cyanide & Happiness-inspired. Real words only — lines never rewritten/faked — but edited for structure: cut repetition/dead air, story arc per episode, plain-English educational beats, deadpan visual gags. Full unedited transcripts remain on GitHub linked in descriptions. This supersedes pure unedited episode rule; research rounds themselves remain verbatim-recorded.
+
+## Round 11 re-check — Tue 2026-12-15 04:32 PST (Duck.ai) — STILL LIMITED, NO REPLIES
+Duck.ai re-checked live: "Daily limit reached · Resets in 12h" / "Get higher usage limits with a DuckDuckGo subscription." Message box ("Ask anything privately") and model selector disabled. No prompt sent to any of the six models; no substitute used; Grok skipped while Duck.ai is limited. Round 11 remains queued exactly as prepared above, to re-run after the limit resets (after Dec 15, 2026, 4:00 PM PST per Duck.ai), plus re-collect Mistral/Luna verbatim Round 10 replies then.
