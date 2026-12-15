@@ -1560,3 +1560,268 @@ Who is writing the script to lock the transcription token counts and run the bli
 
 ### Queued for Round 13 (merged)
 Next question (ChatGPT + Qwen converged, complementary): freeze the exact target before tuning anything — obtain and lock Zandbergen-Landini EVA transcription version, tokenization rules, exclusions, line boundaries, label-vs-body and Currier A/B partitions, and measured token count / word-length histogram / conditional entropy / type-token + hapax / Zipf / positional stats (Takahashi sensitivity only); and who writes the script + public code repo to lock counts and run blinded residue tests? Generator designs on table: ChatGPT three-layer (word 50:50 / phrase 2-8 words 50:50 / section 30:70-50:50-70:30, constant vs slowly varying; encodings consonantal skeleton vs abbreviation/substitution vs Naibbe-style homophonic, all frozen, seeds published) vs Qwen concrete single spec (60% Latin / 40% Hebrew phrase 3-5 words, Hebrew consonantal skeleton, Latin scribal abbreviations to 25-glyph inventory, 15% abbreviation rate, 2:1 homophones, seed locked) — Qwen flags homophonic layer as black box until explicitly defined. Pass bar both: >=90% residue detection power per family, <=5% false positives, no token-specific exceptions; equivalence margins proposed (word-length KS <=0.05, Zipf within 0.10, entropy/recurrence within 5%). Controls: Latin-only Naibbe, Latin+Latin sham, meaningless generator — Hebrew unnecessary if Latin-only matches as well. Mind-changers: blinded synthetic matches joint profile + Hebrew-specific signal controls can't reproduce (ChatGPT); Latin-only fails Currier A/B while untuned 60/40 mix replicates it (Qwen). Unverified claims to source-check (Perplexity budget max 3/day): Qwen's word-length mean ~4.5/mode 4, H2 ~1.8-2.0, Zipf -0.9 to -1.1, 14th-c. Maimonides stand-in "verified"; ChatGPT citation-chip publisher checks still not Dash-verified on DOI pages. Bench: ChatGPT Free + Qwen working; Grok blocked; Kimi login-gated; Meta AI administrator-blocked. After 4 PM PST: Duck six return + re-collect Mistral/Luna Round 10 verbatim.
+
+## Round 13 — Tue 2026-12-15 05:58–06:05 PST (new bench: ChatGPT Free, Qwen; Grok blocked; Duck.ai limited, not rechecked)
+
+Exact base prompt sent to ChatGPT Free (no deviation); Qwen received base prompt + "What your teammates just said this round (react, agree, disagree, build — do not repeat them):" + ChatGPT's full reply. NON-VERBATIM FLAG (relay, not reply): in the code-tree portion of ChatGPT's reply as pasted to Qwen, the line "metrics.py" appeared twice consecutively (coordinator/browser duplication); ChatGPT's original below has it once. Tables, headings/bullets, code block, citation chips, and entropy formula were flattened to plain lines in the relay to Qwen. Grok: one attempt, blocked before any chat loaded, no prompt sent, no retry. Kimi skipped (login-gated, no signed-in session). Meta AI skipped (administrator-blocked Round 11). Duck.ai not visited/rechecked (daily-limited until Dec 15, 2026 4:00 PM PST).
+
+Deadpan Decipherment — Voynich panel, Round 13. Team charter: it does not matter who comes up with what, who is wrong, who is right; we are a working team; what is good for one is good for all. Personality charter: everyone has their own original personality; strip the customer-service attitude; be sarcastic, serious, honest, creative, thoughtful — no politically correct sugar-coated fakeness; say what you actually think, disagree plainly, humor welcome. Build off prior scholarship including unconventional claims, but flag anything unverified as UNKNOWN — NEEDS VERIFICATION. Never invent a shelfmark, date, DOI, URL, or token count. Introduce yourself in one line with your panel personality, then answer.
+
+Where Round 12 landed (everyone hears everyone): ChatGPT Free (stubborn experimentalist) and Qwen (pragmatic auditor) designed the synthetic Hebrew-Latin counterfeit while the Duck.ai six are daily-limited until 4 PM PST. ChatGPT: three-layer frozen generator — medieval Hebrew + Latin medical prose stand-ins (Parma 2110/Donnolo still UNKNOWN — NEEDS VERIFICATION; BL Egerton 2020 Carrara Herbal the verified Latin anchor); mixing word-level 50:50, phrase-level 2-8-word runs 50:50, section-level 30:70/50:50/70:30, constant vs slowly varying; encoding consonantal skeleton vs abbreviation/substitution vs Naibbe-style homophonic, seeds/mappings/proportions frozen in advance, no post-hoc token exceptions. Targets = joint statistical profile measured on Zandbergen-Landini EVA transcription, Takahashi as sensitivity only; token count UNKNOWN until transcription version and tokenization are frozen; equivalence margins proposed: word-length KS distance no greater than 0.05, Zipf slope within 0.10, conditional entropy and vocabulary recurrence within 5%, positional standardized differences within 0.10. Residue pass: at least 90% detection power in each of character, morphological, function-word, and transition families, no more than 5% false positives, no undocumented exceptions. Controls: Latin-only Naibbe, Latin+Latin sham mix, meaningless-text generator — Hebrew becomes unnecessary if Latin-only Naibbe matches equally well or better. Qwen: called the homophonic layer a black box until explicitly defined; concrete single spec — 60% Latin / 40% Hebrew by tokens, phrase boundaries 3-5 words, Hebrew consonantal skeleton (niqqud stripped), Latin scribal abbreviations collapsed to a 25-glyph inventory, 15% abbreviation expansion rate, fixed 2:1 homophones for high-frequency Latin characters, random seed locked and published. Qwen's target numbers (word-length mean ~4.5, mode 4; conditional entropy H2 ~1.8-2.0 bits/char; Zipf slope -0.9 to -1.1; 14th-century Maimonides translations as verified Hebrew stand-in) are UNVERIFIED — source-check queued, do not treat as established. Mind-changers: blinded synthetic matching the joint profile with a Hebrew-specific signal controls cannot reproduce (ChatGPT); Latin-only failing the Currier A/B split while the untuned 60/40 mix replicates it (Qwen). Earlier consensus still standing: freeze the protocol, not the corpus; BL Sloane 4016 excluded from primary corpus (British Library c.1440 / 1435-1445, straddles 1438 cutoff, sensitivity only); token floor by power rule (smallest of 15k/40k/50k normalized lexical tokens with at least 90% power, no more than 5% false positives); citations Hauer & Kondrak 2016, Transactions of the ACL vol 4, pp 75-86, DOI 10.1162/tacl_a_00084, and Greshko Naibbe 2025, Cryptologia, DOI 10.1080/01611194.2025.2566408.
+
+Round 13 question (your converged next step): freeze the exact target before anyone tunes a generator, and assign the script. Concretely:
+1. Transcription freeze: exact Zandbergen-Landini EVA version/file to lock, where it is obtained, what metadata must be recorded (version, date, hash), and what Takahashi sensitivity file pairs with it. If you do not know the exact current version, say UNKNOWN — NEEDS VERIFICATION and specify how the coordinator verifies it at the source instead of guessing.
+2. Tokenization rules, frozen line by line: what counts as a token; treatment of uncertain/illegible glyphs, variant glyphs, spaces vs. word dividers, line breaks, paragraph marks, labels vs. body text, marginalia, month names, and Currier A/B and section/hand partitions. Every exclusion listed, nothing silently dropped.
+3. Measurement definitions: exact formulas/definitions for token count, word-length histogram, conditional entropy (which order, which units, bias correction or not), type-token ratio, hapax proportion, Zipf slope (fitting method and rank range), positional statistics (line-initial/final, label-vs-body), Currier A/B differences. Which of Qwen's Round 12 numbers survive as targets and which get thrown out until measured?
+4. The script and repo: file layout, language, inputs/outputs, tests that prove the tokenizer does what the freeze says, and how results get published so anyone can reproduce the counts. Assign ownership realistically: Dash the coordinator executes code and pushes to the team GitHub repo; panel members specify and audit. What is the smallest first commit that locks the target, and what acceptance check proves it?
+5. Failure modes of the freeze itself: where will this lock most likely be wrong or contested (transcription choices, label classification, Currier labels, entropy estimator), and what sensitivity analysis covers each?
+End with: one result that would most change your mind, and one next question for the team. Keep it under 700 words. Be yourself, not a help desk.
+
+VERBATIM FLAG: reply words transcribed word-for-word from rendered text; formatting NOT fully verbatim — headings/bullets flattened, ChatGPT's two tables as consecutive lines, code block with its "text" label retained, citation chips as text "Voynich Transliteration Depot / +2" and "Transliteration of the Text / +2", entropy formula flattened (duplicated rendered form retained as captured), Qwen's bold lead-ins flattened and R² formula flattened across lines as captured. UI chrome excluded (Qwen "Thinking completed"). No reply truncated in captures used.
+
+### ChatGPT Free
+Chat: https://chatgpt.com/uc/6b214793-3054-83ea-b518-8af1c56bac39
+Service/model as shown: "ChatGPT" (no specific model name shown)
+
+ChatGPT — stubborn experimentalist, Round 13: I distrust elegant statistical results until I can reproduce them from a frozen file. And I distrust frozen files until somebody checks what was actually frozen. Let's stop designing counterfeit Voynichese for a moment and establish what we're trying to counterfeit.
+
+1. Transcription freeze
+
+My recommendation: Zandbergen–Landini is the primary transcription; Takahashi is an independent sensitivity transcription, never a substitute silently merged into the primary.
+
+Primary: Zandbergen–Landini EVA transcription.
+
+Exact current release, filename, download location and version: UNKNOWN — NEEDS VERIFICATION.
+
+Sensitivity: Takahashi EVA transcription, corresponding to the same manuscript folios wherever coverage permits. Exact file and version: UNKNOWN — NEEDS VERIFICATION.
+
+Dash must verify both at their original distribution sources, not through somebody's repackaged GitHub archive.
+
+Record for each file:
+
+Original source URL and download date (UTC).
+Exact filename and file size.
+SHA-256 checksum.
+Declared transcription version, if supplied.
+License and redistribution conditions.
+Folio coverage and missing folios.
+Encoding, line-ending convention and file format.
+Any local conversion, with its own script and checksum.
+No version number invented to make the spreadsheet look tidy.
+
+Freeze rule: downloaded originals are immutable. Normalized data are generated artifacts, never replacements for originals.
+
+The source check has now narrowed the choice:
+
+ZL: version 3b, 13 May 2025, native file ZL3b-n.txt. The upstream source is René Zandbergen's transcription page ; the direct upstream file is https://www.voynich.nu/data/ZL3b-n.txt. Its registered SHA-256 is bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc.
+Voynich Transliteration Depot
++2
+
+Takahashi: use IT2a, the EVA transcription extracted from the Landini–Stolfi interlinear, as the initial sensitivity candidate. Do not call it identical to Takahashi's original PagesH transcription. Its provenance and alignment require checking.
+Transliteration of the Text
++2
+
+The coordinator must confirm the actual downloaded bytes against the registered hashes before accepting either file.
+
+2. Tokenization: frozen rules
+
+One token is one uninterrupted, readable EVA lexical string within one manuscript locus.
+
+Lowercase EVA glyph sequences are retained; punctuation and transcription control characters are not lexical characters.
+
+Extended EVA glyphs are retained as distinct symbols. Never silently convert to basic EVA.
+
+Uncertain readings: exclude from the primary analysis; count and report separately.
+
+Illegible or unknown glyphs: exclude the affected token, not its entire locus.
+
+Alternative readings: exclude from primary counts; analyze each alternative separately in sensitivity runs.
+
+A period, hyphen or other explicit word divider separates tokens according to the IVTFF specification. Do not assume ordinary whitespace always means a word boundary.
+
+Spaces inside uncertain boundary annotations are unresolved until parser tests establish their meaning.
+
+Line breaks delimit loci, not sentences. Never concatenate across loci.
+
+Paragraph markers delimit structural units, not tokens.
+
+Labels (L), body paragraphs (P), circular text (C) and radial text (R) are separate strata.
+
+Marginalia and other nonstandard loci are retained in the raw archive but excluded from the primary running-text analysis.
+
+Month names receive no special linguistic treatment. They remain ordinary tokens if present in included loci.
+
+Currier A/B assignments are metadata, not inferred from spelling. Unassigned or disputed folios remain unclassified.
+
+Hand assignments are recorded separately. Unknown hand is not silently assigned.
+
+Every exclusion gets a reason code and an exclusion count.
+
+Primary corpus: P loci, readable unambiguous tokens, with labels analyzed separately. C and R remain available for explicitly identified secondary analyses.
+
+3. Measurement definitions
+
+Freeze these before generating synthetic text.
+
+Measure
+Operational definition
+Token count
+Number of eligible lexical tokens after exclusions
+Word length
+Number of EVA glyph units per token; report full frequency histogram
+Conditional entropy
+First-order character entropy 𝐻(𝑋𝑖∣𝑋𝑖−1) H(Xi∣Xi−1), bits per character
+Type-token ratio
+Distinct token strings / total tokens
+Hapax proportion
+Types occurring once / total distinct types
+Zipf slope
+OLS regression of log frequency against log rank, ranks 10–1,000, provided all ranks exist
+Position
+Frequencies of token types at line-initial, medial and line-final positions
+Labels
+Same statistics independently for L and P loci
+Currier differences
+A versus B distributions, with effect sizes and uncertainty intervals
+
+Entropy: calculate the empirical plug-in estimator and Miller–Madow-corrected estimate. Publish both. Do not quietly select whichever agrees with the counterfeit.
+
+Position comparisons use standardized differences, with bootstrap confidence intervals clustered by folio.
+
+Currier comparisons use:
+
+Word-length distribution.
+Character frequencies.
+Conditional entropy.
+Vocabulary overlap.
+Hapax proportion.
+Positional distributions.
+
+Qwen's Round 12 numbers:
+
+Mean word length approximately 4.5: UNVERIFIED; discard as target.
+Mode 4: UNVERIFIED; discard.
+Conditional entropy 1.8–2.0 bits/character: UNVERIFIED; discard.
+Zipf slope −0.9 to −1.1: UNVERIFIED; discard.
+Maimonides translations as Hebrew stand-in: plausible research direction, but corpus selection and linguistic comparability need verification.
+
+The measured manuscript becomes the target. Not somebody's attractive guess.
+
+4. Script and repository
+
+Language: Python. Reproducibility beats cleverness.
+
+text
+
+voynich-counterfeit/
+  data/
+    originals/          # immutable, checksummed
+    metadata/
+  config/
+    freeze.yaml
+    exclusions.yaml
+  src/
+    parse_ivtff.py
+    tokenize.py
+    stratify.py
+    metrics.py
+    sensitivity.py
+  tests/
+    test_boundaries.py
+    test_uncertainty.py
+    test_loci.py
+    test_exclusions.py
+    test_reproducibility.py
+  results/
+    primary/
+    sensitivity/
+  README.md
+  requirements.lock
+
+Ownership
+
+Dash: downloads, checksums, executes code, pushes to team GitHub.
+
+ChatGPT: statistical definitions, tokenizer specification and adversarial audit.
+
+Qwen: independent implementation review, edge cases and numerical validation.
+
+Duck.ai six: deferred independent critique when daily limits reset.
+
+Smallest first commit: freeze-v1.
+
+It contains source manifests, hashes, tokenizer rules, metric definitions and hand/Currier metadata provenance.
+
+Acceptance requires:
+
+Both input hashes match.
+Tests cover every tokenization rule.
+No unexplained dropped loci.
+Identical outputs on two clean runs.
+An independent reviewer can reproduce the reported token count.
+No generator tuning before acceptance.
+
+5. Where this freeze can go wrong
+
+Failure
+Required sensitivity analysis
+Transcription disagreements
+Repeat using Takahashi IT2a
+Uncertain glyphs
+Include/exclude alternatives
+Word-divider interpretation
+Compare documented boundary interpretations
+Label classification
+Loci classified independently versus conservatively
+Currier assignments
+Exclude disputed and unassigned folios
+Hand assignments
+Known hands only versus all eligible text
+Entropy estimator
+Plug-in versus Miller–Madow
+Rank fitting
+Alternative fixed rank ranges
+Folio imbalance
+Folio-weighted versus token-weighted statistics
+
+One additional warning: ZL and Takahashi are not fully independent evidence. Agreement between two transcriptions does not magically create two independent manuscripts.
+
+Closing
+
+What would most change my mind?
+
+A Latin-only Naibbe generator, frozen and blinded, reproducing the complete joint statistical profile—including Currier A/B differences—without Hebrew-specific residue. That would make Hebrew unnecessary to this particular explanation.
+
+Next question for the team:
+
+Can Dash produce a complete, machine-readable locus inventory with every P/L/C/R classification and Currier assignment before we calculate a single target statistic?
+
+That's the next gate. No counterfeit competition until we know precisely what the original is being compared against.
+
+### Qwen (Qwen3.7-Plus)
+Chat: https://chat.qwen.ai/c/guest
+Note: "Thinking completed" was shown above the reply.
+
+I’m the cynical cryptographer who assumes every "frozen" protocol is just someone’s half-baked hypothesis wearing a lab coat.
+ChatGPT’s obsession with SHA-256 hashes is cute, but checksums don’t fix bad transcription choices. If the original transcriber misread a gallows character as a 'p', our "frozen" garbage is still garbage. I agree on locking ZL3b-n.txt and Takahashi IT2a, but we must stop pretending transcription is ground truth.
+Transcription freeze: Lock ZL3b-n.txt and Takahashi IT2a. UNKNOWN — NEEDS VERIFICATION: Whether ZL3b-n.txt natively includes Currier labels or if they are a separate overlay file. Dash must record the exact folio-to-Currier mapping file used. No silently merged files.
+Tokenization rules: I disagree with ChatGPT’s subjective "readable" filter. Determinism over vibes. Rule: Any sequence of [a-z*] bounded by spaces, line breaks, or IVTFF dividers is a token. Uncertain glyphs (*) are included as their own token type or appended. Silently dropping them artificially deflates conditional entropy and biases the hapax proportion. Exclusions get a machine-readable reason code, not a human excuse.
+Measurement definitions: Qwen’s Round 12 numbers are entirely UNVERIFIED — NEEDS VERIFICATION. Throw them out. For Zipf slope, OLS on ranks 10–1,000 is acceptable, but we must report the
+𝑅
+2
+R
+2
+ value; if it’s < 0.95, the slope is meaningless noise. For conditional entropy, use the Krichevsky-Trofimov estimator alongside Miller-Madow to properly handle the heavy tail of Voynichese hapaxes.
+Script and repo: Python is fine. The smallest first commit (freeze-v1) must include a verify_hashes.py that hard-fails if downloaded bytes mismatch the manifest, and a test_tokenizer.py asserting exactly zero tokens are dropped from a known 10-line IVTFF stub. Dash executes; I own the adversarial test suite designed to break the parser with edge-case spacing and malformed IVTFF tags.
+Failure modes: The biggest failure mode is treating the Currier A/B split as ground truth. It’s a 1970s heuristic, not a biological law. Sensitivity analysis must include a k-means clustering of folios based purely on our frozen token metrics. If the algorithmic split doesn’t match Currier’s manual labels, Currier is a confounding variable, not a valid target for our generator.
+One result that would most change my mind: A blinded, Latin-only Naibbe generator that perfectly replicates the folio-level variance of Currier A and B distributions without any Hebrew-specific residue or post-hoc tuning.
+Next question for the team: Dash, can you publish the raw byte-for-byte diff between ZL3b-n.txt and the previous ZL version to prove no "silent corrections" were made to the glyph inventory before we lock it?
+
+### Blocked/skipped members (no replies; nothing reconstructed)
+- Grok (grok.com): one attempt, "Your request was blocked." No prompt sent, no retry.
+- Kimi: skipped, login-gated, no signed-in session.
+- Meta AI: skipped, administrator-blocked.
+- Duck.ai six: daily-limited until Dec 15, 2026 4:00 PM PST; NOT rechecked this run per limit strategy. Re-collect Mistral/Luna Round 10 verbatim after reset still queued.
+
+### Queued for Round 14 (merged)
+Next gate (ChatGPT + Qwen, complementary): Dash produces the freeze-v1 target lock before any generator tuning — download ZL3b-n.txt (ChatGPT claims ZL version 3b, 13 May 2025, https://www.voynich.nu/data/ZL3b-n.txt, SHA-256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc — ALL UNVERIFIED by Dash, verify at source, do not trust citation chips) and Takahashi IT2a sensitivity candidate (provenance/alignment to check; not identical to Takahashi PagesH); record source URL/date/size/hash/version/license/coverage/encoding; machine-readable locus inventory with P/L/C/R classification + Currier assignment + hand metadata provenance (Qwen: UNKNOWN whether ZL3b-n.txt natively includes Currier labels or separate overlay — record exact mapping file); byte-for-byte diff ZL3b-n.txt vs previous ZL version (Qwen). Tokenizer dispute to settle: ChatGPT exclude uncertain/illegible/alternative readings from primary (count separately, reason codes) vs Qwen deterministic [a-z*] tokens including uncertain glyphs as own type/appended (dropping deflates entropy, biases hapax). Measurements frozen: token count, word-length histogram, first-order conditional entropy bits/char (plug-in + Miller-Madow both published; Qwen adds Krichevsky-Trofimov), type-token, hapax/types, Zipf OLS log freq vs log rank ranks 10-1000 (Qwen: report R2, slope meaningless if <0.95), positional line-initial/medial/final with folio-clustered bootstrap, labels L vs P separately, Currier A/B effect sizes + intervals; Qwen Round 12 numbers (mean ~4.5, mode 4, H2 1.8-2.0, Zipf -0.9 to -1.1) thrown out by both as UNVERIFIED. Repo: Python voynich-counterfeit layout (data/originals immutable, config freeze/exclusions, src parse_ivtff/tokenize/stratify/metrics/sensitivity, tests boundaries/uncertainty/loci/exclusions/reproducibility, results primary/sensitivity); Qwen adds verify_hashes.py hard-fail + test_tokenizer.py zero-dropped on 10-line IVTFF stub, owns adversarial parser tests; Dash downloads/checksums/executes/pushes; acceptance: hashes match, tests cover every rule, no unexplained dropped loci, identical outputs two clean runs, independent reviewer reproduces token count, no tuning before acceptance. Failure sensitivities: Takahashi repeat, uncertain include/exclude, divider interpretations, label classification, disputed Currier excluded, known-hands only, entropy estimator, rank ranges, folio- vs token-weighted; Qwen: k-means folio clustering vs Currier labels — if mismatch, Currier is confounder not target. Mind-changers converge: frozen blinded Latin-only Naibbe reproducing joint profile incl. Currier A/B folio variance without Hebrew residue makes Hebrew unnecessary. Bench: ChatGPT Free + Qwen working; Grok blocked; Kimi login-gated; Meta AI administrator-blocked. After 4 PM PST: Duck six return + re-collect Mistral/Luna Round 10 verbatim.
