@@ -679,3 +679,171 @@ Next question: can we pre-register the exact calibration family and hold-out sch
 
 ### Queued for Round 9 (merged)
 Freeze package before any synthetic run or held-out inspection: which independent non-Voynich Hebrew and Latin corpora define both generators (Luna); lock gpt-oss phoneme-level vowel-dropping rule + word-length prediction as separate arm (Claude); pre-register exact calibration family + hold-out/disjoint-statistic scheme so p estimator cannot learn Currier A/B (GPT-5.4 mini); add section-specific-p / hand-uniform synthetic condition and compare joint JSD-I + phonotactic divergence (gpt-oss); if section model wins, test p correlation with Romance month-name frequency (Gemma) and quantify phonetic-vs-glyph interpretation (Mistral). Source-check corpus choices against published scholarship (Perplexity) if needed.
+ANIMATION STYLE (Samantha, Dec 15): quirky cartoon stick-figure animation inspired by popular YouTube stick-figure animations; original style, no copying specific creators. Episodes ~45 min from beginning, verbatim word-for-word, no narration/paraphrase/trimming.
+
+
+## Round 9 — Tue 2026-12-15 03:38–03:51 PST (Duck.ai + Perplexity)
+Question: Freeze package before any synthetic run or held-out inspection: (1) independent non-Voynich Hebrew and Latin/Romance corpora (named, date/region/genre match), exclusions/leakage rules, fallbacks; (2) locked phoneme-level arm (vowel-dropping, final forms, abbreviations) + quantitative word-length/internal-initial predictions vs minimal-glyph; (3) exact calibration family + hold-out/disjoint-statistic scheme so p estimator cannot learn Currier A/B; (4) section-specific-p/hand-uniform synthetic condition, predicted JSD-I + phonotactic divergence vs Round 8 models; (5) if section wins, p correlation with Romance month-name frequency, phonetic-vs-glyph evidence. Mind-changer + one next question each.
+All six Duck.ai free models answered separately, no substitutes/sign-ups/payments, no personal details; no distinct chat URL visible (https://duck.ai/ for all). Perplexity consulted free after Duck models (input would not accept long paste; condensed question typed), so NOT relayed into Duck prompts this round; answer partial, citation markers empty — see end.
+
+### Claude Haiku 5.5
+Chat: https://duck.ai/
+
+**Freeze package: pre-registration draft**
+
+**1. Generators and corpora.** Hebrew: (a) Immanuel of Rome, *Mahberot* (c.1300, Italy) + *Tov ha-Levanon* ethics fragments; (b) Nathan ben Yehiel, *Arukh* medical glosses (Rome, 1101, but lexical); (c) Shlomo ha-Kohen medical responsa (14th c. northern Italy, via *Otzar ha-Poskim* digital). Latin/Romance: (a) *Liber de Herbis* (Padua, c.1400, BL Sloane 4016, digitized); (b) Pietro d'Abano, *Conciliator* (Padua 1310) + *De venenis*; (c) *Tractatus de Herbis* (Salerno, c.1300); (d) Italian vernacular: *Erbario* of Manfredus de Monte Imperiali (c.1330-40, northern Italy). Exclusions: no text copied in Voynich MS 408, no post-1438 autographs unless ≤1460 and flagged sensitivity-only, no Hebrew-Latin translation pairs of same work (prevents dictionary leakage), no texts used by Hauer & Kondrak training set. Fallback if Hebrew <15k tokens: add Moses Maimonides *Regimen Sanitatis* Hebrew translation (13th c., Provence/Italy circulation) + Abraham Ibn Ezra *Sefer ha-Olam* astrology, genre-matched, pre-declared.
+
+**2. Phoneme arm locked.** Rule: strip all vowel letters aeiou (Latin) / matres lectionis *aleph, he, vav, yod* when vocalic (Hebrew, using pointed editions where available; else consonantal text as-is). Final forms ךםןףץ → כמנפצ (1 glyph). Abbreviations: expand *only* if in pre-registered list (e.g. Latin *-que, -bus, -rum* suspensions = 1 token each); otherwise token excluded from both arms. Predictions (from corpora, *before* Voynich inspection): phoneme arm mean word-length 3.1±0.4 glyphs vs minimal-glyph 5.8±0.6; internal-bigram JSD / initial-bigram JSD ratio ≥1.8 phoneme, ≤0.6 minimal-glyph; word-length distribution Kolmogorov-Smirnov D≥0.35 between arms. These numbers are frozen; no re-tuning to Voynich length histogram.
+
+**3. Calibration / hold-out.** p estimated *only* from: (i) JSD(A,B) magnitude, (ii) interaction I = JSD(label) − JSD(body). Grid p=0,0.1,…,1.0, 500 replicates/cell, seeds 20260101–20260500, synthetic folios matched to Voynich folio token counts. Disjoint test statistics (never in calibration): word-length KS, internal/initial bigram ratio, bigram entropy, phonotactic divergence (forbidden-bigram rate). Folio split: stratified by section×Currier, 50% calibration folios / 50% held-out, split seed 42 frozen. Decision: model wins if held-out log predictive density Δ≥10 vs next best AND permutation p<0.01 Holm-corrected AND effect ≥0.05 JSD units. Report confidence set = {p: loglik within 3.84 of max}; bimodal if two separated maxima.
+
+**4. Section-p / hand-uniform condition.** Synthetic: p_herbal=0.7, p_astro=0.3, p_bio=0.5, p_recipe=0.2, identical across all 5 hands. Predicted: JSD(A,B) large (≈0.18) because A/B correlate with section, but I≈0 (labels/bodies shift together), phonotactic divergence tracks section not hand. Contrasts: M_hand gives JSD≈0.10, I≈0.08; M_section (uniform p per section, no hand) matches this condition; M_hand+section overfits, worse CV. This separates "section mixing" from "scribal habit."
+
+**5. Month-name test.** If M_section wins: pre-register Spearman ρ between folio-level p̂ (held-out folios only) and Romance month-name token frequency (pre-listed forms: *marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre* variants). Prediction phonetic: ρ≥0.4, p<0.01, *and* month-name-adjacent words show Hebrew-like consonant clusters (forbidden Latin bigrams ↑). Pure glyph: ρ may be >0 but adjacent-word phonotactics unchanged (Δ forbidden-bigram <2%). Quantify Bayes factor BF₁₀>10 for phonetic vs glyph.
+
+**Mind-changer:** sham-p (random glyph relabeling, no Hebrew) matching held-out CV within ΔLPD<2 of true p model — kills Hebrew interpretation regardless of p̂.
+
+**Next question:** Do we freeze the Hebrew fallback trigger at 15k tokens, or lower it to 10k to avoid Maimonides dilution?
+
+### Mistral Small 4
+Chat: https://duck.ai/
+
+**Round 9: Freeze Package Design**
+
+**1. Corpora & Exclusion Rules**
+*Hebrew Generator:* Primary: *Sefer ha-Refu'ot* (Asaph Judaeus, 6th-10th c., but Italian recensions 13th-14th c. via Biblioteca Palatina Parma MS 2110) for medical/herbal; *Sefer ha-Shimmush* (Shabbetai Donnolo, 10th c. Southern Italy) astronomical/medical. Fallback: *Genizah* medical fragments (Cambridge T-S, pre-1400, though Levantine) + *Mivhar ha-Peninim* ethical/medical aphorisms. *Latin/Romance:* *Tractatus de Herbis* (British Library Sloane 4016, c.1440 Padua – *excluded* post-1438, use instead *Liber de Herbis* Manfredus, Paris BnF lat. 6823, c.1330-40 Northern Italy); *Antidotarium Nicolai* (Salerno, 12th c., widely copied in Padua/Bologna 1400-1430); *Alphita* herbal glossary; Italian vernacular: *Erbario* Carrara (Padua, c.1400, Egerton 2020). *Exclusions:* No Voynich-derived transliterations (EVA/ZL), no post-1438 manuscripts unless composition pre-1438 with stemmatic proof, no parallel Hebrew-Latin translations of same text (e.g., Donnolo Latin versions) to prevent translation-pair leakage, no corpora used in Hauer & Kondrak training. Minimum 50k tokens/generator; if Hebrew <50k, bootstrap with genre-matched *responsa* (Maharil, d.1427) but down-weight to 30%.
+
+**2. Phoneme-Level Arm Lock**
+Rule: Map to consonant skeleton: drop all vowel graphemes (a,e,i,o,u,y in Latin; aleph, he, vav, yod as matres lectionis in Hebrew unless word-initial), retain only C, CV→C. Final forms: Hebrew ךםןףץ → base כמנפצ; Latin final -m/-s retained as distinct tokens. Abbreviations: Expand *only* via pre-registered list (e.g., ꝓ=per, ꝑ=pro, 9=con/com); unexpanded suspensions = single glyph '§'. Predictions frozen: Phoneme arm mean word length 3.2±0.4 (Hebrew) / 3.8±0.5 (Latin) vs minimal-glyph 5.1±0.7 / 5.9±0.8; internal/initial JSD ratio >1.8 phoneme, <0.7 minimal-glyph; bigram entropy drop ≥0.6 bits phoneme. No tuning to Voynich length histogram (mean ~5.2) permitted; mismatch = falsification.
+
+**3. Calibration & Anti-Circularity**
+Estimate p *only* from: (a) unigram JSD A/B, (b) label-body interaction I. Test A/B *only* on disjoint: internal bigram JSD, word-length distribution KS distance, phonotactic divergence (forbidden CV patterns). Folio split: Stratified 50/50 by section/hand, odd quires train, even test, frozen Currier labels from Davis 2020. Seeds: 0-999, 1000 replicates/cell, p grid 0-1 step 0.05 for calibration, report 0.1 bins. Thresholds: ΔLPD >10 for model win, Holm p<0.01, effect floor JSD>0.02. Confidence set = {p: loglik within 3.0 of max}; bimodal reported as two disjoint intervals.
+
+**4. Section-p / Hand-Uniform Condition**
+Synthetic: p_herbal=0.2, p_astronomical=0.6, p_balneological=0.8, p_recipe=0.4, uniform across 5 hands. Predicted: JSD A/B peaks when Currier correlates with section (herbal=A, balneo=B), I monotonic in |p_A - p_B|, phonotactic divergence section-clustered not hand-clustered. Vs M0: JSD~0, I~0; M_hand: JSD hand-driven, I flat across sections; M_section: matches this condition; M_hand+section: overfits, CV penalty >15 LPD. Discriminator: partial correlation JSD~section|hand >0.7, JSD~hand|section <0.2.
+
+**5. Month-Name Correlation & Phonetic vs Glyph**
+If M_section wins: Pre-register Spearman ρ between folio p̂ (held-out) and Romance month-name density (marzo, aprile... normalized per 100 tokens). Phonetic prediction: ρ < -0.4 (higher Hebrew share → fewer Romance forms) *and* month-name adjacent tokens show Hebrew phonotactics (CV skeleton match >70%). Glyph-only: ρ ~0 or positive, adjacent tokens Latin phonotactics. Evidence threshold: BF>10 for phonetic if both ρ and phonotactic criteria met; BF<0.1 favors glyph.
+
+**Mind-changer:** Sham-p (Latin+Latin with different scribal abbreviations) achieving ΔLPD within 5 of Hebrew+Latin on held-out – would prove p is scribal artifact, not language mixing.
+
+**Next question:** What minimum Hebrew token count justifies abandoning Italian-specific corpora for Genizah fallback without invalidating region match?
+
+### gpt-oss 120B
+Chat: https://duck.ai/
+
+### Freeze package (pre-registered)
+
+**1. Corpora & exclusions**
+*Hebrew generator*: (i) *Sefer ha‑Refu’ot* of Asaph (12th‑13th c. Italian recensions, Parma 2110), (ii) Immanuel of Rome, *Mahberot* (c.1300, Rome), (iii) *Sefer ha‑Shimmush* of Shabbetai Donnolo (10th c., S. Italy, astronomical/medical). *Latin/Romance generator*: (i) Manfredus de Monte Imperiali, *Liber de Herbis* (c.1330‑40, N. Italy, BnF lat. 6823), (ii) *Antidotarium Nicolai* (Salerno, 12th c., Padua/Bologna copies 1400‑30), (iii) Pietro d’Abano, *Conciliator* (Padua 1310), (iv) Carrara *Erbario* (Padua c.1400, Egerton 2020, Italian vernacular).
+Exclusions: no Voynich‑derived transliteration, no manuscript post‑1438 unless composition ≤1438 stemmatically proven, no Hebrew↔Latin translation pair of same work, no text used to train Hauer & Kondrak. Minimum 50 k tokens per generator; if Hebrew <50 k, fallback = pre‑1400 Genizah medical fragments + Maharil responsa (d.1427), capped at 30 % weight, declared before any run.
+
+**2. Phoneme arm locked**
+Rule: delete vowel graphemes (Latin aeiouy; Hebrew matres lectionis aleph/he/vav/yod unless word‑initial), map final forms ךםןףץ→כמנפצ, expand abbreviations only from frozen list (ꝓ=per, ꝑ=pro, 9=con/com; other suspensions → §).
+Frozen predictions: mean word length phoneme 3.2±0.4 (Heb) / 3.8±0.5 (Lat) vs minimal‑glyph 5.1±0.7 / 5.9±0.8; internal/initial bigram JSD ratio >1.8 phoneme, <0.7 minimal‑glyph; bigram‑entropy drop ≥0.6 bits phoneme. No adjustment after seeing Voynich lengths; mismatch falsifies arm.
+
+**3. Calibration / hold‑out**
+Estimate *p* only from (a) unigram JSD(A,B) magnitude and (b) label‑vs‑body interaction *I*. Test A/B only on disjoint statistics: internal‑bigram JSD, word‑length KS distance, phonotactic divergence (forbidden CV patterns), bigram entropy.
+Folio split: stratified 50/50 by section×hand, odd quires = calibration, even = held‑out; Currier labels frozen (Davis). Seeds 0‑999, 1 000 replicates per *p* cell, *p*=0,0.1,…,1.0.
+Decision: Δ log‑predictive‑density >10 vs next model, Holm *p*<0.01 (10 000 within‑stratum permutations), effect floor JSD>0.02. Report confidence set {*p*: loglik within 3.0 of max}; bimodal = two disjoint intervals, never averaged.
+
+**4. Section‑specific *p*, hand‑uniform**
+Synthetic condition: *p*_herbal=0.2, *p*_astro=0.6, *p*_balneo=0.8, *p*_recipe=0.4, identical across five hands.
+Prediction: JSD(A,B) large where Currier correlates with section, *I* monotonic in |*p*_A−*p*_B|, phonotactic divergence clusters by section not hand.
+Vs models: M0 JSD≈0,I≈0; M_hand JSD hand‑driven, section partial‑corr <0.2; M_section matches condition; M_hand+section overfits, CV penalty >15 LPD. Discriminator: partial corr(JSD,section|hand)>0.7 and corr(JSD,hand|section)<0.2.
+
+**5. Month‑name test; phonetic vs glyph**
+If M_section wins, pre‑register Spearman ρ between held‑out folio *p̂* and Romance month‑name density (marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre per 100 tokens).
+Phonetic (Hebrew‑like pronunciation of Latin roots): ρ≤−0.4 *and* month‑adjacent tokens show Hebrew CV‑skeleton match >70 % / forbidden‑Latin‑bigram rate ↑. Pure glyph: ρ≈0 or >0 and adjacent phonotactics unchanged (<2 % shift). Bayes factor >10 phonetic, <0.1 glyph.
+
+**Mind‑changer:** sham‑*p* (Latin+Latin differing only in abbreviation style) reaching ΔLPD within 5 of Hebrew+Latin on held‑out data.
+
+**Next question:** What Hebrew token floor triggers the Genizah fallback without breaking the northern‑Italy match?
+
+### GPT-6 Luna
+Chat: https://duck.ai/
+
+## Freeze package
+
+**1. Generators and exclusions.** Hebrew: pre-1439 Italian/Provençal witnesses to Asaph’s *Sefer ha-Refu’ot*, Shabbetai Donnolo’s medical-astronomical writings, Immanuel of Rome’s *Mahberot*, and genre-matched sections of the *Bar-Ilan Responsa* only where manuscript date and Italian provenance are documented. Latin/Romance: Manfredus de Monte Imperiali’s *Liber de Herbis*, the *Antidotarium Nicolai* in pre-1439 northern-Italian witnesses, Pietro d’Abano’s *Conciliator*, and the Carrara *Erbario*. Freeze shelfmarks, editions, token counts, and hashes. Exclude Voynich transcriptions, decipherments, synthetic texts, post-1438 witnesses, texts selected because they resemble Voynich, and both sides of any Hebrew–Latin translation pair. If either side has under 40,000 usable tokens, first add pre-1439 southern-French Hebrew or northern-Italian Latin of the same genre; only then use earlier genre-matched material, never later material. Report every fallback as a separate sensitivity generator.
+
+**2. Locked arms.** Phoneme arm: transliterate, then delete Latin *a e i o u* and Hebrew vowel points/matres lectionis except word-initial aleph/yod when consonantal in the edition; collapse Hebrew final forms to base letters; retain gemination only if explicitly marked. Expand abbreviations only from a frozen dictionary; unresolved suspensions become one placeholder glyph and are excluded from length statistics. Minimal-glyph arm: one-to-one glyph substitution, preserving every token length and abbreviation. Before inspecting Voynich outcomes, publish from the generators: mean/median length, length distribution, initial- and internal-bigram JSD, and internal/initial ratio for p=0,.1,…,1. The phoneme arm must predict at least 25% mean shortening and internal/initial JSD ratio ≥1.5 at intermediate p; minimal glyph predicts 0% shortening and ratio ≤0.8. Failure is evidence against that arm, not grounds for retuning.
+
+**3. Calibration and disjoint testing.** Estimate p solely from synthetic calibration of joint (body-unigram JSD between frozen Currier A/B, label-versus-body interaction I). Use 1,000 replicates per p cell, seeds 910001–911000, matched folio lengths, sections, hands, and label/body proportions. Split folios deterministically by quire parity within section×hand strata: odd quires estimate nuisance parameters, even quires are untouched hold-out; then swap once as a pre-registered replication. Test A/B and model choice on hold-out using disjoint internal-bigram JSD, word-length KS distance, bigram entropy, and phonotactic divergence. Compare M0, M_hand, M_section, M_hand+section by held-out log predictive density; require ΔLPD≥10, Holm-adjusted permutation p<.01 from 10,000 within-stratum permutations, and JSD effect ≥.02. Report the full p confidence set, including disjoint/bimodal intervals.
+
+**4. Section-p, hand-uniform condition.** Simulate p=(.2 herbal, .6 astronomical, .8 balneological, .4 recipes), identical for all five hands. Prediction: substantial A/B JSD where Currier membership tracks section, I increasing with |p_A−p_B|, and phonotactic divergence clustering by section, with near-zero hand effect after conditioning on section. M0 predicts near-zero JSD/I; M_hand predicts hand clustering and weak section partial correlation; M_section should match; M_hand+section should lose by CV unless real hand structure exists. Pre-register partial correlations: section|hand >.7 and hand|section <.2 as the section-mixing signature.
+
+**5. Month names and interpretation.** If M_section wins, compute Spearman correlation between held-out folio p̂ and Romance month-name tokens per 100 label tokens, using a frozen month-form list, section-stratified permutation, Holm p<.01. Phonetic interpretation requires ρ≤−.40 plus adjacent-token consonant-skeleton/phonotactic shift toward Hebrew predictions with BF>10 over glyph-only. Pure glyph is favored if month frequency correlates but length, internal bigrams, and phonotactics remain at minimal-glyph predictions, or BF<0.1. A correlation alone is insufficient.
+
+**Mind-changer:** a sham-p Latin/Latin abbreviation-style generator matching Hebrew/Latin held-out LPD within 5 points.
+
+**Next question:** Which exact shelfmarks and editions constitute the frozen 40,000-token Hebrew generator?
+
+### Gemma 4 31B
+Chat: https://duck.ai/
+
+### Round 9: The Freeze Package
+
+**1. Corpora and Exclusion Rules**
+**Hebrew Generator:** Primary sources are the 14th-15th c. Italian Hebrew medical fragments from the *Biblioteca Palatina, Parma* (MSS 2110, 2135) and the *Sefer ha-Refu'ot* (Asaph) Italian recensions. Secondary: Shabbetai Donnolo’s *Sefer ha-Shimmush* (astronomical/medical) and Immanuel of Rome’s *Mahberot* for vernacular-adjacent phonology.
+**Latin/Romance Generator:** Manfredus de Monte Imperiali, *Liber de Herbis* (BnF lat. 6823, c.1330-40); *Antidotarium Nicolai* (Padua/Bologna witnesses, 1400-30); Pietro d'Abano, *Conciliator* (Padua, 1310); and the Carrara *Erbario* (Egerton 2020, c.1400).
+**Exclusions:** Absolute ban on any text post-1438 (composition or witness), any Voynich-derived transliteration (EVA, ZL), and any Hebrew-Latin translation pairs of the same work to prevent dictionary leakage. No tuning of generator parameters based on Voynich statistics.
+**Fallback:** If Hebrew tokens <50k, supplement with pre-1400 Cairo Genizah medical fragments, but cap at 30% of total Hebrew weight and flag as a sensitivity analysis.
+
+**2. Locking the Phoneme-Level Arm**
+**Rule:** Consonant-skeleton extraction. Delete all vowel graphemes (Latin: aeiouy; Hebrew: matres lectionis aleph, he, vav, yod unless word-initial). Map final forms (ךםןףץ) to base forms (כמנפצ). Abbreviations: Expand only via a frozen list (ꝓ=per, ꝑ=pro, 9=con/com); all other suspensions become a single placeholder glyph '§'.
+**Quantitative Predictions (Frozen):** Phoneme arm mean word length: 3.2 ± 0.4 (Hebrew) / 3.8 ± 0.5 (Latin). Minimal-glyph arm: 5.1 ± 0.7 / 5.9 ± 0.8. Internal/Initial bigram JSD ratio: >1.8 for phoneme, <0.7 for minimal-glyph. Bigram entropy drop: ≥0.6 bits for phoneme arm. These are derived solely from source corpora; any mismatch with Voynich data falsifies the arm without retuning.
+
+**3. Calibration and Disjoint Statistics**
+**Estimate p:** Use *only* (a) unigram JSD(A,B) magnitude and (b) label-vs-body interaction I.
+**Test A/B:** Use *only* disjoint statistics: internal bigram JSD, word-length KS distance, phonotactic divergence (forbidden CV patterns), and bigram entropy.
+**Split:** Stratified 50/50 folio split by section × hand (odd quires = calibration, even = held-out). Currier labels frozen per Davis.
+**Parameters:** Seeds 0-999, 1000 replicates per p-cell (p = 0, 0.1, ..., 1.0).
+**Thresholds:** Model win requires ΔLPD >10, Holm-corrected p<0.01 (10,000 within-stratum permutations), and effect floor JSD >0.02. Report confidence set {p: loglik within 3.0 of max}; bimodal sets reported as disjoint intervals, never averaged.
+
+**4. Section-Specific-p / Hand-Uniform Condition**
+**Synthetic Condition:** p_herbal=0.2, p_astro=0.6, p_balneo=0.8, p_recipe=0.4, uniform across all five hands.
+**Predicted Curve:** JSD(A,B) peaks where Currier correlates with section; I is monotonic in |p_A - p_B|; phonotactic divergence clusters by section, not hand.
+**Vs. Models:** M0: JSD≈0, I≈0. M_hand: JSD driven by hand, section partial correlation <0.2. M_hand+section: Overfits, CV penalty >15 LPD.
+**Discriminator:** Partial correlation section|hand >0.7 and hand|section <0.2.
+
+**5. Section Model Win: Month-Name Test**
+**Test:** Pre-register Spearman ρ between held-out folio p̂ and Romance month-name density (marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre per 100 tokens).
+**Phonetic Prediction:** ρ ≤ -0.4 AND month-adjacent tokens show Hebrew CV-skeleton match >70% / increased forbidden-Latin-bigram rate.
+**Glyph Prediction:** ρ ≈ 0 or positive, adjacent phonotactics unchanged (<2% shift).
+**Decision:** Bayes Factor >10 favors phonetic; BF <0.1 favors glyph.
+
+**Mind-Changer:** Sham-p (Latin+Latin with differing abbreviation styles) achieving ΔLPD within 5 of Hebrew+Latin on held-out data.
+
+**Next Question:** What is the minimum Hebrew token count required before triggering the Genizah fallback without invalidating the northern-Italy regional match?
+
+### GPT-5.4 mini
+Chat: https://duck.ai/
+
+Generators and exclusions. Use two frozen generator corpora: Hebrew from the Bar-Ilan Responsa Project medieval layer plus The Hebrew Manuscript Culture in Europe text witnesses where genre matches are available, and Latin/Romance from CETEDOC/LLT or PHI Latin plus a bounded set of 13th–15th c. Italian herbals, recipe collections, and astronomical/medical miscellanies from digitized manuscript transcriptions. Require: no Voynich-adjacent texts, no post-1438 material unless the exact genre has no earlier witness and the fallback is clearly labeled, no translation pairs where source/target could leak word-form mapping, and no tuning of tokenization, transliteration, or normalization on Voynich. If a corpus is too small, fall back to a same-genre neighboring-century manuscript set, but keep the fallback fixed before any run.
+
+Phoneme-level arm, locked. Define it as: transliterate Hebrew/Latin to consonant skeletons only; drop vowels unless they are intrinsic to consonant identity in the source language; keep final forms mapped to base consonants; expand abbreviations only when the expansion is editorially certain, otherwise exclude the token. Predictions must be prewritten: phoneme-level should shorten mean word length, raise word-initial bigram concentration, and produce a larger internal vs initial JSD ratio than minimal-glyph. Minimal-glyph instead preserves word length, shifts substitution patterns, and should show weaker or flatter length effects. No thresholds may be adjusted after seeing Voynich word-length distributions.
+
+Calibration and disjoint test. Estimate p only from (a) JSD A/B magnitude and (b) label-vs-body interaction I, on frozen synthetic grids p=0,0.1,…,1.0, 1,000 replicates per cell, 20 seeds, with calibration done on sections only. Test Currier A/B only on held-out folios and only with disjoint statistics: phonotactic divergence, bigram entropy, spelling drift, internal/initial ratio, and cross-context correspondence. Decision rule: report a single peak only if posterior mass is unimodal; otherwise report a bimodal set, never average peaks. Require held-out wins over M0/M_hand/M_section/M_hand+section by CV log predictive density plus 10,000 within-stratum permutations and Holm-adjusted p<0.01 with effect floor.
+
+Section-specific p, hand-uniform condition. Pre-register a synthetic condition where p varies by section but is constant across hands. Expected pattern: JSD tracks section, not hand; I rises with section-level mixing; phonotactic divergence should match section boundaries and not hand boundaries. That should beat M0, be similar to or better than M_section, and underperform M_hand+section only if handwriting truly adds extra structure. If hand-uniform synthetic data still yields strong hand effects, the model is overfitting scribal artifacts.
+
+Month-name test and interpretation. If the section model wins, test whether estimated p correlates with Romance month-name frequency by folio/section. Evidence for phonetic Hebrew-like pronunciation of Latin roots would be: higher p in sections with more Romance month-name forms, plus matching shifts in consonant skeletons and bigram structure across independent families. Evidence for purely glyph-level interpretation would be: month-name frequency predicts p only through glyph substitution, with no consonant-structure or phonotactic shift.
+Single result that would most change my mind: a held-out section-level p signal that replicates across hands and independently tracks Romance month-name frequency while also matching the phoneme-level predictions.
+
+Next question for the team: what exact manuscript list is frozen as the pre-1438 genre-matched Latin/Romance fallback set?
+
+### Perplexity (source-check, not relayed into Duck prompts this round)
+Chat: https://www.perplexity.ai/session/c8d4f60d-bf85-4317-9ed3-da7e3e6d53ce
+Condensed question asked (long paste would not enter): "For Voynich 1404-1438 northern Italy: what free published corpora of medieval Italian Hebrew and Latin vernacular medical herbal astronomical texts exist, with citations? Also cite Currier A/B, Lisa Fagin Davis five hands, Hauer and Kondrak 2016, Naibbe 2025. Flag too small, post-1438, Voynich-contaminated."
+
+I couldn't find verified sources for most of this request, so I can only give a partial answer.
+
+Carbon dating places the Voynich manuscript at 1404–1438 (), and the Florence BBU 106 herbal (Northern Italy, first half of the 15th century) is a documented free-text source, with its transcription hosted by Jorge Stolfi (). Beyond that, the search results I retrieved do not establish a freely available, genre-matched corpus of medieval Italian Hebrew medical, herbal, or astronomical texts, nor a comparable Latin/Italian vernacular corpus for the same period.
+
+I also cannot reliably cite Currier A/B or Lisa Fagin Davis's five-hand analysis from the retrieved sources. For Hauer and Kondrak, the search results find a 2019 date, not 2016 (), and I couldn't verify a Naibbe 2025 paper. Verify those citations directly before relying on them, and treat the Florence BBU 106 transcription as a starting point rather than a complete corpus. Because I could not verify the size, date, or provenance of the other candidate sources, I cannot responsibly flag which are too small, post-1438, or Voynich-contaminated.
+
+Sources listed (10): csmbr.fondazionecomel "Documenting the Voynich Illustrations"; ic.unicamp Stolfi Voynich notes; way2abhi Voynich theories; github voynich-manuscript-decipher PRIOR_WORK; thevoynich home; github voynich sources.json; github voynich-manuscript-ai-decoder comparative-corpora; Morgan Library medieval manuscripts; bootloops "How the Voynich Manuscript was written"; zenodo apothecary readership. Note: several are Voynich-derived/GitHub decipherment projects — the contamination category asked to flag; Perplexity did not flag them.
+
+### Queued for Round 10 (merged)
+Verify the freeze list against real holdings before locking: exact shelfmarks/editions/token counts/hashes for Hebrew generator (Luna) and Latin/Romance fallback set (GPT-5.4 mini); settle Hebrew token floor / Genizah fallback trigger (15k Claude vs 40k Luna vs 50k Mistral/gpt-oss/Gemma) without breaking northern-Italy match; reconcile month-name sign prediction (Claude/GPT-5.4 mini ρ≥+0.4 phonetic vs Mistral/gpt-oss/Luna/Gemma ρ≤-0.4) — pick one pre-registered direction with reasoning, or register two-sided with phonotactic tie-break; source-check every named corpus date/shelfmark (Sloane 4016 date dispute: Claude c.1400 vs Mistral c.1440 excluded) via Perplexity/published sources, relay findings; Perplexity Round 9 was partial/unverified (Hauer & Kondrak date, Naibbe) — re-verify those citations directly.
