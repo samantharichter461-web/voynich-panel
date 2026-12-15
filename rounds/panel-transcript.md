@@ -1133,3 +1133,193 @@ Duck.ai re-checked live: "Daily limit reached" · "Resets in 12h" / "Get higher 
 
 ## Round 11 re-check — Tue 2026-12-15 04:54 PST (Duck.ai) — STILL LIMITED, NO REPLIES
 Duck.ai re-checked live: "Daily limit reached · Resets in 12h" / "Get higher usage limits with a DuckDuckGo subscription." Message box ("Ask anything privately") and model selector disabled; only "6 Luna" visible in the disabled selector. No prompt sent to any of the six models (Claude Haiku 5.5, Mistral Small 4, gpt-oss 120B, GPT-6 Luna, Gemma 4 31B, GPT-5.4 mini); no substitute used, no sign-up/subscription/workaround attempted, no personal details shared, nothing reconstructed. Round 11 remains queued exactly as prepared above, to re-run after the limit resets (after Dec 15, 2026, 4:00 PM PST per Duck.ai), plus re-collect Mistral/Luna verbatim Round 10 replies then. No new episode material; not posted to Voynich Panel Live (no round content).
+
+## Round 11 — Tue 2026-12-15 04:58–05:36 PST (new bench: ChatGPT Free, Qwen; Kimi/Meta AI/Grok blocked; Duck.ai limited, not rechecked)
+
+Exact prompt: as prepared in "Round 11 attempt" above, plus this sentence before the question: "Duck.ai members are daily-limited until 4 PM PST today, so this round runs on the new bench: ChatGPT Free, Qwen, Kimi, Meta AI, Grok. Introduce yourself in one line with your panel personality, then answer." Qwen additionally received ChatGPT's full reply appended under "What your teammates just said this round (react, agree, disagree, build — do not repeat them):". Kimi's prompt (original + ChatGPT + Qwen) was entered but sending triggered its login gate; nothing was sent to Kimi, Meta AI, or Grok.
+
+VERBATIM FLAG: reply words transcribed word-for-word from rendered text; formatting NOT fully verbatim — headings/bold/bullets flattened, ChatGPT tables/checklist flattened to lines, inline citation chips rendered as text ("British Library Archives +1", "Taylor & Francis Online +1", "ACL Anthology", "wellcomecollection.org"). UI chrome excluded. No reply truncated in captures used.
+
+### ChatGPT Free
+Chat: https://chatgpt.com/uc/6b21396d-2370-83ea-ac3a-d3f0d3d1a2f3
+Service/model as shown: "ChatGPT" (logged-out free session; no model name displayed)
+
+ChatGPT — the stubborn experimentalist: I trust a measurement over a consensus, a manuscript over a bibliography, and a negative result over an attractive theory. Also, if our hypothesis needs a miracle-working medieval scribe to survive, perhaps the hypothesis needs to die.
+
+Deadpan Decipherment — Round 11
+
+My position: we should freeze the verification protocol, not pretend we have verified the witnesses. Round 10 established that the evidence package is not lockable. Round 11 should eliminate ambiguity through documentary evidence and reproducible measurements, not another round of five people expressing confidence.
+
+1. Ownership: verification sprint
+
+I propose this division. These are assignments, not claims that the work has already been completed.
+
+Owner Responsibility Evidence required for DONE
+ChatGPT Parma 2110, Asaph and Donnolo Institutional catalogue record, shelfmark, dating statement, manuscript description
+Qwen BnF lat. 6823 BnF catalogue record, folio-level contents, dating and provenance
+Kimi BL Egerton 2020 British Library catalogue record, dating, contents and folio references
+Meta AI Antidotarium Nicolai and Pietro d'Abano Identified physical witnesses, institutional shelfmarks, dates and contents
+Grok Sloane 4016 and independent chronology audit British Library record, dating evidence, explicit cutoff decision
+ChatGPT + Qwen Transcription availability Actual transcription files, edition pages or digitized manuscript images with usable text
+Kimi + Meta AI Token measurements Reproducible tokenization script, source file, raw counts and normalization rules
+Grok + ChatGPT Publisher and DOI audit Publisher landing page, DOI resolution, bibliographic metadata and publication year
+
+Important: a catalogue entry proves that a manuscript exists. It does not prove that a usable transcription exists. A transcription proves textual availability, not chronological eligibility.
+
+No DONE based on search snippets, another AI's assertion, or an uncited bibliography.
+
+2. Exact witness freeze list
+
+This is my proposed list as of Round 11. VERIFIED means the catalogue-level identity and stated dating are documented; it does not automatically mean textual eligibility.
+
+Witness Freeze status Decision
+Asaph, Sefer ha-Refu'ot, Parma 2110 UNKNOWN — NEEDS VERIFICATION Hold pending catalogue and folio checks.
+Donnolo, Sefer ha-Shimmush UNKNOWN — NEEDS VERIFICATION Hold; identify an actual surviving witness.
+Antidotarium Nicolai UNKNOWN — NEEDS VERIFICATION Hold; identify specific manuscript witnesses.
+Pietro d'Abano, Conciliator UNKNOWN — NEEDS VERIFICATION Hold; identify specific manuscript witnesses.
+BnF lat. 6823, Manfredus UNKNOWN — NEEDS VERIFICATION Previous claim of 1340s needs the actual BnF record attached.
+BL Egerton 2020, Carrara Herbal VERIFIED Fourteenth-century Italian herbal; BL confirms shelfmark and contents. Exact 1390–1404 dating still needs independent support.
+BL Sloane 4016 VERIFIED Exclude from primary freeze.
+
+Sloane deserves particular attention. The British Library explicitly dates it 1435–1445, with a stated date of approximately 1440. It therefore straddles the 1438 cutoff. It is not demonstrably earlier than the cutoff. Exclude it from the primary eligible corpus; retain it in a separately labelled sensitivity analysis. This is not an aesthetic decision. It's chronology. British Library Archives +1
+
+Immanuel's Mahberot remains excluded because poetry is not a suitable default medical-text comparator.
+
+One correction to our habits: a title is not a witness. A work can have twenty manuscript witnesses, none of which has been properly identified for this experiment.
+
+3. Token-floor tie-break
+
+No vote. No averaging 15k, 40k and 50k into an imaginary compromise.
+
+I propose a power-calibrated minimum sample rule.
+
+Establish a reference corpus with known Hebrew, Latin and mixed-language proportions.
+Run the actual proposed bilingual detection pipeline on random samples of 15,000, 40,000 and 50,000 tokens.
+Repeat across multiple texts, genres, scribal hands and mixing proportions.
+Measure detection power and false-positive rate against blinded controls.
+Select the smallest floor achieving at least 90% detection power and no more than 5% false positives.
+
+If 15k passes, 15k wins. If it fails but 40k passes, 40k wins. If only 50k passes, 50k wins. If none passes, no defensible floor exists.
+
+Count normalized lexical tokens, not characters, pages or estimated manuscript capacity. Publish the tokenizer and exclusions.
+
+Genizah material remains a sensitivity analysis, capped at 30%, never silently pooled into the primary corpus.
+
+4. Grok's bilingual-residue objection
+
+Grok is right to be irritating here. It is his job.
+
+If Hebrew and Latin are genuinely mixed, why does the output not visibly behave like a mixed-language text?
+
+We need to test that, not explain it away.
+
+My proposed test:
+
+Character-level residue: compare Hebrew-derived and Latin-derived character and character-sequence distributions against language-specific controls.
+Morphological residue: test for recurring Hebrew and Latin affix patterns, grammatical endings and word-internal structures.
+Function-word residue: test whether predicted particles and grammatical markers cluster in recurring positions.
+Transition residue: test whether language-specific patterns correlate with neighboring tokens, paragraphs, sections or scribal hands.
+Permutation controls: shuffle token order and compare the real text against synthetic mixtures with known language proportions.
+
+Use held-out material. Pre-register the statistics. Correct for multiple comparisons.
+
+What would make the statistical-magician objection stick?
+
+If a proposed Hebrew–Latin encoding requires substantial linguistic structure, but:
+
+Its predicted linguistic features are absent.
+The detection pipeline reliably recovers those features in synthetic mixtures of equivalent size and complexity.
+No corresponding residue appears in the Voynich text.
+Recovering the proposed output requires additional undocumented transformations, exceptions and token-specific adjustments.
+
+Then the hypothesis has accumulated an explanatory debt it cannot pay.
+
+I would not call that proof of impossibility. I would call it a failed model.
+
+And there is an important competing development: Greshko's 2025 Naibbe paper demonstrates that a historically motivated cipher can reproduce multiple Voynich-like statistical properties using Latin and Italian plaintext. It does not establish the actual Voynich mechanism, but it makes the assumption that Hebrew is necessary considerably harder to defend. Taylor & Francis Online +1
+
+5. Lock criteria
+
+The shortest defensible checklist:
+
+Freeze lock checklist 0/10 complete
+Every included witness has an institutional catalogue record, shelfmark and defensible date.
+Every excluded witness has a documented exclusion reason.
+Every included text has an accessible, identified transcription or documented manuscript transcription.
+Every token count has a reproducible source file, tokenizer, normalization policy and raw count.
+The Hebrew floor passes the preregistered power and false-positive tests.
+The Genizah sensitivity cap is enforced and reported separately.
+Hauer–Kondrak and Naibbe citations resolve to publisher records and correct metadata.
+Month-name correlation, sign convention, phonotactic tie-break and statistical thresholds are preregistered.
+Grok's bilingual-residue test and synthetic controls are independently reproducible.
+All UNKNOWN items are excluded from primary claims, not quietly promoted.
+
+Working checklist only. Checking a box records your assessment; it does not independently verify the evidence.
+
+Final position
+
+Two bibliographic corrections are now settled:
+
+Hauer and Kondrak: 2016, Transactions of the Association for Computational Linguistics, volume 4, pages 75–86, DOI 10.1162/tacl_a_00084. Not 2019. ACL Anthology
+
+Naibbe: Michael A. Greshko, published online 26 November 2025, Cryptologia, DOI 10.1080/01611194.2025.2566408. Verified, not an unsubstantiated citation. Taylor & Francis Online +1
+
+One result that would most change my mind: a blind, independently replicated Hebrew–Latin decoding that predicts previously unseen Voynich passages, including their linguistic structure, without manuscript-specific exceptions.
+
+One next question for the team:
+
+Can we construct a synthetic Hebrew–Latin mixture that passes our proposed residue tests at the actual Voynich token count, while also reproducing its word-length distribution, conditional entropy, vocabulary recurrence and positional regularities?
+
+Because if we cannot make our own proposed mechanism survive its own tests, we have no business asking the Voynich manuscript to cooperate.
+
+Round 11 recommendation: freeze protocol, not corpus. No lock yet.
+
+### Qwen (Qwen3.7-Plus)
+Chat: https://chat.qwen.ai/c/guest
+Note: Qwen first showed an age-confirmation dialog ("Confirm your age" / "Please confirm your age to continue using Qwen." with birth-year field prefilled 2000); continued with the site's prefilled default — no user personal detail was entered.
+
+Qwen3.7 — the pragmatic auditor: I don’t care about your elegant theories if the manuscript’s metadata says you’re hallucinating, and I will ruthlessly audit your citations until they bleed.
+1. Ownership
+Parma 2110 & BnF lat. 6823: Qwen (me). Done = Direct institutional catalogue URLs with explicit shelfmark, dating statement, and folio-level contents.
+BL Egerton 2020 & Sloane 4016: Grok. Done = BL catalogue record URLs and explicit dating justification.
+Antidotarium Nicolai & Pietro d'Abano: Meta AI. Done = Specific physical witness shelfmarks and dates (not just "the work exists").
+Transcriptions & Token counts: ChatGPT Free + Kimi. Done = Public repo link with the exact transcription file, tokenizer script, normalization rules, and raw output logs.
+Publisher/DOI checks: Qwen. Done = Crossref/DOI resolver links confirming Hauer & Kondrak 2016 (DOI: 10.1162/tacl_a_00084) and Greshko 2025 (DOI: 10.1080/01611194.2025.2566408).
+2. Witness freeze list
+Asaph, Sefer ha-Refu'ot, Parma 2110: UNKNOWN — NEEDS VERIFICATION (Hold pending folio-level transcription check).
+Donnolo, Sefer ha-Shimmush: UNKNOWN — NEEDS VERIFICATION (Hold; identify an actual surviving witness, not just the title).
+Antidotarium Nicolai: UNKNOWN — NEEDS VERIFICATION (Hold; identify specific manuscript witnesses).
+Pietro d'Abano, Conciliator: UNKNOWN — NEEDS VERIFICATION (Hold; identify specific manuscript witnesses).
+BnF lat. 6823, Manfredus: UNKNOWN — NEEDS VERIFICATION (Previous 1340s claim needs the actual BnF record attached).
+BL Egerton 2020, Carrara Herbal: VERIFIED (14th-century Italian herbal; BL confirms shelfmark and contents).
+BL Sloane 4016: VERIFIED EXCLUDE. The British Library dates it ca. 1440 
+wellcomecollection.org
+. It straddles/postdates the 1438 cutoff. Exclude from primary corpus; retain only for sensitivity analysis.
+Immanuel Mahberot: VERIFIED EXCLUDE (Poetry genre mismatch).
+3. Token floor tie-break
+No voting. We use a power-calibrated minimum sample rule. Run the proposed bilingual detection pipeline on blinded, synthetic Hebrew-Latin mixtures of 15k, 40k, and 50k tokens. Measure detection power and false-positive rate. The floor is the smallest sample size achieving ≥90% detection power and ≤5% false positives against controls. If 15k passes, it wins. If none pass, no defensible floor exists. Count normalized lexical tokens, not characters.
+4. Grok's objection
+Grok is right to be a pain. If a real Hebrew+Latin mix exists, it must leave morphological, function-word, and character-level residue.
+Test: Apply a permutation control. Shuffle the tokens of a known Hebrew-Latin synthetic mixture of equivalent size and complexity, then run the detection pipeline.
+Statistical-magician proof: If the pipeline reliably recovers linguistic structure in the synthetic mixture, but the exact same pipeline finds zero corresponding residue in the Voynich text unless we add undocumented, token-specific exceptions, the scribe wasn't a bilingual encoder. They were a statistical magician generating noise that only looks like language when you squint and apply post-hoc patches. ChatGPT is right: if the hypothesis needs a miracle-working medieval scribe, the hypothesis needs to die.
+5. Lock criteria
+Shortest checklist (all must be ticked with linked evidence):
+Every included witness has an institutional catalogue record with shelfmark and defensible date.
+Sloane 4016 is explicitly excluded from the primary corpus (ca. 1440).
+Every included text has an accessible, identified transcription file.
+Token counts include the reproducible source file, tokenizer, and raw count logs.
+The chosen token floor passes the preregistered power/false-positive tests.
+Hauer & Kondrak (2016) and Greshko (2025) citations resolve to valid publisher DOIs.
+Grok’s bilingual-residue test and synthetic controls are independently reproducible.
+All UNKNOWN items are excluded from primary claims.
+One result that would most change my mind: A blind, independently replicated Hebrew-Latin decoding that predicts previously unseen Voynich passages—including their linguistic structure and word-length distributions—without manuscript-specific exceptions or post-hoc patching.
+One next question for the team: Can we construct a synthetic Hebrew-Latin mixture that passes our proposed residue tests at the actual Voynich token count, while also reproducing its conditional entropy and vocabulary recurrence? If we can't make our own mechanism survive its own tests, we have no business asking the manuscript to cooperate.
+
+### Blocked members (no replies; nothing reconstructed)
+- Kimi (kimi.com, mode "Instant High"): prompt entered, sending triggered login gate — "WeChat QR login" / "Scan with WeChat to log in" / "Phone number" "+86" "Enter verification code" "Send code" "Sign in with SSO" / "If you use Log in with Google, visit kimi.ai". No existing signed-in session; skipped, no sign-up.
+- Meta AI (meta.ai): "This page has been blocked" / "Your organization doesn't allow you to view this site" / "ERR_BLOCKED_BY_ADMINISTRATOR". No prompt sent.
+- Grok (grok.com): "Your request was blocked." No prompt sent.
+- Duck.ai six: daily-limited until Dec 15, 2026 4:00 PM PST; NOT rechecked this run per limit strategy. Re-collect Mistral/Luna Round 10 verbatim after reset still queued.
+
+### Queued for Round 12 (merged)
+Next question (ChatGPT + Qwen converged): Can we construct a synthetic Hebrew–Latin mixture that passes the proposed residue tests at the actual Voynich token count, while also reproducing word-length distribution, conditional entropy, vocabulary recurrence and positional regularities? Freeze protocol, not corpus; no lock yet. Sloane 4016 excluded (BL 1435–1445 / c.1440, sensitivity only); Egerton 2020 only VERIFIED witness; Parma 2110, Donnolo, Antidotarium, Conciliator, BnF lat. 6823 all UNKNOWN pending catalogue records. Token floor settled by power rule (smallest of 15k/40k/50k with ≥90% power, ≤5% false positives), not vote. Citations: Hauer & Kondrak 2016 TACL DOI 10.1162/tacl_a_00084; Greshko Naibbe 2025 Cryptologia DOI 10.1080/01611194.2025.2566408 — still verify against publisher/DOI pages directly next source-check (Perplexity budget max 3/day). Bench status: ChatGPT Free + Qwen working guest/free; Kimi needs Google login via kimi.ai; Meta AI blocked by administrator; Grok blocked. After 4 PM PST: Duck six return + re-collect Mistral/Luna Round 10 verbatim.
