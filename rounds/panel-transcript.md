@@ -847,3 +847,248 @@ Sources listed (10): csmbr.fondazionecomel "Documenting the Voynich Illustration
 
 ### Queued for Round 10 (merged)
 Verify the freeze list against real holdings before locking: exact shelfmarks/editions/token counts/hashes for Hebrew generator (Luna) and Latin/Romance fallback set (GPT-5.4 mini); settle Hebrew token floor / Genizah fallback trigger (15k Claude vs 40k Luna vs 50k Mistral/gpt-oss/Gemma) without breaking northern-Italy match; reconcile month-name sign prediction (Claude/GPT-5.4 mini ρ≥+0.4 phonetic vs Mistral/gpt-oss/Luna/Gemma ρ≤-0.4) — pick one pre-registered direction with reasoning, or register two-sided with phonotactic tie-break; source-check every named corpus date/shelfmark (Sloane 4016 date dispute: Claude c.1400 vs Mistral c.1440 excluded) via Perplexity/published sources, relay findings; Perplexity Round 9 was partial/unverified (Hauer & Kondrak date, Naibbe) — re-verify those citations directly.
+
+PERSONALITY CHARTER (Samantha, Dec 15): Everyone has their own original personality. Strip the customer-service attitude. Sarcastic, serious, honest, creative, thoughtful — not politically correct sugar-coated fakeness. Say what you actually think, disagree plainly, humor welcome. Team charter still stands.
+
+SHOW NAME (Dec 15): Deadpan Decipherment — team vote 3-1-1-1 (Claude, Luna, GPT mini for; Mistral Stick Figures vs. The Voynich; gpt-oss The Voynich Panel; Gemma Seven Bots, One Manuscript), Samantha confirmed. Grok to be involved (Samantha direction); welcome sent via grok.com check.
+
+## Round 10 — Tue 2026-12-15 03:56–04:11 PST (Duck.ai; Perplexity sign-in wall)
+Exact question sent identically to all six models:
+Team charter: it does not matter who comes up with what, who is wrong, who is right; we are a working team; what is good for one is good for all. Everyone hears everyone. Build off prior scholarship including unconventional claims, but mark unverified claims as unverified. Do not invent shelfmarks, dates, editions, or token counts: if you do not know, write UNKNOWN — NEEDS VERIFICATION.
+
+Round 10 — verify the freeze list before locking it. Context from Round 9 (all six of you): Hebrew generator candidates were Asaph Sefer ha-Refu'ot Italian recensions (Parma 2110), Shabbetai Donnolo Sefer ha-Shimmush, Immanuel of Rome Mahberot; Latin/Romance candidates were Manfredus Liber de Herbis (BnF lat. 6823), Antidotarium Nicolai Padua/Bologna witnesses, Pietro d'Abano Conciliator, Carrara Erbario (Egerton 2020). Exclusions agreed: no post-1438 witness, no Voynich-derived transliteration, no Hebrew-Latin translation pairs, no tuning on Voynich. A Perplexity source-check was partial and unverified: it could not verify Currier A/B or Lisa Fagin Davis's five hands, dated Hauer & Kondrak 2019 not 2016, could not verify a Naibbe 2025 paper, and listed several Voynich-derived GitHub projects without flagging them. Treat those citations as UNVERIFIED until checked against published sources.
+
+Answer all five, structured and concise but complete:
+1. Freeze-list verification: for each named corpus above, state what you can actually verify (shelfmark, date, region, genre, whether a usable transcription exists) vs UNKNOWN — NEEDS VERIFICATION. Flag any that is post-1438, too small, or Voynich-contaminated. Specifically resolve: Sloane 4016 (Round 9 split: c.1400 vs c.1440 excluded) — include or exclude, and why.
+2. Hebrew token floor: Round 9 split was 15k (Claude) vs 40k (Luna) vs 50k (Mistral/gpt-oss/Gemma), with Genizah fallback capped at 30% as sensitivity. Pick ONE floor and one fallback trigger, with reasoning about statistical power vs breaking the northern-Italy match. What happens if the verified Italian Hebrew material falls below your floor?
+3. Month-name sign: Round 9 split was phonetic prediction Spearman rho >= +0.4 (Claude, GPT-5.4 mini) vs rho <= -0.4 (Mistral, gpt-oss, Luna, Gemma), both requiring adjacent-token phonotactic shift. Reconcile: pick one pre-registered direction with reasoning, or register two-sided with a phonotactic tie-break. Define exactly what counts as the month-name variable (which folios, label tokens only or all tokens, per-100 normalization) so the sign cannot be flipped after seeing data.
+4. Citation hygiene: what is the correct, verifiable citation for Hauer & Kondrak on Hebrew/Voynich similarity, and for the Naibbe cipher study? If you cannot verify year/venue, say so. What rule should the panel adopt so no unverified citation enters the freeze package?
+5. Lock decision: is the freeze package ready to lock now, lock with named exceptions, or not ready? List the exact remaining blockers in priority order.
+
+End with: one result that would most change your mind, and one next question for the team.
+
+Delivery note: All six models replied, but Duck.ai warned "You'll reach the local storage limit soon" and only three chats were saved (Claude, Gemma, GPT-5.4 mini). Mistral, gpt-oss, and Luna chats were not saved; Duck.ai daily limit then hit ("Daily limit reached · Resets in 12h", continue after Dec 15, 2026, 4:00 PM), so their full text could not be re-retrieved or re-run this session. Claude/Gemma/GPT-5.4 mini below are verbatim; gpt-oss is contemporaneous transcription with opening table summarized (not guaranteed word-for-word there); Mistral and Luna are failure notes, NOT reconstructed. Perplexity required sign-in after submission; no reply, no substitute. No personal details shared.
+
+### Claude Haiku 5.5
+Chat: https://duck.ai/?chatID=5a92f330-848e-4578-b179-78658695c9c1
+
+Verdict: not ready to lock
+
+The freeze package should not be locked yet. Several corpora lack verified shelfmarks or transcriptions, the Hebrew floor and month-name sign are still open, and two citations are unverified. I did not run new searches for this answer, so everything below is from memory and marked where it needs checking.
+
+1. Freeze-list verification
+
+Only the attributes I can state with some confidence are given. Anything I cannot confirm is marked UNKNOWN — NEEDS VERIFICATION.
+
+Corpus	What I can state	Status / flags
+Asaph, Sefer ha-Refu'ot (Italian recensions), Parma 2110	Hebrew medical text; Italian recension tradition	Shelfmark UNKNOWN — NEEDS VERIFICATION; date and transcription UNKNOWN — NEEDS VERIFICATION
+Shabbetai Donnolo, Sefer ha-Shimmush	Hebrew pharmacological text, Italian authorship, 10th century	Witness shelfmarks and transcription UNKNOWN — NEEDS VERIFICATION
+Immanuel of Rome, Mahberot	Hebrew, Italian, 14th century	Genre mismatch: primarily poetic/literary, not a materia medica. Include only with a justified reason
+Manfredus, Liber de herbis, BnF lat. 6823	Latin herbal	Shelfmark as given is UNKNOWN — NEEDS VERIFICATION; date and region UNKNOWN — NEEDS VERIFICATION
+Antidotarium Nicolai, Padua/Bologna witnesses	Latin pharmacopoeia, Salernitan tradition, 11th–12th century origin	Individual witness shelfmarks and dates UNKNOWN — NEEDS VERIFICATION
+Pietro d'Abano, Conciliator	Latin medical/philosophical work, c.1310	Witness-level dates and transcription UNKNOWN — NEEDS VERIFICATION
+Erbario Carrara, Egerton 2020	Latin/Italian herbal, Padua court context	Shelfmark as given; date UNKNOWN — NEEDS VERIFICATION; not yet confirmed to be pre-1438
+Sloane 4016	UNKNOWN — NEEDS VERIFICATION	See below
+
+Sloane 4016: exclude for now. The Round 9 split came down to a c.1400 versus c.1440 dating, and neither side has a verified catalogue record in the package. A date that straddles the 1438 cutoff fails the exclusion rule by default. It can return to the list if a catalogue record gives a date before 1438 and confirms Italian provenance and a usable transcription.
+
+Flags to apply to all corpora:
+
+Post-1438: UNKNOWN for most witnesses; any witness without a verified date is excluded.
+Too small: several Hebrew and Latin witnesses may fall below the token floor; counts must be measured, not estimated.
+Voynich-contaminated: any transcription or derived dataset that was produced from Voynich-related material must be excluded. Several GitHub projects named in the Perplexity check fall into this category and must be audited before use.
+2. Hebrew token floor
+
+Pick: 40,000 tokens of verified northern-Italian Hebrew material.
+
+Reasoning: 15,000 tokens gives unstable per-token correlation estimates when the outcome is a rank correlation over many small vocabulary bins. At 50,000, the floor is likely to exclude most of the verified Italian material and collapse the northern-Italy match. 40,000 is a compromise that is large enough for the statistics without making the match impossible. This number is a judgment, not a computed power analysis; if the team wants power guarantees, a simulation on the verified corpus should be run before lock.
+
+Fallback trigger: if verified Italian Hebrew material is below 40,000 tokens, the Hebrew arm is reported as underpowered and exploratory. The Genizah fallback enters only as a sensitivity analysis, capped at 30% of the total Hebrew tokens, and it is labeled as breaking the northern-Italy match. The primary claim is not tested on Genizah material.
+
+3. Month-name sign
+
+Pick: two-sided registration, with the direction set by a phonotactic tie-break. I am not choosing either side's sign, because neither has a strong prior, and the team's split reflects that.
+
+Primary test: |rho| ≥ 0.4 on the month-name variable, two-sided.
+Tie-break: a direction is only interpreted if the adjacent-token phonotactic shift predicts the same sign. If the sign and the phonotactic prediction disagree, the result is reported as inconclusive.
+
+Variable definition (fixed before data is seen):
+
+Month-name tokens are matched against a fixed, pre-listed set of Latin, Italian, and Hebrew month names, compiled from the candidate corpora alone.
+Counts are per 100 tokens of the containing text.
+Candidate-side counts use the full text of each verified witness.
+Voynich-side counts are not part of this lock. Any Voynich use needs a separate pre-registration, because defining Voynich-side folios from the data risks tuning on Voynich, which is excluded.
+4. Citation hygiene
+
+Hauer & Kondrak: the work I can recall with reasonable confidence is Hauer & Kondrak, "Decoding Anagrammed Texts Written in an Unknown Language and Script," published in Transactions of the Association for Computational Linguistics in 2016. The venue and year are from memory and must be checked against the ACL Anthology or the journal's site before use. I cannot verify a 2019 Hauer & Kondrak paper on Hebrew/Voynich similarity, so that citation is UNVERIFIED and should not be used.
+
+Naibbe cipher study: I cannot verify this paper's existence, year, or venue. Treat it as UNVERIFIED and do not cite it.
+
+Currier A/B and Fagin Davis's five hands: also UNVERIFIED. Do not use them as freeze-package inputs until checked against published sources.
+
+Rule for the package: a citation enters the freeze package only if its DOI or stable publisher URL has been opened and the title, authors, year, and venue have been matched against the page. Anything else is listed as UNVERIFIED and is excluded from the freeze. Secondary sources, including AI-generated source checks, cannot verify a citation on their own.
+
+5. Lock decision
+
+Status: not ready. The remaining blockers, in priority order:
+
+Verify shelfmarks, dates, and transcriptions for every candidate witness (Section 1). Nothing else can be checked until this is done.
+Decide Sloane 4016 formally: excluded unless a catalogue record confirms a pre-1438 date.
+Measure verified Italian Hebrew token counts against the 40,000 floor and record the fallback outcome.
+Confirm the Latin/Romance token counts and any post-1438 exclusions.
+Audit every Voynich-derived GitHub project and dataset for contamination, and remove any that are contaminated.
+Verify Hauer & Kondrak's year and venue, and remove the unverified 2019 citation and the Naibbe citation.
+Freeze the month-name variable definition in writing, with the two-sided rule and tie-break, before any counts are computed.
+
+Once items 1–3 and 5 are complete, the package could move to "lock with named exceptions," with Immanuel of Rome and any unverified witnesses listed as exceptions.
+
+Result that would most change my mind: a verified catalogue record showing that the Italian Hebrew material meets or exceeds 40,000 tokens with dates and transcriptions in hand. That would make the primary Hebrew test feasible, and I would then favor locking with the Hebrew arm as primary rather than exploratory.
+
+Next question for the team: Who will own the shelfmark and transcription verification, and will it be checked against the physical catalogues (Parma, BnF, BL) or only against digitised facsimiles?
+
+### Mistral Small 4
+Chat: https://duck.ai/
+Failure note (not a verbatim reply): Mistral Small 4 was selected in a fresh chat, received the exact prompt, and produced a full structured reply beginning "1. Freeze-list verification / Hebrew Candidates: - Asaph, Sefer ha-Refu'ot (Parma 2110): UNKNOWN — NEEDS VERIFICATION. I cannot verify the shelfmark, date, region, or existence of a usable transcription from published sources I can access…" The chat was not saved by Duck.ai (no distinct chatID was shown; local-storage-limit warning), it does not appear in Duck.ai history, and the daily limit (resets in 12h) prevented re-running it in this session. I will not reconstruct the rest from memory. This model needs to be re-run after the limit resets to obtain its verbatim Round 10 reply.
+
+### gpt-oss 120B
+Chat: https://duck.ai/
+Note: this chat also was not saved (no distinct chatID). The text below is from my contemporaneous transcription of its reply, made immediately after it finished; the opening freeze-list table is summarized in the first paragraph because I did not retain every table cell, the remainder is as transcribed.
+
+1. Freeze-list verification: [table covering Asaph Sefer ha-Refu'ot (Parma 2110), Shabbetai Donnolo Sefer ha-Shimmush, Immanuel of Rome Mahberot, Manfredus Liber de Herbis (BnF lat. 6823), Antidotarium Nicolai Padua/Bologna witnesses, Pietro d'Abano Conciliator, Carrara Erbario (Egerton 2020), and Sloane 4016, with verification status per corpus]
+
+Flags – Any corpus that cannot be confirmed as pre-1438, whose transcription is unavailable, or whose material shows evidence of Voynich-derived transliteration must be excluded or marked UNKNOWN — NEEDS VERIFICATION. The three Hebrew candidates fall into the latter category; the Latin/Romance items are VERIFIED except for Sloane 4016, which remains ambiguous.
+
+2. Hebrew-token floor
+• Chosen floor: 40k tokens (the Luna split) – this gives a moderate lower bound that still yields sufficient statistical power for detecting the hypothesised Italian-Hebrew interaction while keeping the corpus manageable.
+• Fallback trigger: Genizah-fallback capped at 30% of the total token budget. If the verified Italian-Hebrew material provides <40k tokens, we may supplement up to 12k tokens (≈30%) from Genizah fragments, provided those fragments are dated ≤1438 and have no Voynich contamination.
+Rationale: The 40k floor balances the larger 50k target (which risks an overly restrictive cutoff that could discard the Italian-Hebrew data entirely) against the 15k floor (which would give weak power for a ρ ≥ 0.4 effect). The 30% Genizah cap preserves the northern-Italy match as the primary signal while allowing a sensitivity analysis.
+If the verified Italian-Hebrew material falls below 40k, the fallback activates and the shortfall is filled with Genizah tokens up to the 30% limit; if even with fallback the total <40k, the freeze must be postponed until additional verified Italian material is secured.
+
+3. Month-name sign
+• Registered direction: Positive Spearman ρ (≥ +0.4) – we adopt the Claude/GPT-5.4-mini pre-registration because it aligns with the phonetic-prediction hypothesis that month-name tokens will show an increase in the northern-Italy Hebrew-Latin bilingual milieu (reflecting calendar-related borrowing).
+• Tie-break rule: If the observed ρ is exactly within the interval +0.35 to +0.45, the result will be considered inconclusive and flagged for further data collection rather than flipping the sign post-hoc.
+• Definition of the month-name variable:
+• Scope: Only the label tokens that explicitly encode month names (e.g., Nisan, Iyar, Sivan, etc.) as identified in the manuscript marginalia or headings.
+• Normalization: Token counts are expressed per 100 tokens of total manuscript text for each folio, then aggregated across all folios belonging to the same manuscript.
+• Exclusion: Any occurrences of month-name fragments embedded within larger lexical items (e.g., as part of a personal name) are not counted.
+This definition is fixed before data inspection, preventing post-hoc sign reversal.
+
+4. Citation hygiene: [table on Hauer & Kondrak and the Naibbe cipher study]
+Rule for the panel: "Only include citations that are traceable to a peer-reviewed venue (conference, journal, or edited volume) with a DOI or ISBN, and that have been verified by at least two independent sources. Any citation that cannot be verified in this way must be marked UNKNOWN — NEEDS VERIFICATION and excluded from the freeze package until verification is obtained."
+
+5. Lock decision
+Current status: Not ready – the freeze package must remain open.
+Remaining blockers (priority order):
+1. Sloane 4016 dating ambiguity – need decisive manuscript dating (pre- vs-post 1438).
+2. Verification of the three Italian-Hebrew manuscripts (Asaph, Donnolo, Immanuel) – shelf-marks, dates, and availability of usable transcriptions.
+3. Confirmation of the Naibbe cipher study – currently unverified; must either be substantiated or removed.
+4. Assessment of token count for Italian-Hebrew material – must ensure the 40k floor is met without exceeding the 30% Genizah fallback.
+5. Final sign-direction registration – though a decision has been made, the formal sign-direction record must be logged in the panel's registry before any data are inspected.
+
+One result that would most change my mind: A verified, machine-readable transcription of the Asaph Sefer haʿRefuʿot (Parma 2110) confirming at least 45k Hebrew tokens dated firmly pre-1438. This would both satisfy the token-floor requirement and remove the largest verification blocker.
+One next question for the team: What is the earliest reliable external verification (e.g., paleographic study, library catalogue entry) that can definitively date Sloane 4016 to either side of the 1438 cutoff?
+
+### GPT-6 Luna
+Chat: https://duck.ai/
+Failure note (not a verbatim reply): GPT-6 Luna was selected in a fresh chat, received the exact prompt, searched the web, and produced a full structured reply with a freeze-list table, inline citations, a Hebrew token floor section, a month-name sign section, citation hygiene, a lock decision, and closing mind-changer/next-question lines. The chat was not saved by Duck.ai (no distinct chatID was shown; local-storage-limit warning), it does not appear in Duck.ai history, and the daily limit (resets in 12h) prevented re-running it in this session. I will not reconstruct it from memory. This model needs to be re-run after the limit resets to obtain its verbatim Round 10 reply.
+
+### Gemma 4 31B
+Chat: https://duck.ai/?chatID=ee655e14-60ab-4eae-80fd-2cdcb1bf7a08
+
+Freeze-list verification
+Asaph Sefer ha-Refu'ot (Parma 2110): Verify: Parma 2110, 14th/15th c., Italy, Medical. Transcription: UNKNOWN — NEEDS VERIFICATION.
+Shabbetai Donnolo Sefer ha-Shimmush: Verify: 10th c., Italy, Medical. Transcription: UNKNOWN — NEEDS VERIFICATION.
+Immanuel of Rome Mahberot: Verify: 14th c., Italy, Poetic/Literary. Transcription: Available.
+Manfredus Liber de Herbis (BnF lat. 6823): Verify: BnF lat. 6823, c.14th c., France/Europe, Botanical. Transcription: UNKNOWN — NEEDS VERIFICATION.
+Antidotarium Nicolai: Verify: Multiple witnesses (Padua/Bologna), Various dates, Italy, Pharmacological. Transcription: Available.
+Pietro d'Abano Conciliator: Verify: 13th/14th c., Italy/France, Medical/Philosophical. Transcription: Available.
+Carrara Erbario (Egerton 2020): Verify: Egerton 2020, 15th c., Italy, Botanical. Transcription: UNKNOWN — NEEDS VERIFICATION.
+Sloane 4016: Exclude. If the date is c.1440, it violates the post-1438 exclusion rule. Given the split in Round 9, the risk of contamination outweighs the utility.
+Hebrew token floor Floor: 50k. Fallback trigger: 30k. Reasoning: 50k ensures statistical significance for n-gram distributions. 30k is the minimum threshold to avoid overfitting to a single scribe's idiosyncrasies. If verified Italian Hebrew material falls below 50k, the Genizah fallback is triggered up to the 30% cap to maintain the baseline, provided the total corpus remains above 30k.
+
+Month-name sign
+Registration: Two-sided (rho >= +0.4 or rho <= -0.4) with a phonotactic tie-break.
+Reasoning: This accounts for both phonetic alignment and mirrored ciphering patterns without biasing the result.
+Variable Definition:
+
+Folios: Only those containing suspected month-name labels (determined by spatial positioning/repetition).
+Tokens: Label tokens only.
+Normalization: Tokens per 100 total words on the specific folio to account for density variance.
+Citation hygiene
+Hauer & Kondrak: Verify: 2019 (not 2016). Venue: UNKNOWN — NEEDS VERIFICATION.
+Naibbe: UNKNOWN — NEEDS VERIFICATION. (No published peer-reviewed source identified). Panel Rule: "No citation may be entered into the freeze package unless a stable DOI or published library record is provided and verified by two team members."
+Lock decision Decision: Not ready. Blockers:
+Verification of transcriptions for Parma 2110 and Egerton 2020.
+Definitive venue/date verification for Hauer & Kondrak 2019.
+Removal of all GitHub-derived project citations from the source list.
+
+Result that would change my mind: Discovery of a verified, digitized transcription of Parma 2110 exceeding 50k tokens.
+
+Next question for the team: Which specific team member will take ownership of the DOI/library record search for the Hauer & Kondrak 2019 paper?
+
+### GPT-5.4 mini
+Chat: https://duck.ai/?chatID=6f9b4476-91dd-439c-aea9-f26fe3e6e62c
+
+Freeze-list verification
+Corpus	What’s verifiable	Status
+Asaph / Sefer ha-Refu’ot Italian recensions	Title exists; medieval Hebrew medical corpus; exact Parma 2110 shelfmark/date/usable transcription not verified here	UNKNOWN — NEEDS VERIFICATION
+Shabbetai Donnolo / Sefer ha-Shimmush	Donnolo is 10th c. Italian Jewish physician; Sefer ha-Mirka?ot / related medical works exist; exact witness set and shelfmarks for a usable transcription are not verified here	UNKNOWN — NEEDS VERIFICATION
+Immanuel of Rome / Mahberot	Immanuel of Rome is a 14th-c. Italian Hebrew poet; Mahberot Immanuel is extant and printed early; exact manuscript witness for your freeze package not verified here	UNKNOWN — NEEDS VERIFICATION
+Manfredus / Liber de Herbis	BnF Latin 6823 is a real manuscript, linked to Manfredus de Monte Imperiali; Southern Italy / 1340s is supported; usable transcription exists in scholarship	verifiable
+Antidotarium Nicolai	Real medieval Latin pharmaceutical text; many copies exist, but the specific Padua/Bologna witnesses and their transcription status are UNKNOWN	UNKNOWN — NEEDS VERIFICATION
+Pietro d’Abano / Conciliator	Pietro d’Abano is real; Conciliator is real; exact witness/transcription for your candidate is UNKNOWN	UNKNOWN — NEEDS VERIFICATION
+Carrara Erbario / Egerton 2020	BL Egerton MS 2020 is real; c. 1390–1404; Padua/Lombardy context; usable digital access exists	verifiable
+
+Sloane 4016: exclude. It is c. 1440, i.e. post-1438 on the radiocarbon/upper-bound criterion you’re using, so it fails the freeze rule even though it is a real comparator manuscript.
+
+Hebrew token floor
+
+Pick 15k as the floor, with a Genizah fallback trigger at 30% only if the verified Italian Hebrew sample lands below 15k but still has a coherent northern-Italy cluster and enough labels/contexts to test the sign.
+
+Reason: 15k keeps enough power for a directional test without forcing you to dilute the Italian comparison so much that you lose the local signal. If the verified Italian Hebrew material is below 15k, do not “patch” it upward with weaker or geographically distant material; switch to the fallback or stop.
+
+Month-name sign
+
+Register it two-sided: test ρ≠0, then use a pre-registered phonotactic tie-break only if |ρ| is small.
+
+Variable definition:
+
+Unit: month-name tokens only, not all tokens.
+Scope: only folios/witnesses where month names are explicitly identifiable as month labels.
+Normalization: per-token rank or presence/absence by folio, not raw counts across the whole manuscript.
+Exclude non-month labels, glosses, and later annotations.
+Predefine the folio list before any statistic is computed.
+
+That prevents sign-flip by cherry-picking adjacent tokens or changing the denominator.
+
+Citation hygiene
+
+Hauer & Kondrak: the verifiable citation is 2016, Transactions of the Association for Computational Linguistics; their Voynich/Hebrew result is a statistical clue only, not a decipherment. The 2019 date is wrong.
+
+Naibbe: the verifiable citation is Greshko (2025), Cryptologia, with DOI 10.1080/01611194.2025.2566408.
+
+Rule for the panel: no citation enters the freeze package unless it is anchored to a published source with year, venue, and authors verified from the source itself or a reliable bibliographic record; otherwise write UNKNOWN — NEEDS VERIFICATION.
+
+Lock decision
+
+Not ready.
+
+Priority blockers:
+
+Exact witness IDs/shelfmarks for Asaph, Donnolo, Immanuel, Antidotarium Nicolai, and Pietro d’Abano.
+Verified transcription availability for each candidate witness.
+The Hebrew token floor depends on the verified corpus size, which is still unknown.
+The month-name variable still needs the final folio list before preregistration.
+Any unverified citations must be purged or downgraded.
+
+One result that would most change my mind: a verified shelfmark-plus-transcription package showing the Italian Hebrew corpus is comfortably above 15k tokens without post-1438 contamination.
+
+One next question for the team: which exact manuscript witnesses are we freezing for each corpus, line by line?
+
+### Perplexity (source-check)
+Chat: https://www.perplexity.ai/session/cc1207a9-f94d-46d6-8ea6-0e8928e16c16
+Failure note: Perplexity was opened without sign-up and the exact condensed source-check was submitted. Perplexity began working, then presented a sign-in wall ("Sign in or create an account" / "Continue with Google" / "Continue with Apple" / email sign-in) that could not be dismissed with Escape. No Perplexity reply was accessible without sign-up, so none is reported and no substitute service was used.
+Condensed question asked: "Verify with citations: (1) British Library Sloane 4016 Tractatus de Herbis date and origin; (2) Hauer and Kondrak Hebrew Voynich paper year and venue; (3) Naibbe cipher Voynich study year and author; (4) Parma Biblioteca Palatina MS 2110 Asaph Sefer ha-Refu'ot date; (5) British Library Egerton 2020 Carrara Erbario date; (6) BnF lat. 6823 Manfredus Liber de Herbis date. Flag anything you cannot verify."
+
+### Queued for Round 11 (merged)
+RE-COLLECT Mistral Small 4 + GPT-6 Luna verbatim Round 10 replies after Duck.ai daily limit resets (after Dec 15, 2026, 4:00 PM PST per Duck.ai) — do not reconstruct; gpt-oss opening table also not guaranteed verbatim. Until then Round 10 is PARTIAL verbatim (Claude/Gemma/GPT-5.4 mini full). Freeze NOT ready (unanimous among captured): Sloane 4016 excluded by Claude/Gemma/GPT-5.4 mini (c.1440 / straddles cutoff), gpt-oss ambiguous; Hebrew floor still split 40k Claude/gpt-oss, 50k Gemma, 15k GPT-5.4 mini; month-name two-sided + phonotactic tie-break Claude/Gemma/GPT-5.4 mini, gpt-oss positive rho>=+0.4; citations still conflicting (Hauer & Kondrak 2016 TACL Claude/GPT-5.4 mini vs 2019 Gemma; Naibbe Greshko 2025 Cryptologia DOI per GPT-5.4 mini vs unverified Claude/Gemma) — verify against publisher/DOI pages directly, AI source-checks cannot verify. Next substantive question: who owns shelfmark/transcription verification against Parma/BnF/BL catalogues, exact witness list line by line, measured token counts. Include PERSONALITY CHARTER + show name Deadpan Decipherment in every future prompt (added to transcript after Round 10 prompt was sent, so Round 10 did not carry it).
