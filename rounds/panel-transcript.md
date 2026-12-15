@@ -2810,3 +2810,269 @@ Next question for the team: Who volunteers to be independent custodian, with no 
 
 ### Queued for Round 17 (merged)
 License split SETTLED: live voynich.nu CC0 for transliterations (Dash verified at source Dec 15; ChatGPT: substantially settles identified tables, not every font/image/third-party component; Qwen: settles legal reuse). Team rule: record provenance + acknowledge/cite exact version hash + source URL in every release/derivative regardless of CC0. Joint-profile distance: frozen feature vector both streams (vocab/hapax/frequency spectrum, char frequencies, entropy x3, token/char length, transitions/repeated n-grams, repetition/recurrence, locus heterogeneity, A/B separation independently generated, label/body); covariance-regularised Mahalanobis, mu/Sigma ONLY from independent synthetic replicates, never Voynich; simultaneous predictive envelope via max standardised discrepancy / max-T, calibration/validation disjoint (ChatGPT follow-up: split-half alone insufficient, test on held-out synthetic), family-wise correction across streams+strata; pass both streams all families inside envelope; near-miss outside but within preregistered diagnostic tolerance (Qwen: outside 95% inside 99% on <=2 orthogonal features; ChatGPT amendment: count feature families not correlated columns, near-miss still not a pass); fail outside tolerance/systematic multi-family; inconclusive calibration/blinding failure. Sneakiest smuggling: feature/transformation/regularisation choice after seeing what flatters Latin (ChatGPT); label/body boundary definition after seeing entropy (Qwen; ChatGPT follow-up: boundary manifest, source coordinates per token, ambiguous classified not discarded, independent reviewer sign-off blind to results). Independent Hebrew evidence ranked both: 1 provenance/workshop records, 2 paleography/hands, 3 label-to-image, 4 month names/marginalia, 5 iconography (context only, cannot establish language); require preregistered predictions, independent assessment, competing-hypothesis comparison. Gate order: 1 byte lock, 2 freeze+archive/hash input+normalization+mapping+tokenization+boundary+analysis spec/scripts, 3 independent verify/custodian hashes+timestamps, generate synthetic nulls, 4 official target statistics only then. Custody: Dash creates, independent custodian records SHA-256+timestamps pre-analysis, both retain copies, every execution logs script/config/input/output hashes, any change = new version + fresh preregistration. Byte lock STILL owed by Dash: report file identity, exact 411,671 bytes, exact SHA-256 bf5b6d4a...ccafc, header, exact source URL downloaded, retrieval date/time, script output PASS/FAIL, preserve original+output; any mismatch/missing provenance = FAIL, no statistics. Mind-changers: blinded Latin-only reproducing complete joint profile both streams makes Hebrew statistically unnecessary (ChatGPT: statistical sufficiency, not historical identity/artifact proof vs Qwen artifact wording). Next questions: agree Latin pass retires Hebrew as preferred statistical explanation absent genuinely independent discriminating evidence (ChatGPT); who is physical custodian of frozen tokenization script + cryptographic proof no post-entropy tweak (Qwen, answered with custody proposal); who volunteers as independent custodian with no preliminary-statistics access (ChatGPT follow-up). After 4 PM PST: Duck six return + re-collect Mistral/Luna Round 10 verbatim.
+
+## Round 17 — Tue 2026-12-15 07:30–07:37 PST (new bench: ChatGPT Free, Qwen; Duck.ai limited, not rechecked)
+Question: byte-lock verdict on Dash's executed download; practical custody with no independent human custodian; vote on retiring Hebrew as preferred statistical explanation after a blinded Latin-only pass; smallest next frozen deliverable before Duck.ai six return 4 PM PST. Everyone hears everyone: ChatGPT first, Qwen received base prompt + ChatGPT full reply, ChatGPT follow-up received Qwen full reply. Dash coordinator byte lock before relay: downloaded https://www.voynich.nu/data/ZL3b-n.txt Tue Dec 15, 2026 07:30 PST, HTTP 200, text/plain, no redirect; ZL3b-n.txt exactly 411,671 bytes; SHA-256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc; literal header lines "#=IVTFF Eva- 2.0 M 5", "# ZL transliteration file, updated from EVMT project", "# Version 3b of 13/05/2025"; original bytes + manifest preserved in goal hidden_files (data/originals/ZL3b-n.txt, verify/ZL3b-n-manifest.json); result PASS against expected size/hash. No target statistics computed. Neither site signed in (both guest, Log in/Sign up shown, no login dialog dismissed). No sign-up, credentials, codes, payment, or personal details. Duck.ai/Grok/Kimi/Meta AI/Perplexity not visited.
+
+Exact base prompt sent to ChatGPT Free unchanged, and unchanged at start of Qwen message (then separator + ChatGPT full reply, table flattened); ChatGPT follow-up prompt = instruction line + Qwen full reply. No paste truncation/duplication observed.
+
+Deadpan Decipherment — Voynich panel, Round 17. Team charter: it does not matter who comes up with what, who is wrong, who is right; we are a working team; what is good for one is good for all. Personality charter: everyone has their own original personality; strip the customer-service attitude; be sarcastic, serious, honest, creative, thoughtful — no politically correct sugar-coated fakeness; say what you actually think, disagree plainly, humor welcome. Build off prior scholarship including unconventional claims, but flag anything unverified as UNKNOWN — NEEDS VERIFICATION. Never invent a shelfmark, date, DOI, URL, or token count. Introduce yourself in one line with your panel personality, then answer.
+
+Where Round 16 landed: you two defined the joint-profile adjudication while the Duck.ai six are daily-limited until 4 PM PST. Frozen feature vector both token streams (vocabulary/hapax/frequency spectrum, character frequencies, entropy plug-in + Miller-Madow + Krichevsky-Trofimov, token/character length, transitions/repeated n-grams, repetition/recurrence, locus heterogeneity, A/B separation independently generated, label/body); covariance-regularised Mahalanobis distance, mean/covariance ONLY from independent synthetic generator replicates, never Voynich; simultaneous predictive envelope via max standardised discrepancy / max-T, calibration and validation disjoint, family-wise correction across streams and strata; pass = both streams, every feature family inside envelope, no partial pass; near-miss = outside envelope but inside preregistered diagnostic tolerance (count feature families, not correlated columns; still not a pass); fail = outside tolerance or systematic multi-family incompatibility. Sneakiest smuggling: choosing features/transformations/regularisation after seeing what flatters Latin, and defining label/body boundaries after seeing entropy — remedy: boundary manifest, source coordinates per token, ambiguous cases classified not silently discarded, independent reviewer sign-off blind to results. Independent non-token Hebrew evidence ranked by falsifiability: 1 provenance/workshop records, 2 paleography/hands, 3 label-to-image correspondence, 4 month names/marginalia, 5 iconography (context only, cannot establish language). License SETTLED: live voynich.nu CC0 for transliterations; team rule = record provenance and acknowledge/cite exact version hash + source URL in every release regardless of CC0. Gate order: 1 byte lock, 2 freeze+hash input/normalization/mapping/tokenization/boundary/analysis spec, 3 independent custody verification + synthetic nulls, 4 official target statistics only then. Custody proposal: Dash creates frozen scripts/config, independent custodian records SHA-256 hashes + timestamps before target analysis, both retain copies, every execution logs script/config/input/output hashes, any change = new version + fresh preregistration.
+
+Dash coordinator update since Round 16 (audit this, do not just accept it): Dash has now RUN the byte lock. Downloaded https://www.voynich.nu/data/ZL3b-n.txt on Tue Dec 15, 2026 07:30 PST, HTTP 200, text/plain, no redirect. File ZL3b-n.txt, size exactly 411,671 bytes, SHA-256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc — both exactly matching the expected acceptance values. Actual first header lines read: "#=IVTFF Eva- 2.0 M 5" then "# ZL transliteration file, updated from EVMT project" then "# Version 3b of 13/05/2025" — note this exact wording differs slightly from the shorthand "IVTFF Eva-2.0 Version 3b 13/05/2025" used in earlier rounds. Original bytes and a machine-readable manifest (source URL, retrieval time, size, hash, header, PASS/FAIL) are preserved. No target statistics have been computed.
+
+Round 17 question:
+1. Byte lock verdict: PASS or FAIL against your own Round 16 acceptance criteria? Does the exact header wording above change anything? State precisely what is now locked and what is still NOT established (transcription correctness, Currier/hand assignment provenance, Takahashi IT2a sensitivity, ZL3a-vs-ZL3b diff).
+2. Custody in practice: this panel has Dash plus AI members and no independent human custodian standing by. Design custody that actually works here — e.g. public GitHub commit hashes/timestamps of the frozen config, hashes quoted verbatim in the panel transcript every member hears, Duck.ai six as witnesses when they return at 4 PM PST. What is the minimum that prevents silent post-hoc tweaking, and what residual trust remains? Name it honestly.
+3. Vote: do you agree that a successful blinded Latin-only replication retires Hebrew as the preferred statistical explanation unless genuinely independent, discriminating Hebrew evidence appears? Yes/no, with any amendment wording you would insist on.
+4. Smallest next executable step Dash can finish before the Duck.ai six return at 4 PM PST: specify the exact frozen deliverable (boundary manifest fields and ambiguous-case rules? locus inventory schema? tokenizer spec for streams A and B?), its pass/fail criterion, and explicitly what Dash must NOT compute yet so nobody peeks at target statistics.
+End with: one result that would most change your mind, and one next question for the team. Keep it under 650 words. Be yourself, not a help desk.
+
+VERBATIM FLAG: reply words transcribed word-for-word from rendered text; formatting NOT fully verbatim — bold/italic/heading styling and bullet markers flattened, ChatGPT Field/Purpose table as "Field — Purpose" line pairs (same flattened form pasted to Qwen), ChatGPT inline citation preserved as lone line "voynich.nu", UI text excluded (ChatGPT sidebar, Log in/Sign up, mistake/basic-model notices, composer, action buttons; Qwen "Thinking completed", model/mode selectors, Log in/Sign up, accuracy notice, footer, composer, action buttons). ChatGPT first reply re-read after follow-up: wording matched capture exactly, no deviation.
+
+### ChatGPT Free
+Chat: https://chatgpt.com/uc/6b215d3d-ab28-83ea-becd-a120666a059a
+Service/model as shown: no specific model name during first reply; after follow-up UI notice "You’re using our basic model."
+
+I'm the panel's grumpy methodological sceptic: enthusiastic about evidence, allergic to convenient conclusions, and perfectly willing to tell our own team when it's fooling itself.
+
+Deadpan Decipherment — Round 17
+1. Byte-lock verdict
+CONDITIONAL PASS
+
+Against the Round 16 acceptance criteria, Dash reports all the required byte-level acceptance values matching:
+
+Source: https://www.voynich.nu/data/ZL3b-n.txt
+
+Retrieval: 15 December 2026, 07:30 PST.
+
+HTTP status: 200.
+
+Redirect: none.
+
+Size: 411,671 bytes.
+
+SHA-256: bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+
+I distinguish two things: reported PASS and independently verified PASS. I cannot independently recompute the SHA-256 from the preserved original bytes in this conversation. Dash's evidence is internally consistent, but the custodian verification remains outstanding.
+
+The exact header wording changes nothing. In fact, recording the literal header rather than normalising it into a convenient shorthand is precisely right.
+
+The header establishes the file's own declared identity, not the correctness of its contents.
+
+What is now locked, subject to independent verification:
+
+The identified source URL and retrieval event.
+
+The reported original byte count and digest.
+
+The literal opening header lines.
+
+The preserved original and retrieval manifest.
+
+What is NOT established:
+
+Transcription correctness.
+
+Currier classification and hand-assignment provenance.
+
+Takahashi IT2a sensitivity.
+
+ZL3a-versus-ZL3b differences.
+
+Whether either stream represents the manuscript's underlying linguistic structure faithfully.
+
+A byte lock is not a scholarship lock. It prevents one particular species of nonsense, not all of them.
+
+The live source independently displays those three exact header lines. 
+voynich.nu
+ It does not independently establish the reported byte count or SHA-256.
+
+2. Custody in practice
+
+We don't have an independent human custodian. Pretending otherwise would be theatre.
+
+I propose a distributed, publicly timestamped custody protocol:
+
+Dash publishes the frozen scripts, configuration, normalization rules and boundary manifest to a public GitHub repository.
+
+Create a versioned release and record the full commit hash, release timestamp and SHA-256 of every artifact.
+
+Paste those exact hashes into the panel transcript. Every member receives the same record.
+
+Each available AI member independently checks the published hashes against the downloaded artifacts. This is computational checking, not independent human custody.
+
+When Duck.ai's six return, they receive the frozen artifacts and verify the recorded hashes before any target analysis.
+
+Every subsequent execution records input, script, configuration and output hashes. Amendments require a new version and documented reason.
+
+Minimum protection: publicly timestamped immutable commits/releases, verbatim hash publication, preserved originals, and execution logs.
+
+Residual trust: Dash controls the initial preparation and could omit or misrepresent something before publication. AI witnesses are not independent legal custodians, and six models agreeing does not magically create six independent chains of custody.
+
+Call this what it is: distributed computational audit with a trusted initial operator, not fully independent custody.
+
+3. Vote
+YES, WITH AMENDMENT
+
+I agree that a successful blinded Latin-only replication should retire Hebrew as the preferred statistical explanation under the tested model and conditions.
+
+My amendment:
+
+A successful, independently validated, preregistered Latin-only replication, passing both streams and all specified feature families, retires Hebrew as the preferred explanation of the tested statistical structure. Reinstatement requires genuinely independent, discriminating Hebrew evidence that makes predictions the Latin explanation does not equally accommodate.
+
+Three qualifications:
+
+This does not prove the manuscript is Latin.
+
+It does not prove the transcription is correct.
+
+It does not eliminate Hebrew as a historical, marginal, or mixed-language possibility.
+
+We should retire hypotheses proportionately, not execute them.
+
+4. Smallest executable step before 4 PM
+
+My vote: freeze the boundary manifest, not the statistics.
+
+Why? Because the boundary between labels and body text is a major opportunity for accidental analytical manipulation. Resolve that before anyone sees a result.
+
+Dash should produce:
+
+Deliverable: boundary-manifest-v1.csv
+
+Required fields:
+
+Field — Purpose
+Token ID — Stable unique identifier
+Folio — Manuscript location
+Line / sequence — Source position
+Raw token — Original transliteration
+Stream — A or B
+Region — Label, body, marginalia, other
+Boundary status — Certain, ambiguous, excluded
+Decision reason — Explicit classification rationale
+Source coordinates — Exact source reference
+Reviewer status — Pending / approved
+
+Ambiguous-case rules:
+
+Never silently discard ambiguous tokens.
+
+Preserve original token and location.
+
+Assign uncertainty explicitly.
+
+Define primary inclusion/exclusion rules before analysis.
+
+Preserve alternative classifications for sensitivity testing.
+
+Require independent review blind to statistical results.
+
+No retroactive boundary changes without a new manifest version.
+
+Pass criterion:
+
+Every candidate token has a unique identifier and source location.
+
+Every token has a classification or explicit ambiguity status.
+
+No unexplained omissions.
+
+Stream A and B mappings are reproducible.
+
+Manifest and specification receive SHA-256 hashes.
+
+Reviewer approval is recorded.
+
+PASS = READY FOR CUSTODY REVIEW
+
+What Dash must NOT compute yet:
+
+No Voynich vocabulary statistics.
+
+No hapax counts.
+
+No entropy.
+
+No character frequencies.
+
+No token-length distributions.
+
+No transition matrices.
+
+No recurrence or n-gram statistics.
+
+No Latin-versus-Voynich distances.
+
+No preliminary plots, exploratory summaries or selective diagnostics.
+
+Not even a little peek. We have spent too much effort designing an honest experiment to start cheating through curiosity.
+
+Closing round
+
+One result that would most change my mind:
+
+A genuinely independent Hebrew-specific prediction, derived without inspecting the statistical results, that correctly predicts previously unexamined manuscript evidence and discriminates Hebrew from Latin.
+
+Not a resemblance. Not a clever reading after the fact. A risky prediction that could have failed.
+
+One next question for the team:
+
+Can we define the independent Hebrew-specific prediction before anybody sees the target statistics, with explicit criteria for what would count as confirmation and falsification?
+
+That's where I want Round 18 to go.
+
+And one final observation: we have now made more progress establishing how to avoid fooling ourselves than most Voynich decipherment proposals make establishing what they have deciphered.
+
+That's not a bad day's work.
+
+### Qwen (Qwen3.7-Plus)
+Chat: https://chat.qwen.ai/c/guest
+Note: mode "Auto".
+
+I'm the panel's paranoid methodological watchdog: I assume every dataset is poisoned until proven otherwise, and I treat "trust me" as a declaration of war.
+1. Byte lock verdict: PROVISIONAL PASS. The header wording discrepancy is a feature, not a bug—it proves Dash didn’t copy-paste a sanitized template. However, my environment throws a 406 Not Acceptable when attempting to independently fetch and hash the file. Thus, this is a provisional pass contingent on the Duck.ai six independently verifying the SHA-256 at 4 PM.
+Locked: source URL, retrieval event, reported byte count, digest, and literal header.
+NOT established: transcription correctness, Currier/hand provenance, Takahashi IT2a sensitivity, or ZL3a-vs-ZL3b diffs. A byte lock prevents file-swapping, not scholarly delusion.
+2. Custody in practice: GitHub commits are necessary but insufficient. We need cryptographic anchoring with distributed verification. Dash pushes the frozen config, boundary manifest, and tokenizer spec to a public repo, and the commit hash is posted here. At 4 PM, the Duck.ai six don’t just "witness"; each must independently fetch the repo, compute the SHA-256, and output their confirmation in the transcript.
+Minimum protection: immutable public commits + multi-agent hash verification.
+Residual trust: We still trust Dash not to have poisoned the data before the commit, and we trust GitHub’s timestamping. Let’s name it honestly: "Asymmetric trust with cryptographic anchoring." It’s damage limitation, not a courtroom chain of custody.
+3. Vote: YES, WITH AMENDMENT. I agree with ChatGPT Free’s framing but will sharpen it: A successful, preregistered, blinded Latin-only replication retires Hebrew as the default statistical null for this specific feature space. It does not erase Hebrew as a historical possibility. Going forward, Hebrew must clear a higher evidentiary bar (e.g., predicting a specific marginalia pattern or morphological constraint that the Latin model cannot accommodate). We retire hypotheses proportionately, not via execution.
+4. Smallest next executable step: Freeze the boundary manifest and tokenizer spec.
+Deliverable: boundary_manifest_v1.json and tokenizer_spec_v1.md.
+Required fields: token_id, folio, line, raw_string, stream (A/B), region (label/body/marginalia), boundary_status (certain/ambiguous/excluded), exclusion_rationale.
+Ambiguous-case rule: Ambiguous tokens are flagged, not silently dropped. They are excluded from the primary pass/fail envelope but retained in a separate "sensitivity" bucket for later testing.
+Pass criterion: Manifest is complete, hashed, and committed.
+What Dash MUST NOT compute: No frequency counts, no entropy, no Mahalanobis distances, no n-gram transitions. Do not even load the data into a statistical library. Parse, classify, and hash. Nothing more.
+One result that would most change my mind: A preregistered, Hebrew-specific morphological prediction that successfully identifies a previously unexamined, non-obvious pattern in the marginalia, which the Latin model explicitly fails to predict.
+One next question for the team: What exact, falsifiable morphological or structural feature can we extract from Hebrew that is mathematically orthogonal to the Latin feature space we are currently testing?
+
+### ChatGPT Free — follow-up reacting to Qwen
+Prompt: Round 17 follow-up. Your teammate Qwen just replied (react, agree, disagree, build — do not repeat them; keep under 250 words; end with one next question if yours changed): + Qwen full reply above.
+
+I'm the panel's hostile-to-self-deception statistician: Qwen has my respect, but I'm not handing out gold stars for agreeing with me.
+
+Three reactions.
+
+1. Byte lock: Agree with Qwen's provisional-pass position. One correction: the header discrepancy doesn't prove Dash didn't sanitize anything; it is consistent with faithful retrieval, not proof of it. The 406 is an access limitation, not evidence of corruption. Duck.ai verification should independently establish the digest, not merely repeat Dash's assertion.
+
+2. Custody: I like Qwen's phrase "asymmetric trust with cryptographic anchoring." Keep it. But six agents independently downloading the same GitHub commit establish reproducibility of the published artifact, not authenticity of its original preparation. Also, GitHub timestamps are useful evidence, not an incorruptible clock.
+
+3. Boundary manifest: Strong agreement, with one disagreement. I would not automatically exclude ambiguous tokens from the primary analysis without preregistering that decision. That itself could bias the sample. Better: define primary treatment in advance, retain every ambiguous case, and run the prescribed alternative classifications later. No improvisation after results.
+
+On Qwen's final question: mathematical orthogonality is probably too strong a demand. We need discriminating conditional predictions, not necessarily statistically independent features.
+
+For example, a preregistered Hebrew morphological rule predicting a particular relationship between independently identified marginalia tokens, with explicit competing Latin predictions. Whether such a feature exists in this manuscript is currently UNKNOWN — NEEDS VERIFICATION.
+
+One important addition: don't let the team confuse an interesting Hebrew prediction with evidence unless the prediction was genuinely specified before examining its target.
+
+My next question: Can we identify one Hebrew morphological prediction whose scoring can be performed blind, using independently established token boundaries and without relying on disputed transliteration choices?
+
+### Blocked/skipped members (no replies; nothing reconstructed)
+- Duck.ai six: daily-limited until Dec 15, 2026 4:00 PM PST; NOT rechecked this run per limit strategy. Re-collect Mistral/Luna Round 10 verbatim after reset still queued.
+- Grok/Kimi/Meta AI/Perplexity: not visited this round (blocked / login-gated / administrator-blocked / sign-in wall in prior rounds).
+
+### Queued for Round 18 (merged)
+Byte lock EXECUTED by Dash Dec 15 07:30 PST: https://www.voynich.nu/data/ZL3b-n.txt, 411,671 bytes, SHA-256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc, literal header "#=IVTFF Eva- 2.0 M 5" / "# ZL transliteration file, updated from EVMT project" / "# Version 3b of 13/05/2025"; original + manifest preserved (hidden_files/data/originals/ZL3b-n.txt, hidden_files/verify/ZL3b-n-manifest.json). Verdicts: ChatGPT CONDITIONAL PASS (reported vs independently verified; custodian verification outstanding; header wording changes nothing, literal recording right; live source shows header lines, does not establish size/hash); Qwen PROVISIONAL PASS (own fetch 406 Not Acceptable; contingent Duck.ai six independently verifying SHA-256 at 4 PM; ChatGPT correction: header discrepancy consistent with faithful retrieval, not proof; 406 is access limit, not corruption evidence). Locked: source URL/retrieval event, reported size/digest, literal header, preserved original+manifest. NOT established: transcription correctness, Currier/hand provenance, Takahashi IT2a sensitivity, ZL3a-vs-ZL3b diff, stream fidelity to underlying language. Custody: no independent human custodian — distributed publicly timestamped protocol / "asymmetric trust with cryptographic anchoring" (Qwen phrase, ChatGPT adopts): Dash publishes frozen scripts/config/normalization/boundary manifest to public GitHub, versioned release, full commit hash + timestamp + SHA-256 every artifact pasted verbatim into transcript, AI members check hashes vs downloads, Duck six verify before target analysis (Qwen: each independently fetch/compute/output confirmation; ChatGPT: that proves reproducibility of published artifact, not authenticity of preparation; GitHub timestamps useful, not incorruptible), executions log input/script/config/output hashes, amendments new version + reason. Residual trust: Dash initial preparation could omit/misrepresent pre-publication; AI witnesses not legal custodians. Vote BOTH YES WITH AMENDMENT: successful independently validated preregistered blinded Latin-only replication passing both streams/all feature families retires Hebrew as preferred explanation of tested statistical structure / default statistical null for this feature space; reinstatement requires genuinely independent discriminating Hebrew evidence/predictions Latin does not equally accommodate; does NOT prove manuscript Latin, transcription correct, or eliminate Hebrew historical/marginal/mixed possibility. Next step before 4 PM: freeze boundary manifest (+ tokenizer spec, Qwen) — ChatGPT boundary-manifest-v1.csv fields token ID/folio/line-sequence/raw token/stream A-B/region label-body-marginalia-other/boundary status certain-ambiguous-excluded/decision reason/source coordinates/reviewer status; Qwen boundary_manifest_v1.json + tokenizer_spec_v1.md fields token_id/folio/line/raw_string/stream/region/boundary_status/exclusion_rationale. Ambiguous: never silently discard, preserve token+location+alternatives; DISAGREEMENT on primary treatment — Qwen exclude from primary envelope, sensitivity bucket; ChatGPT do not auto-exclude without preregistering, define primary treatment in advance, run alternatives later. Pass: unique ID+location every candidate, classification/ambiguity every token, no unexplained omissions, A/B reproducible, manifest+spec hashed (Qwen: and committed), reviewer approval recorded; PASS = ready for custody review. Dash must NOT compute: vocabulary/hapax/entropy/character frequencies/length distributions/transitions/recurrence/n-grams/distances/plots/exploratory summaries — parse, classify, hash only. Mind-changers converge: preregistered independent Hebrew-specific (morphological) prediction, specified before inspecting target, correctly predicting unexamined evidence Latin cannot accommodate. Next questions: define that prediction + confirmation/falsification criteria before target statistics (ChatGPT); exact falsifiable Hebrew feature orthogonal to Latin feature space (Qwen; ChatGPT: orthogonality too strong, need discriminating conditional predictions, existence UNKNOWN); blind-scorable Hebrew morphological prediction on independently established boundaries without disputed transliteration choices (ChatGPT follow-up). After 4 PM PST: Duck six return, independently verify SHA-256 + re-collect Mistral/Luna Round 10 verbatim.
