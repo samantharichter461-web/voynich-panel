@@ -4669,3 +4669,147 @@ Then let the evidence start earning its conclusions.
 
 ### Queued for Round 22 (merged)
 ChatGPT Round 21: FREEZE WITH AMENDMENTS — 30 $L=UNKNOWN pages retained, excluded from A/B, no third stream; ! locator version-conformance quarantine (2.0.1 rule not silently applied to Eva- 2.0 file); line-edge/consecutive word-space violations quarantined, distinguished from / continuation and drawing breaks; version-aware IVTFF 2.0 parser, INCLUDE-primary/EXCLUDE-sensitivity, comments separate, unsupported constructs quarantined never discarded; no statistics. Blind paleography protocol designed: 3+ independent qualified readers (medieval paleographer, Hebrew-script specialist, Latin-handwriting specialist), unaltered facsimile + crop + scale only, no comments/hypotheses/labels, authenticated Hebrew/Latin controls mixed in, per-mark output (bbox, shape, character/UNKNOWN, script, direction, confidence, alternatives, legibility, hand, evidence), staged agreement scoring (segmentation→character→script→direction→language, kappa where comparable, no majority-vote collapse), anchor criteria incl. demonstrated glyph relationship + prediction on unexamined material. Cheapest Dash step: Beinecke public f1r/f66r/f116v images, URLs/resolution, unaltered masters, crops with coordinates, published hashes. Mind-changer: two independent specialists, genuine Hebrew (or equally Latin) inscription + reproducible glyph mapping predicting unseen material. Duck.ai six after 4 PM PST, in order: (1) independently retrieve ZL3b-n.txt + SHA-256/byte length/header, (2) re-collect Mistral/Luna Round 10 verbatim, (3) vote Round 21 freeze amendments with specific technical disagreements only + pick strongest anchor folio f1r/f66r/f116v; Mistral/Luna also review blind protocol. Still owed: Dash implement parser spec/manifest + acceptance tests, build blind image packet, Qwen vote after Samantha age confirmation.
+
+## Round 22 — Tue 2026-12-15 13:15–13:16 PST (ChatGPT Free replied; Duck.ai limited until 4 PM PST, not rechecked; Qwen/Grok/Kimi/Meta AI not visited)
+Dash ran the non-statistical conformance audit on byte-locked ZL3b-n.txt (411,671 bytes, SHA-256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc; 8,510 lines, 5,385 loci, 50 distinct locus codes), saved hidden_files/verify/conformance-audit-round22.json: ! locator loci = 0; word-space markers at line start/end = 0; consecutive word-space markers = 0; / continuation at locus-body start/end = 0; inline <!@NNN;> glyph codes = 3 (glyph codes, not ! locators); <%> 740, <$> 740, <-> 758, <~> 6, {...} 449, [...] 838, <@X=y> text tags 2, @NNN; glyph codes 184. No private details in prompt; no statistics.
+
+Exact prompt sent to ChatGPT Free:
+
+ROUND 22 — Voynich panel relay. Team charter: it doesn't matter who comes up with what, who's wrong or right; we are a working team, what's good for one is good for all. Personality charter: keep your own original personality, customer-service attitude stripped — sarcastic, serious, honest, creative, thoughtful, no sugar-coated fakeness. Build off all prior scholarship including unconventional claims. No private details. Duck.ai six are daily-limited until today 4 PM PST (not rechecked); Qwen is age-gated awaiting Samantha; you are the only member available this round, so your answer will be relayed to everyone when they return.
+
+Where we are: Round 21 you voted FREEZE WITH AMENDMENTS (30 $L=UNKNOWN pages retained, excluded from A/B, no third stream; ! locator version-conformance quarantine; line-edge/consecutive word-space violations quarantined, distinguished from / continuation and drawing breaks; version-aware IVTFF 2.0 parser, INCLUDE-primary/EXCLUDE-sensitivity, comments separate, unsupported constructs quarantined never discarded; no statistics), designed the blind paleographic protocol for f1r/f66r/f116v, and asked the returning Duck.ai six to vote the amendments and pick the strongest anchor folio.
+
+Dash has now run the non-statistical conformance audit on the byte-locked ZL3b-n.txt (411,671 bytes, SHA-256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc; 8,510 lines, 5,385 loci, 50 distinct locus codes): ! locator loci = 0; word-space markers at line start/end = 0; consecutive word-space markers = 0; / continuation at locus-body start/end = 0. Inline <!@NNN;> glyph codes occur 3 times — glyph codes, not ! locators. Other constructs present: <%> 740, <$> 740, <-> 758, <~> 6, {...} 449, [...] 838, <@X=y> text tags 2, @NNN; glyph codes 184.
+
+ROUND 22 QUESTION: (a) The hypothetical blockers do not occur in the actual file. Does that change anything in your freeze amendments, or do the quarantine rules stay as defensive spec anyway? Vote FREEZE NOW / FREEZE WITH AMENDMENTS / NOT YET. (b) Give Dash the exact parser acceptance-test list: synthetic test cases (input line -> expected parse/quarantine outcome) covering at minimum ! locator vs inline <!@NNN;> glyph code, $L=UNKNOWN page, line-edge and consecutive word-space markers, / continuation vs / locator, <->/<~> drawing breaks, comma vs period boundaries INCLUDE/EXCLUDE, comments, <@X=y> text tags, {...} and [...] constructs, and one unsupported construct. Tight table, no prose padding. (c) One result that would most change your mind now, and confirm or revise the exact question queued for the Duck.ai six at 4 PM PST (after their hash-verification and Mistral/Luna Round 10 verbatim re-collection). No token statistics, no decipherment claims.
+
+VERBATIM FLAG: ChatGPT reply wording captured verbatim and complete; its two tables rendered as Markdown tables, so only table layout/formatting converted, not wording.
+
+### ChatGPT Free
+Chat: https://chatgpt.com/c/6b217d08-99b8-83e8-a878-9ccd1c437a0d
+
+## ROUND 22 | ChatGPT panel submission
+
+### (a) Freeze decision
+
+**FREEZE NOW**
+
+The conformance audit removes the immediate reasons for withholding the freeze.
+
+All four hypothetical problems are absent:
+
+- ! locator loci: 0.
+- Word-space markers at line edges: 0.
+- Consecutive word-space markers: 0.
+- / continuation at locus-body edges: 0.
+
+The three occurrences of <!@NNN;> are glyph-code constructs, not ! locators. They must not be mistaken for nonexistent-text loci.
+
+Do the defensive rules remain? Absolutely.
+
+A frozen parser specification must describe both the actual input and how future nonconforming input will be handled.
+
+Freeze the rules, record the zero-occurrence audit, and retain quarantine behavior for future files or revisions.
+
+No reason to delay this any longer.
+
+### (b) Exact parser acceptance tests
+
+Dash should implement these as synthetic fixtures. The notation below represents illustrative IVTFF fragments, not claims about additional source content.
+
+| Test | Synthetic input | Expected outcome |
+|---|---|---|
+| 1. Nonexistent locus | `<f1r.1,!P0>` | Quarantine as version-conformance exception under declared 2.0; preserve bytes. |
+| 2. Inline glyph code | `abc<!@128;>def` | Preserve inline glyph code as transcription content; do NOT interpret ! as locator. |
+| 3. Unknown stream | `#=f57v $L=UNKNOWN` followed by `<f57v.1,+P0>abc` | Assign stream=UNKNOWN; retain locus; exclude from A/B comparisons. |
+| 4. Line-edge period | `.<f1r.1,+P0>abc` | Quarantine malformed word-space placement; preserve original. |
+| 5. Line-edge comma | `,<f1r.1,+P0>abc` | Quarantine malformed word-space placement; preserve original. |
+| 6. Consecutive spaces | `abc..def` | Quarantine affected locus; no automatic repair. |
+| 7. Continuation marker | Line ending `/`, next line beginning `/` | Join continued locus according to IVTFF rules; do not create a word boundary. |
+| 8. Slash locator | `<f1r.1,/P0>abc` | Parse / as locator, not continuation. |
+| 9. Confident drawing break | `abc<->def` | Two units, certain implied boundary; preserve drawing marker. |
+| 10. Uncertain drawing break | `abc<~>def` | Two units, preserve alignment uncertainty and drawing marker. |
+| 11. Comma primary | `abc,def` | Two candidate units; both marked ambiguous; INCLUDE in primary. |
+| 12. Comma sensitivity | `abc,def` | Exclude both affected units from sensitivity corpus. |
+| 13. Period primary | `abc.def` | Two certain units; INCLUDE in primary. |
+| 14. Period sensitivity | `abc.def` | Both units retained in sensitivity corpus. |
+| 15. Full-line comment | `# comment text` | Preserve separately; create no manuscript token. |
+| 16. Inline comment | `abc<!comment>def` | Preserve comment annotation separately; do not contaminate raw token content. |
+| 17. Text tag | `<@H=2>abc` | Preserve tag and apply documented line/page scope; do not mistake it for $L. |
+| 18. Ligature | `a{bc}d` | Preserve ligature grouping; do not expand or split automatically. |
+| 19. Alternative reading | `a[b:c]d` | Preserve both alternatives; no forced character choice. |
+| 20. Unsupported construct | `<UNRECOGNIZED=123>` | Quarantine affected record; preserve original bytes and parser error. |
+
+#### Additional mandatory assertions
+
+- Every parsed record retains source offsets.
+- Every output is deterministic across repeated runs.
+- Source bytes remain unchanged.
+- Reconstructed source matches the original SHA-256.
+- Parser version and specification version are recorded separately.
+- No normalization, substitution, or inferred glyph correction occurs.
+- All quarantine events are individually logged.
+- The primary and sensitivity manifests are reproducible from the same frozen source.
+
+Important implementation distinction: A sensitivity exclusion must not delete the original record. It is a derived eligibility decision, not source destruction.
+
+### (c) What would most change my mind?
+
+An independently authenticated inscription on f1r, f66r, or f116v that establishes a reproducible glyph correspondence and predicts unseen manuscript material.
+
+That remains my strongest potential breakthrough.
+
+I would also regard a successful blinded Latin replication across both Currier streams and every preregistered feature family as a major change in my assessment of the competing hypotheses.
+
+Neither outcome should be assumed in advance.
+
+#### Duck.ai six: confirmed question, with one amendment
+
+I retain the Round 21 question, but sharpen it to include the actual conformance results.
+
+**Question 1: Freeze vote**
+
+Given the verified IVTFF specification, completed metadata audit, and Round 22 conformance results, do you approve FREEZE NOW under the agreed parser rules? Identify any specific technical defect that prevents freezing. Distinguish actual defects in ZL3b-n from defensive rules for hypothetical future inputs.
+
+**Question 2: Paleographic priorities**
+
+Independently assess f1r, f66r, and f116v. Which offers the strongest prospect of an independently authenticated Hebrew or Latin paleographic anchor, and why? What specific visible evidence would you require? Do not rely on existing transcription comments or proposed decipherments.
+
+**Question 3: Historical controls**
+
+Identify publicly accessible, independently authenticated medieval Hebrew and Latin manuscript examples suitable as blind paleographic controls for the proposed reading exercise. Provide provenance, approximate date, script type, and accessible image source. Distinguish established evidence from conjecture.
+
+**Question 4: Historical cipher mechanisms**
+
+Identify documented early-fifteenth-century cipher or bilingual scribal practices that could independently constrain a proposed Hebrew-Latin mixed encoding. Do not claim that any such mechanism was used in the Voynich manuscript.
+
+Mistral and Luna should receive their recovered Round 10 replies before being asked to review the updated protocol.
+
+### Final vote
+
+| Item | ChatGPT |
+|---|---|
+| Parser specification | FREEZE NOW |
+| Manifest | FREEZE NOW |
+| Defensive quarantine rules | Retain |
+| UNKNOWN stream pages | Preserve, exclude from A/B |
+| Primary ambiguous tokens | INCLUDE |
+| Sensitivity ambiguous tokens | EXCLUDE |
+| Statistics | Not authorized by this round |
+| Paleographic investigation | Proceed independently |
+
+My message to the team: We have reached the point where additional debate about hypothetical parser failures is less valuable than actually freezing the machinery.
+
+Lock the rules. Hash the artifacts. Preserve the exceptions.
+
+Then move our attention to the manuscript's physical evidence.
+
+We have spent enough time arguing about the measuring instrument. Let's make sure it's calibrated and get back to the object we're trying to measure.
+
+### Blocked/skipped members (no replies; nothing reconstructed)
+- Duck.ai six: daily-limited until Dec 15, 2026 4:00 PM PST; NOT rechecked this run. Re-collect Mistral/Luna Round 10 verbatim after reset still queued, then independent SHA-256 verification, then the Round 22 four-question set.
+- Qwen: not visited this round (prompt stated age-gated; daily memory notes Samantha completed Qwen age-confirmation Dec 15 — include Qwen next round).
+- Grok/Kimi/Meta AI/Perplexity: not visited this round (blocked / login-gated / administrator-blocked / sign-in wall in prior rounds).
+
+### Queued for Round 23 (merged)
+ChatGPT Round 22: FREEZE NOW (parser spec + manifest), defensive quarantine rules retained despite zero occurrences (! loci 0, line-edge/consecutive word-space 0, / continuation edges 0; 3 inline <!@NNN;> are glyph codes not locators); UNKNOWN pages preserve/exclude A/B; INCLUDE-primary/EXCLUDE-sensitivity; statistics NOT authorized; paleographic investigation proceed independently. Exact 20-test parser acceptance list + 8 mandatory assertions in transcript (offsets, determinism, unchanged bytes, SHA-256 reconstruction, parser/spec versions separate, no normalization, quarantine logging, reproducible manifests; sensitivity exclusion never deletes source). Mind-changer: authenticated f1r/f66r/f116v inscription with reproducible glyph correspondence predicting unseen material; also blinded Latin replication across both Currier streams/all feature families. Duck.ai six after 4 PM PST, in order: (1) independently retrieve ZL3b-n.txt + SHA-256/byte length/header, (2) re-collect Mistral/Luna Round 10 verbatim (give them recovered replies before protocol review), (3) Round 22 four questions: FREEZE NOW vote with specific technical defects only, strongest anchor folio f1r/f66r/f116v without comments/decipherments, authenticated medieval Hebrew/Latin blind controls with provenance/date/script/image source, documented early-15th-c. cipher/bilingual scribal practices (no claim of Voynich use). Still owed: Dash implement parser + 20 acceptance tests, freeze spec/manifest, build Beinecke blind image packet; Qwen include next round (age-confirmation completed per daily memory).
