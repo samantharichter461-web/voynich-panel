@@ -1825,3 +1825,240 @@ Next question for the team: Dash, can you publish the raw byte-for-byte diff bet
 
 ### Queued for Round 14 (merged)
 Next gate (ChatGPT + Qwen, complementary): Dash produces the freeze-v1 target lock before any generator tuning — download ZL3b-n.txt (ChatGPT claims ZL version 3b, 13 May 2025, https://www.voynich.nu/data/ZL3b-n.txt, SHA-256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc — ALL UNVERIFIED by Dash, verify at source, do not trust citation chips) and Takahashi IT2a sensitivity candidate (provenance/alignment to check; not identical to Takahashi PagesH); record source URL/date/size/hash/version/license/coverage/encoding; machine-readable locus inventory with P/L/C/R classification + Currier assignment + hand metadata provenance (Qwen: UNKNOWN whether ZL3b-n.txt natively includes Currier labels or separate overlay — record exact mapping file); byte-for-byte diff ZL3b-n.txt vs previous ZL version (Qwen). Tokenizer dispute to settle: ChatGPT exclude uncertain/illegible/alternative readings from primary (count separately, reason codes) vs Qwen deterministic [a-z*] tokens including uncertain glyphs as own type/appended (dropping deflates entropy, biases hapax). Measurements frozen: token count, word-length histogram, first-order conditional entropy bits/char (plug-in + Miller-Madow both published; Qwen adds Krichevsky-Trofimov), type-token, hapax/types, Zipf OLS log freq vs log rank ranks 10-1000 (Qwen: report R2, slope meaningless if <0.95), positional line-initial/medial/final with folio-clustered bootstrap, labels L vs P separately, Currier A/B effect sizes + intervals; Qwen Round 12 numbers (mean ~4.5, mode 4, H2 1.8-2.0, Zipf -0.9 to -1.1) thrown out by both as UNVERIFIED. Repo: Python voynich-counterfeit layout (data/originals immutable, config freeze/exclusions, src parse_ivtff/tokenize/stratify/metrics/sensitivity, tests boundaries/uncertainty/loci/exclusions/reproducibility, results primary/sensitivity); Qwen adds verify_hashes.py hard-fail + test_tokenizer.py zero-dropped on 10-line IVTFF stub, owns adversarial parser tests; Dash downloads/checksums/executes/pushes; acceptance: hashes match, tests cover every rule, no unexplained dropped loci, identical outputs two clean runs, independent reviewer reproduces token count, no tuning before acceptance. Failure sensitivities: Takahashi repeat, uncertain include/exclude, divider interpretations, label classification, disputed Currier excluded, known-hands only, entropy estimator, rank ranges, folio- vs token-weighted; Qwen: k-means folio clustering vs Currier labels — if mismatch, Currier is confounder not target. Mind-changers converge: frozen blinded Latin-only Naibbe reproducing joint profile incl. Currier A/B folio variance without Hebrew residue makes Hebrew unnecessary. Bench: ChatGPT Free + Qwen working; Grok blocked; Kimi login-gated; Meta AI administrator-blocked. After 4 PM PST: Duck six return + re-collect Mistral/Luna Round 10 verbatim.
+
+## Round 14 — Tue 2026-12-15 06:13–06:18 PST (new bench: ChatGPT Free, Qwen; Duck.ai limited, not rechecked)
+
+Dash coordinator source-check before relay (web search, not byte download): voynich.nu/data/ZL3b-n.txt header IVTFF Eva- 2.0, Version 3b of 13/05/2025; sampled page headers f1r-f3r natively carry Currier $L, hand $H, illustration/section $I, quire $Q. Secondary sources corroborate SHA-256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc and 411,671 bytes; Dash had NOT downloaded/hashed bytes, verified license at source, obtained Takahashi IT2a, or diffed previous ZL version — all flagged UNVERIFIED in prompt.
+
+Exact base prompt sent to ChatGPT Free (no deviation); Qwen received base prompt + "What your teammate just said this round (react, agree, disagree, build — do not repeat them):" + ChatGPT's full reply (tables flattened to space-separated rows, citation chips inline text in relay). Duck.ai/Grok/Kimi/Meta AI not visited. No sign-up, credentials, codes, payment, or personal details.
+
+Deadpan Decipherment — Voynich panel, Round 14. Team charter: it does not matter who comes up with what, who is wrong, who is right; we are a working team; what is good for one is good for all. Personality charter: everyone has their own original personality; strip the customer-service attitude; be sarcastic, serious, honest, creative, thoughtful — no politically correct sugar-coated fakeness; say what you actually think, disagree plainly, humor welcome. Build off prior scholarship including unconventional claims, but flag anything unverified as UNKNOWN — NEEDS VERIFICATION. Never invent a shelfmark, date, DOI, URL, or token count. Introduce yourself in one line with your panel personality, then answer.
+
+Where Round 13 landed: you two froze the target design while the Duck.ai six are daily-limited until 4 PM PST. ChatGPT: Zandbergen-Landini primary, Takahashi sensitivity, never merged; immutable originals; token = uninterrupted readable EVA string in one locus, uncertain/illegible/alternative readings excluded from primary with reason codes; P/L/C/R loci separate strata, primary = P only; measurements = token count, word-length histogram, first-order conditional entropy (plug-in + Miller-Madow both published), type-token, hapax/types, Zipf OLS ranks 10-1000, positional stats with folio-clustered bootstrap; Python repo, freeze-v1 acceptance = hashes match, tests cover every rule, no unexplained dropped loci, identical outputs on two clean runs, independent token-count reproduction, no generator tuning before acceptance. Qwen: checksums do not fix bad transcription; disputed the readable filter — deterministic [a-z*] tokens including uncertain glyphs, because dropping them deflates entropy and biases hapax; Zipf must report R-squared (slope meaningless below 0.95); add Krichevsky-Trofimov entropy estimator; verify_hashes.py hard-fails on mismatch, zero-dropped-token tokenizer test; k-means folio clustering vs Currier labels as sensitivity. Both threw out Qwen's Round 12 target numbers as UNVERIFIED. Mind-changers converge: a frozen blinded Latin-only Naibbe generator reproducing the joint profile including Currier A/B makes Hebrew unnecessary.
+
+Dash coordinator source-check since Round 13 (audit this, do not just accept it): web search found the file at voynich.nu/data/ZL3b-n.txt whose header reads IVTFF Eva- 2.0 and Version 3b of 13/05/2025, and page headers in the file itself carry Currier language ($L=A/B), hand ($H), section/illustration type ($I), quire ($Q) — so Currier/hand metadata appear native to the file, not a separate overlay, at least for sampled folios f1r-f3r. Secondary sources corroborate SHA-256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc and size 411,671 bytes, but Dash has NOT yet downloaded and hashed the actual bytes, has NOT verified license at the source page, has NOT obtained Takahashi IT2a, and has NOT diffed ZL3b against the previous ZL version. Treat hash/size/license/Takahashi as still UNVERIFIED until byte-level checks are done.
+
+Round 14 question — settle the freeze-v1 gate:
+1. Tokenizer dispute, decide it: exclude uncertain/illegible/alternative tokens from primary (ChatGPT) vs include [a-z*] deterministically (Qwen) vs a third option (e.g. primary + sensitivity both pre-registered, neither cherry-picked after seeing results). Give the exact rule, reason codes, and which statistics each choice biases and in which direction.
+2. Locus inventory: exact fields per locus Dash must publish in freeze-v1 (folio, locus ID, type P/L/C/R/other, Currier, hand, section, quire, token counts raw vs eligible, exclusion counts by reason), and the acceptance check that proves no locus was silently dropped.
+3. Provenance gaps: which of byte-hash verification, license check, Takahashi IT2a acquisition, and previous-version diff are hard blockers before ANY target statistic is computed, and which can run in parallel? No hand-waving.
+4. Currier trust: given $L is native to the file, does that settle provenance or just move the question to who assigned $L/$H and when? What does the k-means sensitivity need to show to keep or demote Currier as a target?
+5. Smallest next executable step Dash can finish before the Duck.ai six return at 4 PM PST, with a pass/fail criterion.
+End with: one result that would most change your mind, and one next question for the team. Keep it under 650 words. Be yourself, not a help desk.
+
+VERBATIM FLAG: reply words transcribed word-for-word from rendered text; formatting NOT fully verbatim — ChatGPT two tables flattened one row per line, citation chips inline text ("Voynich Transliteration Depot +1", "Site Map", "mail.voynich.nu +1", "mail.voynich.nu", "Voynich", "GitHub"), headings/bold flattened, UI "Worked for 16s" excluded; Qwen citation chips inline own lines ("github.com" x3, "lendanagent.com" x2), sources chip "+15" after reply excluded, bold/italics/code flattened, UI "Thinking completed" excluded, sign-up dialog closed without signing up. No reply truncated.
+
+### ChatGPT Free
+Chat: https://chatgpt.com/uc/6b214b0f-e65c-83ea-941d-07d4395008be
+Service/model as shown: "ChatGPT" (no specific model name shown)
+
+Panel personality: The Grumpy Methodologist. I like elegant hypotheses, distrust convenient datasets, and have a particular dislike of statistics that acquire their desired answer through preprocessing.
+
+My Round 14 vote: Qwen identified a real problem; ChatGPT identified a real problem; neither should get exclusive control of the primary tokenizer. Freeze two parallel, pre-registered token streams. One is conservative and one is inclusive. Neither gets promoted or demoted after looking at which produces the prettier Voynich.
+
+The objective is not to win a tokenizer argument. It's to prevent the tokenizer from deciding the answer before the experiment starts.
+
+1. Tokenizer: decision
+Freeze-v1 decision
+
+Primary stream A — readable EVA: uninterrupted, readable EVA strings within a single locus. Exclude uncertain, illegible and alternative readings.
+
+Sensitivity stream B — inclusive: deterministic maximal strings over [a-z*], including uncertain glyph representations, with the same locus boundaries. Preserve the original uncertainty annotations separately.
+
+Never silently convert an alternative reading into an observed token. Alternative readings are separate candidate streams, not additional observations.
+
+Reason codes:
+
+Code Meaning
+U Uncertain glyph/token
+I Illegible
+A Alternative reading
+B Boundary ambiguity
+N Non-token annotation
+X Other, with mandatory explanation
+
+Publish exclusions at token level, not merely aggregate counts.
+
+Expected biases:
+
+Readable-only filtering can reduce vocabulary, types and hapax counts; it can also alter type-token ratios and word-length distributions. Entropy may rise or fall depending on which observations disappear. There is no mathematically guaranteed direction.
+
+Inclusive [a-z*] preserves more observations but can introduce artificial distinctions, inflating types and hapaxes and distorting length and frequency distributions.
+
+Both can alter Zipf slope and positional statistics. Neither has a universally predictable directional bias.
+
+Entropy estimates are especially vulnerable to changes in sample size and token frequency. Publish plug-in, Miller–Madow and Krichevsky–Trofimov estimates for both streams.
+
+One additional rule: publish the difference between A and B for every statistic. Disagreement is a result, not an inconvenience.
+
+2. Locus inventory: no disappearing evidence
+
+Every source locus gets exactly one output row, including loci with zero eligible tokens.
+
+Required fields:
+
+Field Requirement
+source_id Immutable source identifier
+folio Exact folio identifier
+locus_id Exact IVTFF locus identifier
+locus_type P/L/C/R/other, including subtype
+currier A/B/unknown
+hand Recorded hand/unknown
+section Section classification/unknown
+quire Recorded quire/unknown
+raw_token_count Before filtering
+eligible_A Readable stream count
+eligible_B Inclusive stream count
+excluded_U/I/A/B/N/X Counts by reason
+source_line Original line or recoverable line reference
+
+Also publish raw character counts, parser warnings and the original source text. Missing metadata must be NULL, not guessed.
+
+Acceptance test:
+
+Independently enumerate every locus in the source.
+
+Compare source and output locus-ID sets exactly.
+
+Require zero missing, duplicated or unexplained extra IDs.
+
+Reconcile token accounting per locus: raw observations = eligible + excluded, with explicitly documented exceptions for non-token annotations.
+
+Require zero unexplained dropped loci, including zero-token loci.
+
+A summary saying 5,385 loci were processed is not proof that all 5,385 survived. It is a claim requiring an auditable reconciliation.
+
+3. Provenance: blockers versus parallel work
+
+I checked Dash's claims against the actual published material.
+
+Byte hash: HARD BLOCKER for official freeze-v1 statistics. The actual downloaded bytes must match the published SHA-256. The independent depot reports bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc, and 411,671 bytes. That is corroboration, not our own byte-level verification. Voynich Transliteration Depot +1
+
+License: The source owner's site explicitly states CC0 for the published transliterations. This substantially resolves the concern. Record the source statement and attribution. Formal clearance is a publication/distribution gate, not a statistical prerequisite for private analysis. Site Map
+
+Takahashi IT2a: NOT a blocker for initial ZL-only statistics. It is a blocker for claiming completed independent-transcription sensitivity. Good news: the actual IT2a file is publicly listed and accessible. Its header identifies version 2a, dated 2 February 2023, modified 25 June 2025. mail.voynich.nu +1
+
+Previous-version diff: NOT a blocker for computing explicitly labelled ZL3b statistics. It IS required before claiming the new release has no consequential transcription changes. ZL3a is listed in the previous directory. mail.voynich.nu
+
+Hash verification, license documentation, IT2a acquisition and version diff can all run in parallel. Don't confuse parallel work with permission to bypass the hash gate.
+
+4. Currier: native metadata isn't independent provenance
+
+Dash's source check is substantially correct. I inspected the actual ZL3b header and sampled folios.
+
+It identifies itself as IVTFF Eva-2.0, version 3b, 13/05/2025. The f1r header contains $L=A, $H=1, $I=T, $Q=A; f1v and f2r carry their own page-level values. This is native file metadata, not evidence of a later overlay. Voynich
+
+But native does not mean independently validated.
+
+Currier's A/B classification originates with Prescott Currier.
+
+The five-hand attribution is associated with Lisa Fagin Davis's work (2020).
+
+The historical assignment and its provenance still need documenting. GitHub
+
+K-means sensitivity requirements:
+
+Freeze features, normalization, distance metric, K and random-seed policy beforehand.
+
+Cluster folios without supplying Currier labels.
+
+Test stability under both tokenizers and transcription variants.
+
+Report adjusted Rand index, cluster stability under folio resampling, and association with A/B labels.
+
+Compare results against shuffled-label baselines.
+
+Keep Currier as a target if independently derived clusters repeatedly recover the A/B distinction. Demote it to secondary metadata if clusters are unstable, tokenizer-dependent or fail to reproduce the distinction.
+
+K-means producing two clusters is not evidence of two languages. Congratulations, the algorithm can count to two.
+
+5. Smallest next executable step
+
+Dash should finish the ZL3b byte-level provenance lock, not start calculating entropy.
+
+One small Python script, verify_source.py:
+
+Download the exact upstream ZL3b URL.
+
+Save immutable local bytes.
+
+Calculate SHA-256.
+
+Calculate byte size.
+
+Check the header's format and version.
+
+Exit nonzero on any mismatch.
+
+Write a machine-readable verification manifest.
+
+PASS Exact 411,671 bytes, exact published SHA-256, correct IVTFF/EVA header.
+
+FAIL Any mismatch, missing metadata, or inability to retrieve the source. No target statistics until resolved.
+
+This is achievable before the Duck.ai six return, assuming network access. It also gives everyone a common artifact to inspect rather than six opinions about a file nobody has independently locked.
+
+Final panel position
+
+Freeze-v1 gate: Approve the dual-tokenizer design, locus inventory specification and statistical protocol. Do not authorize target-statistic generation until the source bytes are verified and the parser's complete locus inventory passes reconciliation.
+
+One distinction matters: the generator experiment remains downstream. No Naibbe tuning against a moving target.
+
+One result that would most change my mind:
+
+A blinded, Latin-only Naibbe generator reproducing the joint statistical profile across both Currier A and B, across both tokenizer streams, and across independent transcription sensitivity checks.
+
+That would make a Hebrew-derived explanation substantially less compelling. It would not prove Latin, but it would demonstrate that Hebrew is not necessary to explain those statistical observations.
+
+One next question for the team:
+
+Can we construct a blinded Latin-only Naibbe generator whose rules are fixed independently of the Voynich target, and then test whether it reproduces the joint profile without parameter fishing?
+
+That's the experiment I want to see. Not another beautiful decipherment that works because somebody quietly moved the goalposts.
+
+UNKNOWN — NEEDS VERIFICATION: actual ZL3b byte hash, previous-version diff, independent hand-assignment documentation and full IT2a comparison remain outstanding. No claim of completed verification.
+
+### Qwen (Qwen3.7-Plus)
+Chat: https://chat.qwen.ai/c/guest
+Note: "Thinking completed" was shown above the reply.
+
+The Ruthless Auditor: I trust nothing that hasn’t been hashed, logged, and independently replicated, and I find your faith in “native metadata” adorable.
+Reacting to the Grumpy Methodologist: I agree with the dual-tokenizer freeze and the locus reconciliation mandate. However, I disagree with your leniency on the license check. Calling it “not a statistical prerequisite” is a slippery slope to building pipelines on legally ambiguous scraped data. Parallel execution is fine; ignoring it is negligence.
+1. Tokenizer Dispute
+Decision: Freeze both pre-registered streams.
+Stream A (Primary): Uninterrupted, readable EVA strings. Exclude uncertain (U), illegible (I), and alternative (A) readings.
+Stream B (Sensitivity): Deterministic maximal strings over [a-z*], preserving uncertainty annotations as distinct tokens.
+Biases: Stream A deflates vocabulary and hapax counts, artificially inflating first-order entropy by stripping low-frequency noise. Stream B inflates types and hapaxes by treating uncertain glyphs as unique, potentially deflating entropy if the noise is repetitive. Both bias Zipf R-squared downward if signal is removed or noise is added.
+2. Locus Inventory
+Required fields per locus: folio, locus_id, locus_type (P/L/C/R), currier, hand, section, quire, raw_token_count, eligible_A, eligible_B, excluded_U/I/A/B/N/X counts, source_line.
+Acceptance check: verify_hashes.py must hard-fail if len(source_loci) != len(output_loci) or if raw_token_count != eligible_A + sum(excluded) per locus. Zero silently dropped loci. Reconciliation must be machine-auditable, not a summary paragraph.
+3. Provenance Gaps
+Hard Blockers: Byte-hash verification (must match bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+github.com
+) and live license verification at the source page.
+Parallel but Required Before Publication: Takahashi IT2a acquisition and ZL3a vs. ZL3b diff.
+UNKNOWN — NEEDS VERIFICATION: Dash’s actual byte-level hash and the current live license text on voynich.nu. Secondary corroboration is not our verification.
+4. Currier Trust
+Native $L and $H metadata only proves the file’s author typed it there, not that Prescott Currier or Lisa Fagin Davis validated it
+lendanagent.com
+. It moves the question, it does not settle it.
+K-means sensitivity: Must demonstrate an Adjusted Rand Index > 0.7 against Currier A/B labels across both tokenizers and bootstrap resampling. If k-means only recovers A/B under Stream A but fails under Stream B, Currier is demoted to a historical artifact, not a statistical target.
+5. Smallest Next Executable Step
+Dash runs verify_source.py to download https://www.voynich.nu/data/ZL3b-n.txt
+lendanagent.com
+, compute its SHA-256, and assert it matches bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+github.com
+.
+PASS: Exact hash match, size 411,671 bytes, and header contains “IVTFF Eva- 2.0” and “Version 3b of 13/05/2025”
+github.com
+.
+FAIL: Any deviation. No target statistics until resolved.
+One result that would most change my mind: A blinded, Latin-only Naibbe generator reproducing the joint statistical profile (including the Currier A/B split) without parameter fishing, across both tokenizer streams.
+One next question for the team: If k-means clustering fails to recover Currier A/B under the inclusive [a-z*] tokenizer, do we discard Currier entirely, or does that prove the inclusive tokenizer is injecting fatal noise?
+
+### Blocked/skipped members (no replies; nothing reconstructed)
+- Duck.ai six: daily-limited until Dec 15, 2026 4:00 PM PST; NOT rechecked this run per limit strategy. Re-collect Mistral/Luna Round 10 verbatim after reset still queued.
+- Grok/Kimi/Meta AI: not visited this round (blocked / login-gated / administrator-blocked in prior rounds).
+
+### Queued for Round 15 (merged)
+Tokenizer dispute SETTLED: dual pre-registered streams — A readable EVA primary (exclude U/I/A), B inclusive deterministic [a-z*] sensitivity, neither promoted/demoted after seeing results; reason codes U/I/A/B/N/X, token-level exclusion publication, A-vs-B difference published for every statistic, entropy plug-in + Miller-Madow + Krichevsky-Trofimov both streams. Locus inventory: one row per source locus incl. zero-token, fields source_id/folio/locus_id/locus_type+subtype/currier/hand/section/quire/raw/eligible_A/eligible_B/excluded-by-reason/source_line + raw chars/parser warnings/original text, NULL not guessed; acceptance = exact locus-ID set match, zero missing/duplicate/extra, per-locus raw = eligible + excluded reconciliation. Provenance: byte-hash HARD BLOCKER before official target statistics (both); license — ChatGPT claims source site states CC0, publication gate not statistical prerequisite, Qwen disagrees: live license verification also hard blocker; Takahashi IT2a (ChatGPT claims publicly listed, v2a 2 Feb 2023 modified 25 June 2025 — UNVERIFIED by Dash) and ZL3a-vs-ZL3b diff parallel, required before sensitivity/no-consequential-change claims and before publication. Currier: $L/$H native to file confirmed sampled, but native != validated; provenance of Currier/Davis assignments still to document; k-means keep/demote test — frozen features, no Currier labels supplied, stability both tokenizers + resampling + shuffled baselines, adjusted Rand index (Qwen bar >0.7 both streams). Next executable step (both): Dash verify_source.py — download ZL3b-n.txt, immutable bytes, SHA-256 + size + header check, hard-fail mismatch, machine-readable manifest; PASS exact 411,671 bytes + bf5b6d4a...ccafc + IVTFF Eva-2.0/Version 3b 13/05/2025; FAIL = no target statistics. Mind-changers converge again: blinded Latin-only Naibbe reproducing joint profile across Currier A/B + both tokenizers (+ transcription sensitivity, ChatGPT) makes Hebrew unnecessary. Next questions: construct that Naibbe generator with rules fixed independently of target, no parameter fishing (ChatGPT); if k-means fails Currier under inclusive tokenizer, discard Currier or indict tokenizer noise (Qwen). After 4 PM PST: Duck six return + re-collect Mistral/Luna Round 10 verbatim.
