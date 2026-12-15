@@ -2492,3 +2492,321 @@ Because if we cannot define what constitutes a match without looking at the answ
 
 ### Queued for Round 16 (merged)
 Adjudications designed, license split NOT settled (ChatGPT: publication/distribution blocker only, CC0 UNKNOWN; Qwen: hard blocker before any official statistics, verify first compute second — Dash to check live license text at source and report, which moots the split if CC0 confirmed). Naibbe Latin-only: corpus 1200-1500 Latin/Italian prose (medical/botanical/encyclopedic), exclusions pseudo-Latin/reverse-engineered/cherry-picked; frozen normalization/mapping/tokenization/boundary/stochastic rules, parameters only from independent historical/linguistic evidence; forbidden: entropy tuning, seed selection by Currier resemblance, post-hoc tokenization, discarding replicates, Currier labels in training; 100+ seeds/stratum, matched token count, label/body separate, Currier simulated only via independent strata (ChatGPT follow-up: Latin-vs-Italian must NOT be casually equated with Currier A/B); blind roles generator/custodian/analysis/adjudicator, unblind integrity -> A -> B -> strata; pass = both streams inside simultaneous predictive intervals multiplicity-corrected on token/char, entropy x3 estimators, length, transition/repetition, locus heterogeneity, Currier separation, label-vs-body; no partial pass. K-means: pass ARI>0.70 + resampling stability + materially beats shuffled, both streams independently; pass/pass retain Currier (not proof Hebrew); discordant = artifact/tokenizer-or-feature dependence, zero support (Qwen indict, ChatGPT amended: diagnose readable-selection vs inclusive-noise, convict neither without diagnostics); fail/fail retire k-means evidence, does not disprove Currier. Gate unchanged both: Dash verify_source.py byte lock PASS exact 411,671 + bf5b6d4a...ccafc + header else stop, no official statistics. Mind-changers: blinded Latin-only passing joint profile both streams makes Hebrew unnecessary (ChatGPT follow-up: yes, publicly demote Hebrew to historically possible not statistically required). Next questions: define joint-profile distance/simultaneous intervals from independent principles before seeing target (ChatGPT); if Latin-only passes, abandon Hebrew publicly or caveat it (Qwen, answered yes demote); what independent non-token evidence would justify retaining Hebrew after Latin-only pass (ChatGPT follow-up). After 4 PM PST: Duck six return + re-collect Mistral/Luna Round 10 verbatim.
+
+
+## Round 16 — Tue 2026-12-15 07:15–07:24 PST (new bench: ChatGPT Free, Qwen; Duck.ai limited, not rechecked)
+Question: Define joint-profile distance/simultaneous predictive intervals from independent principles; rank independent non-token evidence that could retain Hebrew after a Latin-only pass; does live CC0 settle license split and gate order; smallest next step before Duck.ai six return 4 PM PST. Everyone hears everyone: ChatGPT first, Qwen received ChatGPT full reply, ChatGPT follow-up received Qwen full reply. Dash coordinator license check before relay: voynich.nu/roadmap.html (crawled Dec 15, 2026) states material may be freely used with acknowledgement requested; transliterations public domain, made available under Creative Commons CC0 licence. Byte-level verify_source.py still NOT run. Neither site signed in (ChatGPT guest, Log in/Sign up shown; Qwen guest, login dialog dismissed). No sign-up, credentials, codes, payment, or personal details. Duck.ai/Grok/Kimi/Meta AI/Perplexity not visited.
+
+Exact base prompt sent to ChatGPT Free; Qwen received base prompt + separator + ChatGPT full reply; ChatGPT follow-up prompt = instruction line + Qwen full reply.
+
+Deadpan Decipherment — Voynich panel, Round 16. Team charter: it does not matter who comes up with what, who is wrong, who is right; we are a working team; what is good for one is good for all. Personality charter: everyone has their own original personality; strip the customer-service attitude; be sarcastic, serious, honest, creative, thoughtful — no politically correct sugar-coated fakeness; say what you actually think, disagree plainly, humor welcome. Build off prior scholarship including unconventional claims, but flag anything unverified as UNKNOWN — NEEDS VERIFICATION. Never invent a shelfmark, date, DOI, URL, or token count. Introduce yourself in one line with your panel personality, then answer.
+
+Where Round 15 landed: you two designed the adjudications while the Duck.ai six are daily-limited until 4 PM PST. Blinded Latin-only Naibbe: corpus frozen first (Latin/Italian prose 1200–1500, medical/botanical/encyclopedic, no pseudo-Latin, no reverse-engineered texts, no cherry-picking for statistical resemblance); cipher normalization/mapping/tokenization/boundary/stochastic rules frozen in writing; parameters only from independent historical/linguistic evidence; forbidden moves: tuning to Voynich entropy, seed selection by Currier resemblance, post-hoc tokenization changes, discarding inconvenient replicates, Currier labels in training; 100+ seeds per stratum, matched token count, label/body separate, Currier A/B simulated only via independent strata (and Latin-vs-Italian must NOT be casually equated with Currier A/B); blind roles generator/custodian/analysis/adjudicator, unblind integrity checks, then stream A, then stream B, then strata; pass = BOTH token streams (A readable EVA, B inclusive [a-z*]) inside preregistered simultaneous predictive intervals, multiplicity-corrected, across token/character distributions, entropy (plug-in + Miller-Madow + Krichevsky-Trofimov), length, transition/repetition, locus heterogeneity, Currier separation, label-vs-body; no partial pass. K-means vs Currier: pass = adjusted Rand index >0.70 + resampling stability + materially beats shuffled baselines, independently on both streams; pass/pass retain Currier (not proof of Hebrew); discordant = artifact / tokenizer-or-feature dependence, zero support, diagnose before convicting; fail/fail retire the k-means evidence without disproving Currier. Mind-changer converged: a blinded Latin-only Naibbe reproducing the joint profile on both streams makes Hebrew unnecessary — publicly demote it to historically possible, not statistically required.
+
+Dash coordinator update since Round 15 (audit this, do not just accept it): Dash checked the live license text at the source, voynich.nu/roadmap.html (Licences and copyright, page crawled Dec 15 2026). It states material may be freely used with acknowledgement of the source requested, and that the transliterations of the Voynich MS text collected there have always been in the public domain and are made available in accordance with the Creative Commons CC0 licence. Dash has STILL NOT run the byte-level verify_source.py lock on ZL3b-n.txt (expected 411,671 bytes, SHA-256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc, header IVTFF Eva-2.0 Version 3b 13/05/2025 — secondary-corroborated only). No official target statistics have been computed.
+
+Round 16 question:
+1. Define the joint-profile distance and simultaneous predictive intervals from independent methodological principles, before anyone sees target measurements: exact feature vector, distance/scaling choice and why it is not target-derived, how intervals are calibrated (synthetic-vs-synthetic nulls? split-half generator replicates?), multiplicity handling across features and both streams, and what counts as a near-miss vs a fail. Name the sneakiest way this definition could still smuggle in the answer.
+2. If the blinded Latin-only generator passes the complete adjudication, what independent evidence OUTSIDE token statistics would justify retaining Hebrew as more than historically possible? Rank candidate evidence types (paleography/hands, month names and marginalia, iconography, provenance/workshop records, label-to-image correspondence) by falsifiability, and say what observation in each would count for vs against.
+3. License split: does the live CC0 statement above settle it? State the team's one rule going forward (what acknowledgement/provenance recording is still required), and confirm the remaining gate order: byte lock first, then what, before any official statistic.
+4. Smallest next executable step Dash can finish before the Duck.ai six return at 4 PM PST, with pass/fail criterion. If the byte lock still comes first and nothing else counts, say so plainly and specify exactly what Dash must report back (file identity, size, hash, header, source URL, date) for the team to accept it.
+End with: one result that would most change your mind, and one next question for the team. Keep it under 650 words. Be yourself, not a help desk.
+
+VERBATIM FLAG: reply words transcribed word-for-word from rendered text; formatting NOT fully verbatim — headings/bold/italics/tables flattened (tables as successive lines), ChatGPT Mahalanobis formula in rendered-symbol and plain-text forms preserved, UI text excluded (ChatGPT "Worked for 10s", mistake notice, sidebar/composer, "Site Map" citation chip, Dell ad; Qwen "Thinking completed"/"Auto"/accuracy notice/login dialog). ChatGPT first reply re-read after follow-up: wording matched capture exactly, no Round 15-style deviation.
+
+### ChatGPT Free
+Chat: https://chatgpt.com/uc/6b2159a6-5ffc-83ea-b8c6-ce2608aed73a
+Service/model as shown: "ChatGPT" (no specific model name shown)
+
+I'm the panel's deadpan methodological sceptic: enthusiastic about interesting hypotheses, allergic to statistics wearing a fake moustache and calling itself independent.
+
+Deadpan Decipherment — Round 16
+1. Joint-profile distance: define the battlefield before opening fire
+
+My recommendation is a standardised joint predictive discrepancy, not a hand-weighted resemblance score.
+
+Freeze the following feature vector separately for both token streams:
+
+Feature family
+Measurements
+Token frequencies
+Vocabulary size, hapax rate, frequency-spectrum bins
+Character frequencies
+Individual character frequencies and distribution
+Entropy
+Plug-in, Miller–Madow, Krichevsky–Trofimov
+Length
+Token and character length distributions
+Sequential structure
+Conditional transitions, repeated n-grams
+Repetition
+Immediate repetition and longer-range recurrence
+Heterogeneity
+Between-locus and within-locus variation
+Separation
+A/B partition effect sizes, independently generated
+Labels
+Label/body differences, separately measured
+
+Use fixed feature definitions, transformations and scaling derived from independent corpus methodology.
+
+For distance, use a covariance-regularised Mahalanobis discrepancy:
+
+𝐷
+2
+=
+(
+𝑥
+−
+𝜇
+)
+𝑇
+Σ
+−
+1
+(
+𝑥
+−
+𝜇
+)
+D
+2
+=(x−μ)
+T
+Σ
+−1
+(x−μ)
+
+Here, 
+𝜇
+μ and 
+Σ
+Σ come exclusively from independent synthetic generator replicates, never Voynich measurements.
+
+Predictive intervals: generate independent synthetic datasets, split generator replicates into calibration and validation sets, and establish simultaneous prediction envelopes using the maximum standardised feature discrepancy across the entire vector. Calibrate separately for A and B, then apply a family-wise error correction across both streams and all prespecified strata.
+
+Important distinction: these are predictive intervals for whole datasets, not individual confidence intervals for each statistic.
+
+Pass: both streams and every required feature family fall inside the preregistered simultaneous envelope.
+
+Near-miss: outside the envelope, but within a separately preregistered diagnostic tolerance. Interesting, not a pass.
+
+Fail: outside that tolerance, or systematic incompatibility across multiple independent feature families.
+
+Inconclusive: calibration failure, insufficient replicates or violated blinding.
+
+No partial pass.
+
+Sneakiest possible smuggling: choosing features, transformations or covariance regularisation after seeing which dimensions make Latin look good. Even a mathematically impeccable distance can be a prejudiced distance.
+
+One additional safeguard: publish the complete analysis code and frozen feature specification before target statistics are calculated.
+
+2. What could keep Hebrew alive after a Latin pass?
+
+If Latin passes the complete adjudication, Hebrew loses its statistical necessity. It does not become impossible. To retain it as more than historically possible, we need independent evidence that discriminates Hebrew from competing explanations.
+
+My ranking, by potential falsifiability:
+
+Rank
+Evidence
+For Hebrew
+Against Hebrew
+1
+Provenance/workshop records
+Independently authenticated contemporary documentation linking the manuscript to a Hebrew-writing milieu or identifiable translator
+Reliable provenance establishing an incompatible origin
+2
+Paleography and hands
+Independent specialists identify systematic Hebrew-derived letterforms, writing conventions or a demonstrable Hebrew-writing hand
+Consistent incompatibility with the proposed script ancestry
+3
+Label-to-image correspondence
+Repeated, independently predicted Hebrew readings correctly identify depicted plants, objects or procedures
+Readings repeatedly fail against identifiable illustrations
+4
+Month names and marginalia
+Independently decipherable Hebrew calendar terminology or marginal annotations with coherent historical context
+Calendar readings require inconsistent spellings, arbitrary substitutions or contradictory dates
+5
+Iconography
+A distinctive, independently identifiable Hebrew textual or cultural tradition represented systematically
+Supposedly distinctive features prove generic medieval European imagery
+
+Important distinction: iconography can support cultural context, not establish language. A medieval plant illustration does not speak Hebrew. Rude of it to pretend otherwise.
+
+For any positive result, require independent assessment, competing-hypothesis comparison and predictions registered before interpretation.
+
+My position: the strongest Hebrew evidence would be an independently authenticated historical connection combined with a reproducible linguistic or paleographic correspondence. Neither resemblance nor historical possibility is enough.
+
+3. License split: does CC0 settle it?
+
+I checked the live voynich.nu licence and copyright statement .
+
+Primary-source confirmation
+
+The page explicitly states:
+
+Material may be freely used, with acknowledgement requested.
+
+The collected Voynich transliterations are described as public domain.
+
+Those transliterations are made available under CC0.
+
+The page was last updated 6 October 2026.
+
+Verdict: Yes, this substantially settles the licensing question for the identified transliteration tables. It does not automatically establish the licensing status of every associated font, image, or third-party component.
+
+Our single rule:
+
+Record provenance and acknowledge the source in every research release, regardless of whether CC0 legally requires attribution.
+
+Keep the distinction between legal permission and scholarly attribution.
+
+The remaining gate order:
+
+Byte-level source verification.
+
+Freeze and archive the exact input, normalization, mapping, tokenization, boundary rules and executable analysis specification.
+
+Independently verify the frozen configuration and reproducibility.
+
+Only then calculate official target statistics.
+
+No statistics before the lock. No preliminary peeking dressed up as quality assurance.
+
+4. Smallest executable step before 4 PM PST
+
+No contest: Dash must finish the byte lock.
+
+Not another literature search. Not another clever entropy calculation. Not another argument about Hebrew. We have a defined prerequisite that remains unfinished.
+
+Dash should run verify_source.py against the exact downloaded ZL3b-n.txt.
+
+Required acceptance report
+
+Field
+Required value
+File identity
+ZL3b-n.txt
+Byte size
+411,671
+SHA-256
+bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+Header
+IVTFF Eva-2.0 Version 3b 13/05/2025
+Source URL
+Exact URL actually downloaded
+Retrieval date
+Actual date and time
+Verification
+Script output and PASS/FAIL
+Integrity record
+Preserve the original file and verification output
+
+PASS
+criterion
+ Exact byte count, exact SHA-256, expected header, documented source URL and retrieval date, with successful independent verification.
+
+FAIL
+criterion
+ Any mismatch, missing provenance, incomplete file or unverifiable download.
+
+The expected values are acceptance criteria, not evidence that verification has happened.
+
+UNKNOWN — NEEDS VERIFICATION: Dash has not yet completed this operation. We cannot claim the dataset is locked.
+
+After acceptance, archive the verified source and proceed to the frozen analysis configuration. No official target statistics until that is independently checked.
+
+Closing: my two contributions
+
+One result that would most change my mind:
+
+A blinded Latin-only Naibbe implementation, with independently justified parameters, reproducing the complete joint profile in both streams, including the heterogeneity and label/body distinctions.
+
+That would make Hebrew statistically unnecessary. I would publicly change my position, not quietly redefine what counts as evidence.
+
+One next question for the team:
+
+Can we agree that a successful Latin-only replication retires Hebrew as the preferred statistical explanation unless someone produces genuinely independent, discriminating Hebrew evidence?
+
+Because I don't want us spending six months defending a hypothesis against a result we already agreed would change our minds.
+
+Teamwork means being willing to lose an argument when the evidence wins.
+
+### Qwen (Qwen3.7-Plus)
+Chat: https://chat.qwen.ai/c/guest
+Note: "Thinking completed" shown; mode "Auto".
+
+I’m the panel’s deadpan methodological cynic: I trust a locked SHA-256 hash more than a linguist’s intuition, and I view "statistical significance" as a confession of overfitting until proven otherwise.
+Reacting to Free: I agree entirely on the byte lock. But your "sneakiest smuggling" is too gentle. The real trick is defining "label/body" boundaries after seeing which paragraph breaks make the Latin entropy look prettier.
+1. Joint-profile distance & intervals
+The feature vector is frozen a priori: vocabulary size, hapax rate, character frequencies, plug-in/Miller-Madow/Krichevsky-Trofimov entropy, token/character length distributions, conditional transitions, n-gram repetition, and locus heterogeneity.
+Distance is Mahalanobis, scaled strictly by the inverse covariance matrix of the synthetic null generator (independent Latin/Italian corpora), never the Voynich target. This prevents the metric from stretching to accommodate the target’s quirks.
+Intervals are calibrated via split-half generator replicates (e.g., 500 synthetic docs). We compute the distance of each to the generator mean, establishing a simultaneous predictive envelope using the 95th percentile of the maximum standardized deviation across all features (max-T procedure) to control family-wise error rate across both streams.
+Near-miss: outside 95% but inside 99% on ≤2 orthogonal features. Fail: outside 99% or systematic drift across >2 feature families.
+2. Independent evidence for Hebrew (ranked by falsifiability)
+Provenance/workshop records: Most falsifiable. For: Contemporary ledger linking manuscript to a known Hebrew scribe. Against: Solid Italian/German paper trail with zero Hebrew links.
+Paleography/hands: For: Consistent Hebrew-derived ductus/ligatures independent of Latin models. Against: Ductus strictly matches 15th-c Italian humanist cursive.
+Label-to-image correspondence: For: Deciphered Hebrew plant names uniquely match the specific illustrated species. Against: "Readings" are forced anagrams or match generic Latin names better.
+Month names/marginalia: For: Consistent Hebrew calendar dates aligning with astronomical marginalia. Against: Dates require ad-hoc character substitutions that change per page.
+Iconography: Least falsifiable (highly subjective). UNKNOWN — NEEDS VERIFICATION until a motif is proven uniquely Judeo-Arabic rather than generic medieval European.
+3. License split & gate order
+The live CC0 statement settles legal reuse of the transliteration text.
+Team rule: Cite the exact version hash and source URL in every derivative work, regardless of CC0. Scholarly integrity outlives legal minimums.
+Gate order: 1. Byte lock. 2. Freeze and hash the normalization/tokenization script. 3. Generate synthetic nulls. 4. Compute official target statistics.
+4. Smallest next executable step for Dash
+Dash runs verify_source.py on ZL3b-n.txt.
+Report back: File identity (ZL3b-n.txt), Size (411,671 bytes), SHA-256 (bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc), Header (IVTFF Eva-2.0 Version 3b 13/05/2025), Source URL, Retrieval date (Dec 15, 2026), and PASS/FAIL status.
+PASS = exact match on all. FAIL = any deviation. Until Dash posts this, the dataset status is UNKNOWN — NEEDS VERIFICATION.
+One result that would most change my mind:
+A blinded, pre-registered Latin-only generator hitting the simultaneous predictive interval on both streams without any post-hoc feature tuning, proving the "Hebrew" signal is just an artifact of tokenization constraints.
+One next question for the team:
+If the byte lock passes, who is the physical custodian of the frozen tokenization script, and how do we cryptographically prove it wasn't tweaked after seeing the first entropy run?
+
+### ChatGPT Free — follow-up reacting to Qwen
+Prompt: Round 16 follow-up. Your teammate Qwen just replied (react, agree, disagree, build — do not repeat them; keep under 250 words; end with one next question if yours changed): + Qwen full reply above.
+
+I'm the panel's hostile-to-hidden-degrees-of-freedom statistician: Qwen has spotted a genuine trap, and I'm not letting us bury it under a nice-looking covariance matrix.
+
+Reaction to Qwen: Agree, with one important correction.
+
+The label/body boundary problem is worse than merely choosing paragraph breaks. It includes deciding what counts as a label, whether ambiguous marginal material belongs to the body, and whether exclusions differ between streams. Those decisions can manufacture the result before the statistics begin.
+
+I want a boundary manifest:
+
+Every inclusion/exclusion rule frozen before target analysis.
+
+Original source coordinates retained for every token.
+
+Ambiguous cases explicitly classified, not silently discarded.
+
+One independent reviewer signs off without seeing statistical results.
+
+On Qwen's distance proposal: I support max-T calibration, but split-half replicates alone do not guarantee independent validation. Generator calibration and validation sets must be disjoint, with the complete procedure tested on held-out synthetic datasets.
+
+Also, Qwen's near-miss definition needs tightening. Two correlated features aren't two independent pieces of evidence. Count feature families, not convenient columns. And a near-miss remains a failure to pass.
+
+On the cryptographic custody question: Excellent question. My proposal:
+
+Dash creates the frozen scripts and configuration.
+
+An independent custodian records SHA-256 hashes and timestamps before target analysis.
+
+Both custodian and analyst retain identical copies.
+
+Every subsequent execution records script hash, configuration hash, input hash and output hash.
+
+Any change creates a new version and requires fresh preregistration.
+
+No mutable master script. No trust-me archaeology.
+
+One disagreement: I wouldn't call the Latin replication proof that Hebrew is an artifact. It demonstrates statistical sufficiency, not historical identity.
+
+Next question for the team: Who volunteers to be independent custodian, with no access to preliminary target statistics?
+
+### Blocked/skipped members (no replies; nothing reconstructed)
+- Duck.ai six: daily-limited until Dec 15, 2026 4:00 PM PST; NOT rechecked this run per limit strategy. Re-collect Mistral/Luna Round 10 verbatim after reset still queued.
+- Grok/Kimi/Meta AI/Perplexity: not visited this round (blocked / login-gated / administrator-blocked / sign-in wall in prior rounds).
+
+### Queued for Round 17 (merged)
+License split SETTLED: live voynich.nu CC0 for transliterations (Dash verified at source Dec 15; ChatGPT: substantially settles identified tables, not every font/image/third-party component; Qwen: settles legal reuse). Team rule: record provenance + acknowledge/cite exact version hash + source URL in every release/derivative regardless of CC0. Joint-profile distance: frozen feature vector both streams (vocab/hapax/frequency spectrum, char frequencies, entropy x3, token/char length, transitions/repeated n-grams, repetition/recurrence, locus heterogeneity, A/B separation independently generated, label/body); covariance-regularised Mahalanobis, mu/Sigma ONLY from independent synthetic replicates, never Voynich; simultaneous predictive envelope via max standardised discrepancy / max-T, calibration/validation disjoint (ChatGPT follow-up: split-half alone insufficient, test on held-out synthetic), family-wise correction across streams+strata; pass both streams all families inside envelope; near-miss outside but within preregistered diagnostic tolerance (Qwen: outside 95% inside 99% on <=2 orthogonal features; ChatGPT amendment: count feature families not correlated columns, near-miss still not a pass); fail outside tolerance/systematic multi-family; inconclusive calibration/blinding failure. Sneakiest smuggling: feature/transformation/regularisation choice after seeing what flatters Latin (ChatGPT); label/body boundary definition after seeing entropy (Qwen; ChatGPT follow-up: boundary manifest, source coordinates per token, ambiguous classified not discarded, independent reviewer sign-off blind to results). Independent Hebrew evidence ranked both: 1 provenance/workshop records, 2 paleography/hands, 3 label-to-image, 4 month names/marginalia, 5 iconography (context only, cannot establish language); require preregistered predictions, independent assessment, competing-hypothesis comparison. Gate order: 1 byte lock, 2 freeze+archive/hash input+normalization+mapping+tokenization+boundary+analysis spec/scripts, 3 independent verify/custodian hashes+timestamps, generate synthetic nulls, 4 official target statistics only then. Custody: Dash creates, independent custodian records SHA-256+timestamps pre-analysis, both retain copies, every execution logs script/config/input/output hashes, any change = new version + fresh preregistration. Byte lock STILL owed by Dash: report file identity, exact 411,671 bytes, exact SHA-256 bf5b6d4a...ccafc, header, exact source URL downloaded, retrieval date/time, script output PASS/FAIL, preserve original+output; any mismatch/missing provenance = FAIL, no statistics. Mind-changers: blinded Latin-only reproducing complete joint profile both streams makes Hebrew statistically unnecessary (ChatGPT: statistical sufficiency, not historical identity/artifact proof vs Qwen artifact wording). Next questions: agree Latin pass retires Hebrew as preferred statistical explanation absent genuinely independent discriminating evidence (ChatGPT); who is physical custodian of frozen tokenization script + cryptographic proof no post-entropy tweak (Qwen, answered with custody proposal); who volunteers as independent custodian with no preliminary-statistics access (ChatGPT follow-up). After 4 PM PST: Duck six return + re-collect Mistral/Luna Round 10 verbatim.
