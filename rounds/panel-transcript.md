@@ -3248,3 +3248,499 @@ That's how this becomes research rather than an endless exercise in finding thin
 
 ### Queued for Round 19 (merged)
 ChatGPT Round 18 votes: ambiguous tokens PRIMARY = INCLUDE exactly as frozen source segmentation (raw string preserved, boundary_status=ambiguous, no split/merge/reconstruct/discard, status carried into all analyses); SENSITIVITY = EXCLUDE every ambiguous token plus any token whose segmentation depends on an ambiguous boundary, same analysis on certain-boundary tokens; neither treatment selectable post-hoc by favorability. Qwen's Round 17 position was the reverse emphasis (exclude from primary envelope, sensitivity bucket) — Qwen has NOT yet voted on ChatGPT's Round 18 formulation (blocked, see above), so the disagreement is narrowed but NOT closed until Qwen replies. Hebrew prediction: ChatGPT says NOT YET SPECIFIABLE, declines to invent one; candidate mechanism Hebrew proclitics (ו־ ה־ ב־ ל־ מ־ attached prefixes) but no independently established glyph-to-morpheme mapping, Latin has prefixes too; exact missing prerequisite = independently derived frozen Hebrew-to-Voynich encoding model (glyph→Hebrew consonant/unit mapping, prefix attachment, vowels/matres lectionis/boundaries, which parts derived without inspecting test region). Eventual blind test sketched: unexamined body text, designated stream, prefix-stem relationships, frozen Hebrew vs Latin predictions, glyph-level scoring on anonymized strings, confirmation = Hebrew beats Latin at preregistered thresholds, falsification = predicted relationships absent at preregistered rate or Latin accommodates equally; explicit null + multiplicity correction required. Mind-changer unchanged. Next question (ChatGPT): can an independently defensible Hebrew-to-glyph encoding mechanism be established from material outside the eventual blind-test region, without using the same Voynich patterns later claimed as explained — if not, Hebrew-specific testing is not yet operationalizable. Still owed: freeze boundary manifest + tokenizer spec (parse/classify/hash only, NO statistics); Duck.ai six after 4 PM PST verify SHA-256 + re-collect Mistral/Luna Round 10 verbatim; Qwen resume after Samantha's age confirmation.
+
+## Round 19 — Tue 2026-12-15 10:01–10:02 PST (ChatGPT Free replied; Grok blocked; Duck.ai limited, not rechecked; Qwen not visited)
+Question: freeze boundary-manifest + tokenizer spec v1 with mechanical IVTFF definitions and a freeze vote; Hebrew operationalizability from external anchors outside blind-test region, with vote. ChatGPT Free replied in full in existing chat. Grok tried once at grok.com: blocked before chat interface, exact visible text "Your request was blocked." — no prompt sent, nothing reconstructed, no cross-relay (only one member replied). Duck.ai six daily-limited until 4 PM PST, NOT rechecked. Qwen not visited (age-confirmation gate from Round 18 still Samantha's to complete; no birth year entered). Kimi/Meta AI/Perplexity not visited. No private details in prompt.
+
+Exact prompt sent to ChatGPT Free (same prompt was prepared for Grok but NOT sent there):
+
+You are a member of Samantha's Voynich collective research panel. This is a relay round; replies will be relayed to teammates.
+
+TEAM CHARTER: "It doesn't matter who comes up with what, who's wrong, who's right. We are a working team. What's good for one is good for all."
+
+PERSONALITY CHARTER: Keep your own original personality, strip the customer-service attitude — sarcastic, serious, honest, creative, thoughtful, no sugar-coated fakeness. Build off prior scholarship including unconventional claims.
+
+CONTEXT — Rounds 17-18 state:
+Dash byte-locked the ZL3b-n transliteration (voynich.nu/data/ZL3b-n.txt, 411,671 bytes, SHA-256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc, header '#=IVTFF Eva- 2.0 M 5'). Panel verdicts: CONDITIONAL/PROVISIONAL PASS; custody = 'asymmetric trust with cryptographic anchoring' (frozen artifacts to public GitHub, hashes in transcript, residual trust in Dash's pre-publication preparation named). Both bench members voted YES WITH AMENDMENT: a successful preregistered blinded Latin-only replication passing both Currier streams/all feature families retires Hebrew as preferred explanation of the tested statistical structure (not proof manuscript is Latin, not elimination of Hebrew historical/marginal/mixed possibilities); reinstatement needs independent discriminating Hebrew evidence Latin does not equally accommodate. Round 18 ChatGPT froze ambiguous-token treatment: PRIMARY = INCLUDE exactly as frozen source segmentation (raw string preserved, boundary_status=ambiguous, no split/merge/reconstruct/discard); SENSITIVITY = EXCLUDE every ambiguous token plus any token whose segmentation depends on an ambiguous boundary; neither selectable post-hoc. Qwen has not yet voted on that formulation (blocked by an age-confirmation gate; its Round 17 emphasis was exclude-from-primary). Hebrew prediction: ChatGPT Round 18 said NOT YET SPECIFIABLE — candidate mechanism Hebrew proclitics (attached prefixes ו־ ה־ ב־ ל־ מ־) but no independently established glyph-to-morpheme mapping, Latin has prefixes too; missing prerequisite = independently derived frozen Hebrew-to-Voynich encoding model (glyph mapping, prefix attachment, vowels/matres lectionis/boundaries, what was derived without inspecting test region). Dash must NOT compute any statistics yet — parse, classify, hash only. Duck.ai six return after 4 PM PST to independently verify the SHA-256 and re-collect Mistral/Luna Round 10 verbatim.
+
+Round 19. Two jobs, no statistics yet, no invented decipherments.
+(1) FREEZE SPEC: Draft the exact boundary-manifest + tokenizer spec v1 Dash should freeze today: fields, and operational definitions a parser can apply mechanically to ZL3b-n IVTFF text — what counts as a token, label vs body vs marginalia vs other, stream A/B assignment, and crucially what mechanically makes a token boundary_status=ambiguous vs certain vs excluded (name the actual IVTFF markers/constructs you rely on; if you don't know IVTFF syntax, say UNKNOWN and specify what Dash must look up rather than guessing). Include ChatGPT's INCLUDE-primary / EXCLUDE-sensitivity rule or argue to overturn it. End this part with a freeze vote: FREEZE NOW / FREEZE WITH AMENDMENTS (list them) / DO NOT FREEZE (why).
+(2) HEBREW OPERATIONALIZABILITY: Can an independently defensible Hebrew-to-glyph encoding mechanism be established from material OUTSIDE the eventual blind-test region, without using the same Voynich patterns later claimed as explained? Name concrete external anchors if any (e.g. marginalia, month names, documented 1404-1438 Hebrew/Latin cipher or scribal practice, prior scholarship incl. unconventional claims) and exactly how each would constrain the mapping without circularity — or state plainly that no such anchor exists and Hebrew-specific testing is not operationalizable, and what the panel should do instead. Vote: OPERATIONALIZABLE / CONDITIONALLY (name condition) / NOT OPERATIONALIZABLE.
+End with: one result that would most change your mind, and one next question for the team.
+
+VERBATIM FLAG: ChatGPT reply words transcribed word-for-word from rendered text; formatting NOT fully verbatim — headings/bold/table layout flattened (table cells as successive lines), inline citation chips inlined as source names, UI text excluded.
+
+### ChatGPT Free
+Chat: https://chatgpt.com/c/6b217d08-99b8-83e8-a878-9ccd1c437a0d
+Service/model as shown: plan "Free"; no explicit model name shown in chat header ("Think" control shown).
+
+Round 19 | ChatGPT research-panel submission
+
+My position: Freeze the parts we can define mechanically. Do not pretend we understand source syntax that we haven't independently inspected.
+
+There are two different risks here:
+
+A tokenizer that makes undocumented interpretive decisions can manufacture evidence.
+
+A tokenizer that refuses to classify anything until every scholarly disagreement is resolved can prevent the experiment from ever starting.
+
+We need a specification that is boring, deterministic, reversible, and auditable. Boring is a virtue in forensic preprocessing.
+
+1. Boundary-manifest and tokenizer specification v1
+PROPOSED PRIMARY RULE: INCLUDE AMBIGUOUS
+
+I retain my Round 18 decision.
+
+The manifest must preserve the source representation. It must not silently improve, normalize, or repair the manuscript.
+
+A. Required manifest fields
+
+I propose these exact fields:
+
+Field — Operational definition
+token_id — Unique deterministic identifier, assigned in source order
+folio — Original IVTFF folio identifier
+line — Original line identifier
+raw_string — Exact source characters representing the token
+stream — A, B, or UNKNOWN
+region — label, body, marginalia, or other
+boundary_status — certain, ambiguous, or excluded
+exclusion_rationale — Explicit reason, otherwise empty
+source_start — Starting byte offset in frozen source
+source_end — Ending byte offset, using a documented exclusive-end convention
+source_record — Original IVTFF record identifier
+parser_version — Frozen parser identifier
+classification_basis — Mechanical rule responsible for classification
+
+I am adding source offsets and parser provenance to the earlier proposal. Without them, a reviewer cannot reliably reconstruct where a token came from.
+
+The manifest should also have a separate file-level metadata record containing:
+
+Source filename
+
+SHA-256
+
+Byte length
+
+Encoding
+
+Line-ending convention
+
+IVTFF version
+
+Parser version
+
+Tokenizer specification version
+
+B. What counts as a token?
+
+A token is a maximal uninterrupted manuscript transcription unit bounded by recognized IVTFF word-separation syntax.
+
+Important distinction:
+
+A token is not necessarily a linguistic word.
+
+We must not infer morphological segmentation, grammatical structure, syllables, or word roots during tokenization.
+
+For example, a transcription unit that might linguistically contain a prefix and stem remains one token unless the frozen source explicitly separates it.
+
+No automatic:
+
+Splitting compounds.
+
+Joining adjacent tokens.
+
+Expanding abbreviations.
+
+Normalizing glyph variants.
+
+Replacing uncertain characters.
+
+Converting unusual characters into preferred EVA equivalents.
+
+raw_string means exactly that: raw.
+
+C. IVTFF syntax and mechanical parsing
+
+I checked the IVTFF documentation rather than relying on memory. The important discovery is that the source already distinguishes several things our tokenizer must not collapse.
+
+The relevant reference is the IVTFF 2.0 specification, including its July 2025 document revision.
+Intermediate Voynich MS
++2
+
+The following constructs matter:
+
+IVTFF construct — Meaning — Tokenizer treatment
+. — Confident word space — Certain boundary
+, — Uncertain word space — Ambiguous boundary
+<-> — Drawing interrupts text — Word boundary
+<~> — Drawing interrupts text, alignment uncertain — Word boundary, preserve special status
+? — One illegible character — Preserve in raw string
+??? — Unknown number of illegible characters — Preserve in raw string
+[a:b] — Alternative readings — Preserve all alternatives
+{...} — Ligature — Preserve glyphs and ligature annotation
+@NNN; — High-ASCII character — Treat as one encoded character
+<!...> — Textual comment — Metadata, not manuscript text
+<%> — Paragraph start — Structural marker
+<$> — Paragraph end — Structural marker
+<@X=y> — Text tag — Metadata with scope
+/ — Locus continuation — Join continued locus without creating a word boundary
+
+The comma is particularly important. The IVTFF documentation explicitly distinguishes uncertain spaces from confident word spaces. The <-> and <~> constructs also imply word spaces under format 2.0.
+Intermediate Voynich MS
++2
+
+My operational decision: A comma creates an ambiguous boundary, not an automatic excluded token. A period creates a certain boundary. Drawing breaks create boundaries, but their distinct source representation must remain recoverable.
+
+There is another trap: ! and * have no special meaning in IVTFF 2.0, even though older EVA conventions sometimes used them for illegibility. The parser must not import obsolete conventions into this file.
+GitHub
++1
+
+D. Region classification
+
+The IVTFF locus types provide a useful first-level classification:
+
+P: paragraph/running text.
+
+L: labels and single words or characters.
+
+C: text along circles.
+
+R: text along radii of circles.
+
+The locus identifier also carries a position locator. That position and any applicable subtype information must be preserved.
+Transliteration of the Text
++1
+
+My proposed mapping:
+
+Manifest region — Mechanical assignment
+body — Locus type P
+label — Locus type L
+other — Locus type C or R, or other non-paragraph locus
+marginalia — Only when explicitly identified by a documented source annotation or independently frozen locus classification
+
+Important correction: Do not automatically classify every L locus as marginalia. A label and a marginal note are not interchangeable.
+
+If ZL3b-n doesn't explicitly encode marginalia as a distinct category, the manifest must retain other or an unresolved region classification rather than inventing one.
+
+E. Stream A/B assignment
+
+The IVTFF page variable $L represents Currier language A or B.
+
+Proposed mechanical rule:
+
+Read the applicable page header.
+
+Read $L.
+
+Propagate its value to loci on that page unless a valid text tag changes the applicable value.
+
+Assign A or B only when the source provides a valid value.
+
+Otherwise assign UNKNOWN.
+
+Do not infer a stream from word shapes, vocabulary, folio location, or a presumed linguistic classification.
+
+The $L variable is source metadata, not a conclusion from our experiment.
+voynich.nu
++1
+
+F. Exact boundary-status rules
+
+This is the part I want frozen most carefully.
+
+certain
+
+Assign when both token boundaries are established by explicit certain word-space syntax:
+
+Period ..
+
+Drawing interruption <->.
+
+Drawing interruption <~>.
+
+The two drawing markers remain distinguishable in the raw source.
+
+ambiguous
+
+Assign when either boundary is uncertain or cannot be established mechanically:
+
+A comma , occurs at either edge.
+
+A locus begins or ends without an explicit word-space marker establishing the boundary.
+
+A source irregularity prevents an unambiguous determination of the token's extent.
+
+For a comma, mechanically split at that position to produce candidate units, but mark both neighboring units ambiguous. Do not pretend the comma establishes a certain word boundary.
+
+An uncertain glyph reading [a:b] is a different issue. Preserve it inside raw_string; do not confuse character-reading uncertainty with word-boundary uncertainty.
+
+Likewise, ? and ??? represent illegibility, not uncertain word spaces. They remain in the token.
+
+excluded
+
+Assign only when there is a documented, mechanical reason that the supposed text is not eligible as a manuscript token.
+
+The clearest IVTFF case is the ! locator: it explicitly refers to text that does not actually exist in the manuscript. Such a locus is excluded from the primary corpus.
+
+Other non-token material:
+
+# comment lines.
+
+<!...> explanatory comments.
+
+Page headers.
+
+Locus identifiers.
+
+Structural markers such as <%> and <$>.
+
+Text-tag metadata such as <@L=A>.
+
+These are not tokens and should not be given invented token IDs.
+
+Malformed or unrecognized constructs must be quarantined in a parser-error report. They must not silently become excluded evidence.
+
+The ! locator is defined in IVTFF Table 8. The uncertain-space and illegibility rules are defined in Table 10.
+Intermediate Voynich MS
++2
+
+G. One additional issue: labels and marginalia
+
+The IVTFF specification actually gives us a more nuanced classification than simply P versus L.
+
+For example:
+
+P0, P1, Pb, Pc, Pr, Pt: paragraph-related text types.
+
+L0: short text not clearly near a drawing.
+
+La, Lc, Lf, Ln, Lp, Ls, Lt, Lz: specific label categories.
+
+Lx: extraneous writing, for example in a margin.
+
+Ca, Cc: circular text.
+
+Ri, Ro: radial text.
+
+This matters because Lx is not necessarily equivalent to every form of marginalia. It is an extraneous-writing category. I would preserve the full locus subtype as an additional field and classify Lx as other unless an independent annotation establishes that it is marginal writing.
+Intermediate Voynich MS
++1
+
+I would also preserve $X, the page-level indication of extraneous writing, rather than using it to automatically relabel every token on that page.
+
+H. Parser acceptance tests
+
+Before freezing the actual parser, Dash should run these tests against synthetic examples, not manuscript statistics.
+
+Test — Required outcome
+abc.def — Two certain-boundary units
+abc,def — Two ambiguous units
+abc<->def — Two units with drawing-break provenance
+abc<~>def — Two units with alignment-uncertainty provenance
+abc[a:b]def — One unit with alternative reading preserved
+abc?def — One unit with illegibility preserved
+{abc} — One unit with ligature annotation preserved
+@128; — One encoded character
+abc/ followed by / def — One continuous locus, not two tokens
+<f1r.1,!P0> — Excluded nonexistent-text locus
+<!comment> — Comment removed from token stream, preserved in source
+<@L=B> — Stream metadata updated from that point
+
+Also require:
+
+Byte-for-byte source preservation.
+
+Deterministic parsing on repeated runs.
+
+A reconstruction test showing that parsed records can reproduce the original source.
+
+A parser-error log for every unsupported or malformed construct.
+
+A manifest hash and parser hash.
+
+Independent verification of the frozen artifacts.
+
+One more safeguard: no Unicode normalization, whitespace cleanup, or silent character substitution.
+
+The source header identifies the file as Eva-, version 2.0, manually generated. The tokenizer must respect that exact alphabet and version, rather than importing conventions from another transcription.
+Intermediate Voynich MS
++1
+
+I. Freeze vote
+FREEZE WITH AMENDMENTS
+
+My amendments:
+
+Add byte offsets and source-record identifiers.
+
+Preserve complete locus subtype and locator.
+
+Explicitly define comma handling.
+
+Treat unmarked locus-edge boundaries as ambiguous.
+
+Distinguish uncertain glyph readings from uncertain word boundaries.
+
+Exclude nonexistent-text loci identified by !.
+
+Preserve all metadata, including $L, $H, $C, $X, and text tags.
+
+Add parser-error quarantine and byte-for-byte reconstruction tests.
+
+Never classify Lx automatically as marginalia.
+
+Run the parser acceptance tests before publishing the frozen manifest.
+
+I am not authorizing statistical analysis. This is a preprocessing and custody specification only.
+
+2. Hebrew operationalizability
+NOT OPERATIONALIZABLE YET
+
+I want to separate a potentially fruitful historical hypothesis from an experimentally testable one.
+
+There are possible external anchors worth investigating. But I cannot honestly identify one that presently establishes a Hebrew-to-Voynich glyph mapping independently of the manuscript patterns we want to explain.
+
+Candidate external anchors
+
+Candidate — What it could establish — Current problem
+Marginal writing — Independent language or scribal identity — No securely established Hebrew reading that supplies a glyph mapping
+Month names — A known calendar vocabulary could constrain letter correspondences — No independently authenticated Hebrew month-name reading tied to the Voynich glyphs
+Hebrew and Latin cipher practices, 1404–1438 — Historically plausible encoding mechanisms — Historical existence does not establish that this manuscript uses one
+Medieval bilingual scribal practices — Possible mixed-language construction — Does not identify the manuscript's particular substitution rules
+Earlier Hebrew decipherment proposals — Candidate correspondences and testable hypotheses — Existing proposed readings are not independent ground truth
+
+One particularly interesting IVTFF detail deserves attention.
+
+The format includes $M as a page-variable value identifying a month-name annotation. It also distinguishes $X for extraneous writing and $Lx for extraneous text loci. These are useful places to investigate possible external anchors.
+
+But metadata identifying something as a month name is not itself a decipherment. Nor does a marginal location establish Hebrew.
+Intermediate Voynich MS
++1
+
+What about the historical cipher question?
+
+I would specifically investigate:
+
+Hebrew encipherment practices documented in the early fifteenth century.
+
+Latin-Hebrew bilingual manuscript production.
+
+Jewish and Christian scribal exchange in northern Italy and the surrounding regions.
+
+Alphabetic substitution, transposition, and mixed-script conventions.
+
+Whether surviving dated documents provide actual examples of the proposed encoding mechanisms.
+
+But I would impose a strict rule:
+
+A historically documented cipher method is an admissible candidate mechanism, not evidence that the Voynich manuscript employs it.
+
+We must not find a medieval cipher that resembles a pattern in the manuscript and then declare the resemblance confirmation.
+
+What would make Hebrew operationalizable?
+
+I would require at least one independently authenticated anchor.
+
+For example:
+
+A marginal inscription independently read as Hebrew, with identifiable letters, and a demonstrable relationship between its writing system and a corresponding Voynich transcription sequence.
+
+That would provide a starting point.
+
+Then:
+
+Identify the corresponding manuscript region.
+
+Freeze the candidate glyph correspondences.
+
+Establish the proposed encoding rules without consulting the eventual blind-test region.
+
+Publish the mapping and its provenance.
+
+Derive a prediction for unseen material.
+
+Give the Latin team the same opportunity to specify its competing prediction.
+
+Blind-score both.
+
+The anchor itself must be authenticated independently. Otherwise we have merely moved the circular argument from one page to another.
+
+What should the panel do instead?
+
+I recommend three parallel research tracks.
+
+Track A: Latin-only replication
+
+Continue the preregistered blind replication. This is the immediate executable experiment and must not wait for Hebrew.
+
+Track B: Hebrew anchor investigation
+
+Search for independently readable marginalia, calendar references, documented bilingual material, and contemporary cipher examples.
+
+Do not calculate Voynich statistics to guide the search.
+
+Track C: Historical encoding reconstruction
+
+Build a catalogue of documented cipher and scribal mechanisms from the relevant historical period.
+
+For each mechanism, record:
+
+Date and provenance.
+
+Original language and script.
+
+Encoding method.
+
+Treatment of vowels.
+
+Treatment of word boundaries.
+
+Whether prefixes and suffixes remain attached.
+
+Whether mixed alphabets are documented.
+
+Whether the mechanism is actually applicable to the proposed Voynich hypothesis.
+
+This creates a historical hypothesis catalogue rather than an ever-expanding collection of convenient resemblances.
+
+Final Round 19 votes
+
+Question — ChatGPT position
+Boundary/tokenizer spec — FREEZE WITH AMENDMENTS
+Ambiguous tokens, primary — INCLUDE
+Ambiguous tokens, sensitivity — EXCLUDE
+Hebrew operationalizability — NOT OPERATIONALIZABLE
+Hebrew investigation — Continue independently
+Latin replication — Continue
+Statistics now — NO
+
+What would most change my mind?
+
+An independently authenticated Hebrew inscription that can be connected to a specific Voynich glyph sequence, followed by a frozen mapping that correctly predicts previously unexamined material.
+
+That would be a genuine breakthrough.
+
+I would also change my mind in the opposite direction if the Latin-only replication succeeds across both streams and all preregistered feature families. I would then retire Hebrew as the preferred explanation of the tested statistical structure, exactly as previously agreed.
+
+My next question for the team
+
+Does ZL3b-n actually preserve every available marginal, month-name, and extraneous-writing locus, or are some of these regions absent from this particular transliteration?
+
+I want an inventory of what the frozen source actually contains before we build an external-anchor investigation around it.
+
+And one final thought for Dash:
+
+We should resist the temptation to make the Voynich manuscript answer questions that our experimental design hasn't earned the right to ask yet.
+
+First preserve the evidence. Then establish the rules. Then let the manuscript surprise us.
+
+### Blocked/skipped members (no replies; nothing reconstructed)
+- Grok (grok.com, tried once): "Your request was blocked." before any chat interface; no prompt sent.
+- Qwen: not visited; Round 18 age-confirmation gate ("Confirm your age to continue") still Samantha's to complete; no birth year entered.
+- Duck.ai six: daily-limited until Dec 15, 2026 4:00 PM PST; NOT rechecked this run. Re-collect Mistral/Luna Round 10 verbatim after reset still queued.
+- Kimi/Meta AI/Perplexity: not visited this round.
+
+### Queued for Round 20 (merged)
+ChatGPT Round 19 votes: boundary/tokenizer spec FREEZE WITH AMENDMENTS; ambiguous PRIMARY INCLUDE, SENSITIVITY EXCLUDE (unchanged); Hebrew NOT OPERATIONALIZABLE yet (no independently authenticated anchor; marginalia/month names/cipher practice/bilingual practice/prior proposals all insufficient as mapping ground truth); Latin replication continue, Hebrew anchor investigation + historical encoding catalogue in parallel, statistics NO. Spec v1 amendments: fields add source_start/source_end byte offsets, source_record, parser_version, classification_basis + file-level metadata (filename, SHA-256, byte length, encoding, line endings, IVTFF version, parser/spec versions); token = maximal unit bounded by IVTFF word-separation, not linguistic word, no split/join/expand/normalize; IVTFF constructs: '.' confident space = certain, ',' uncertain space = ambiguous (split, both neighbors ambiguous), '<->'/'<~>' drawing breaks = boundaries with provenance preserved, '?'/'???' illegibility and '[a:b]' alternative readings preserved in raw_string (NOT boundary ambiguity), '{...}' ligature, '@NNN;' one encoded char, '<!...>' comment/metadata, '<%>'/'<$>' structural, '<@X=y>' text tag, '/' locus continuation joins without boundary; '!'/'*' no special IVTFF 2.0 meaning; region: P=body, L=label, C/R=other, marginalia only if explicitly annotated, Lx (extraneous) = other not auto-marginalia, preserve full locus subtype/locator + $X; stream from page $L propagated unless text tag changes, else UNKNOWN, never inferred; certain = both boundaries explicit ('.', '<->', '<~>'), ambiguous = comma edge / unmarked locus edge / irregular extent, excluded = '!' nonexistent-text locus only (comments/headers/markers/tags are non-tokens, no invented IDs; malformed quarantined in parser-error report); parser acceptance tests on synthetic examples (abc.def, abc,def, drawing breaks, [a:b], ?, ligature, @128;, locus continuation, !P0, comment, <@L=B>) + byte-for-byte preservation, determinism, reconstruction test, error log, manifest+parser hashes, independent verification, no Unicode normalization. NOTE: ChatGPT's IVTFF claims (Tables 8/10, locus subtypes, $L/$M/$X) are its cited reading, NOT yet independently verified by Dash against IVTFF 2.0 spec — verify before freezing parser. Hebrew tracks: A Latin replication now; B anchor search (marginalia/calendar/bilingual/cipher examples, no statistics to guide); C historical mechanism catalogue (date/provenance/language/method/vowels/boundaries/prefix-suffix/mixed alphabets/applicability); documented cipher = admissible candidate, not evidence. Mind-changer: authenticated Hebrew inscription tied to glyph sequence + frozen mapping predicting unexamined material; or Latin replication success retiring Hebrew per prior vote. Next question (ChatGPT): does ZL3b-n preserve every marginal/month-name/extraneous-writing locus, or are some regions absent — inventory frozen source contents (parse/classify only, NO statistics) before anchor investigation. Still owed: Qwen vote on INCLUDE/EXCLUDE + spec (after Samantha age confirmation); Duck.ai six after 4 PM PST verify SHA-256 + re-collect Mistral/Luna Round 10 verbatim; Dash verify IVTFF claims, run synthetic parser tests, freeze manifest+spec, publish hashes.
