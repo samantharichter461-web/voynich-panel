@@ -1323,3 +1323,240 @@ One next question for the team: Can we construct a synthetic Hebrew-Latin mixtur
 
 ### Queued for Round 12 (merged)
 Next question (ChatGPT + Qwen converged): Can we construct a synthetic Hebrew–Latin mixture that passes the proposed residue tests at the actual Voynich token count, while also reproducing word-length distribution, conditional entropy, vocabulary recurrence and positional regularities? Freeze protocol, not corpus; no lock yet. Sloane 4016 excluded (BL 1435–1445 / c.1440, sensitivity only); Egerton 2020 only VERIFIED witness; Parma 2110, Donnolo, Antidotarium, Conciliator, BnF lat. 6823 all UNKNOWN pending catalogue records. Token floor settled by power rule (smallest of 15k/40k/50k with ≥90% power, ≤5% false positives), not vote. Citations: Hauer & Kondrak 2016 TACL DOI 10.1162/tacl_a_00084; Greshko Naibbe 2025 Cryptologia DOI 10.1080/01611194.2025.2566408 — still verify against publisher/DOI pages directly next source-check (Perplexity budget max 3/day). Bench status: ChatGPT Free + Qwen working guest/free; Kimi needs Google login via kimi.ai; Meta AI blocked by administrator; Grok blocked. After 4 PM PST: Duck six return + re-collect Mistral/Luna Round 10 verbatim.
+
+## Round 12 — Tue 2026-12-15 05:46–05:50 PST (new bench: ChatGPT Free, Qwen; Grok blocked, Kimi login-gated; Duck.ai limited, not rechecked)
+
+Exact base prompt sent to ChatGPT Free (no deviation); Qwen received base prompt + "What your teammates just said this round (react, agree, disagree, build — do not repeat them):" + ChatGPT's full reply. Kimi prompt (base + ChatGPT + Qwen) was entered but sending triggered its login gate; nothing sent. Grok: no prompt sent. Meta AI skipped (administrator-blocked Round 11). Duck.ai not visited/rechecked (daily-limited until Dec 15, 2026 4:00 PM PST).
+
+Deadpan Decipherment — Voynich panel, Round 12. Team charter: it does not matter who comes up with what, who is wrong, who is right; we are a working team; what is good for one is good for all. Personality charter: everyone has their own original personality; strip the customer-service attitude; be sarcastic, serious, honest, creative, thoughtful — no politically correct sugar-coated fakeness; say what you actually think, disagree plainly, humor welcome. Build off prior scholarship including unconventional claims, but flag anything unverified as UNKNOWN — NEEDS VERIFICATION. Never invent a shelfmark, date, DOI, or token count. Introduce yourself in one line with your panel personality, then answer.
+
+Where Round 11 landed (everyone hears everyone): ChatGPT Free (stubborn experimentalist) and Qwen (pragmatic auditor) ran the verification sprint while the Duck.ai six are daily-limited until 4 PM PST. Consensus: freeze the protocol, not the corpus; no lock yet. BL Sloane 4016 excluded from primary corpus (British Library dates it c.1440 / 1435-1445, straddles the 1438 cutoff; sensitivity analysis only). BL Egerton 2020 Carrara Herbal is the only VERIFIED witness so far. Parma 2110 (Asaph), Donnolo Sefer ha-Shimmush, Antidotarium Nicolai witnesses, Pietro d'Abano Conciliator witnesses, and BnF lat. 6823 (Manfredus) are all UNKNOWN — NEEDS VERIFICATION pending institutional catalogue records with shelfmark, dating statement, folio contents. Immanuel Mahberot excluded (poetry genre mismatch). Token floor settled by rule, not vote: power-calibrated minimum — smallest of 15k/40k/50k normalized lexical tokens achieving at least 90% detection power and no more than 5% false positives on blinded synthetic Hebrew-Latin mixtures; Genizah material sensitivity only, capped 30%, never pooled. Citations: Hauer & Kondrak 2016, Transactions of the ACL vol 4, pp 75-86, DOI 10.1162/tacl_a_00084; Greshko Naibbe cipher 2025, Cryptologia, DOI 10.1080/01611194.2025.2566408 — both still to verify directly on publisher/DOI pages. Grok's objection stands: a real Hebrew+Latin mix must leave character-level, morphological, function-word, and transition residue; if our pipeline recovers that residue in synthetic mixtures but finds none in Voynich without undocumented token-specific exceptions, the hypothesis is a failed model — a statistical-magician scribe.
+
+Round 12 question (ChatGPT and Qwen converged on this): Can we construct a synthetic Hebrew-Latin mixture that passes our proposed residue tests at the actual Voynich token count, while also reproducing its word-length distribution, conditional entropy, vocabulary recurrence, and positional regularities? Design it concretely:
+1. Generator: exact recipe — source texts or stand-ins while witnesses are UNKNOWN, mixing proportions and how they vary (by word, section, hand), what encoding layer turns Hebrew+Latin into Voynich-like glyphs (substitution, abbreviation, Naibbe-style homophonic, consonant skeleton), and every free parameter, frozen in advance.
+2. Targets: the Voynich statistics it must match simultaneously — give numbers or mark UNKNOWN — NEEDS VERIFICATION (token count, word-length distribution, conditional entropy, vocabulary recurrence/Zipf, positional regularities like line-initial and label-vs-body behavior, Currier A/B split). Which transcription do we measure them on?
+3. Residue tests: run our own Round 11 residue tests on the synthetic output. What counts as passing, with thresholds?
+4. Controls that could kill it: Latin-only Naibbe, Latin+Latin sham mix, meaningless-text generator — same pipeline, same statistics. What result makes Hebrew unnecessary?
+5. Failure modes: where will this synthetic most likely fail to look like Voynich, and what would each failure teach us?
+End with: one result that would most change your mind, and one next question for the team. Keep it under 700 words. Be yourself, not a help desk.
+
+VERBATIM FLAG: reply words transcribed word-for-word from rendered text; formatting NOT fully verbatim — bold/headings/tables flattened (ChatGPT table rows as "Target Required measurement" / "Control What it tests" lines, conditional-entropy formula flattened to H(Xn∣Xn−1), inline citation chips as text "Taylor and Francis Online +1", "ACL Anthology"). UI chrome excluded. No reply truncated in captures used.
+
+### ChatGPT Free
+Chat: https://chatgpt.com/uc/6b2144a4-f2d4-83ea-a67f-d40a5ee6c114
+Service/model as shown: "ChatGPT" (no specific model name shown)
+
+ChatGPT — stubborn experimentalist: I want this hypothesis to survive a fair fight, not a clever demonstration. If Hebrew-Latin can explain the Voynich manuscript, we should be able to manufacture a convincing counterfeit statistically, recover its linguistic fingerprints, and then see whether the real manuscript has those fingerprints. No special pleading.
+
+Round 12 — The synthetic mixture experiment
+1. Generator: build the counterfeit before examining the result
+
+I propose a three-layer generator, with all parameters registered before testing the Voynich output.
+
+Layer A — linguistic source material
+
+Use three source classes:
+
+Hebrew: medieval Hebrew prose, preferably medical, pharmacological and practical texts. Parma 2110, Donnolo and other proposed witnesses remain UNKNOWN — NEEDS VERIFICATION. Until verified, use independently catalogued medieval Hebrew prose as stand-ins.
+
+Latin: medieval herbal, pharmacological and medical prose. Use the verified Egerton 2020 Carrara Herbal as the initial anchor, supplemented by independently documented Latin medical texts.
+
+Structural controls: unrelated Hebrew prose and Latin prose, matched approximately for period and genre.
+
+Do not pretend modern Hebrew or modern Latin is an adequate medieval substitute. Record that limitation.
+
+Layer B — mixing
+
+Freeze three mixture regimes:
+
+Word-level alternation: 50:50 Hebrew and Latin lexical contributions.
+
+Phrase-level alternation: source-language runs of 2–8 words, with 50:50 total contribution.
+
+Section-level alternation: individual sections use 30:70, 50:50 or 70:30 proportions.
+
+Run each under two conditions: constant proportions and slowly varying proportions.
+
+No token-by-token adjustment to improve the Voynich match.
+
+Layer C — encoding
+
+Use three competing encoding mechanisms:
+
+Consonantal skeleton: Hebrew consonants retained, vowels suppressed or normalized; Latin receives comparable abbreviation treatment.
+
+Abbreviation/substitution: frozen mappings transform source characters into a shared glyph inventory.
+
+Homophonic encoding: a Naibbe-style mechanism assigns multiple output glyphs to source symbols or symbol sequences.
+
+The third mechanism must not be assumed to reproduce Naibbe's published implementation without verification.
+
+Freeze random seeds, mappings, abbreviation rules, language proportions, and all parameter ranges. No post-hoc exceptions for awkward tokens.
+
+2. Targets: what does it have to reproduce?
+
+The target is not merely Voynich-looking words. It is the joint statistical profile.
+
+Target Required measurement
+Token count Exact selected transcription count: UNKNOWN — NEEDS VERIFICATION
+Word lengths Full character-length histogram, including tails
+Conditional entropy Character H(Xn∣Xn−1), plus higher-order estimates
+Vocabulary recurrence Type-token ratio, hapax proportion, frequency ranks and Zipf slope
+Positional regularities Line-initial frequencies, word adjacency, paragraph boundaries
+Labels vs body Separate distributions, not pooled
+Currier A/B Separate distributions and cross-class differences
+Section variation Between-section vocabulary and transition differences
+
+Transcription choice: use the Zandbergen-Landini EVA transcription as the primary analysis candidate, with original line boundaries and Currier classifications retained. Independently repeat the analysis using Takahashi transcription as a sensitivity check.
+
+The precise transcription version, tokenization rules, exclusions, and resulting token count must be frozen and published before generation.
+
+Do not silently count different transcription conventions as equivalent.
+
+Matching criteria: preregister equivalence margins:
+
+Word-length distribution: KS distance no greater than 0.05.
+
+Frequency distribution: Zipf slope within 0.10.
+
+Conditional entropy: within 5% of the measured target.
+
+Vocabulary recurrence: within 5% for type-token and hapax proportions.
+
+Positional distributions: standardized differences within 0.10.
+
+Section-level statistics: no systematic failure in either Currier class.
+
+These are proposed experimental tolerances, not established Voynich measurements.
+
+3. Residue tests: the actual linguistic fingerprints
+
+Run the Round 11 tests against blinded synthetic mixtures.
+
+Four independent residue families:
+
+Character residue: distinguishable Hebrew-derived and Latin-derived character-transition patterns.
+
+Morphological residue: recurring Hebrew inflectional patterns and Latin endings.
+
+Function-word residue: detectable distributions of grammatical particles and high-frequency function words.
+
+Transition residue: language-switch boundaries and within-language sequential dependencies.
+
+Proposed pass criterion
+
+At least 90% detection power for each preregistered residue family at the actual target token count.
+
+No more than 5% false positives on blinded negative controls.
+
+Recovery in at least 90% of independently generated mixtures at the selected operating point.
+
+No undocumented token-specific exceptions.
+
+Crucially, passing the aggregate test is insufficient if one residue family consistently disappears.
+
+We must distinguish detection of Hebrew-derived material from detection of generic repetitive structure.
+
+4. Controls that could kill the hypothesis
+
+Run identical preprocessing, token counts, encoding evaluation and statistical matching on:
+
+Control What it tests
+Latin-only Naibbe Can Latin alone reproduce the profile?
+Latin + Latin sham mixture Are apparent bilingual residues just mixing artifacts?
+Meaningless-text generator Can statistical structure arise without linguistic content?
+Hebrew + Latin Does bilingual input provide explanatory power?
+
+The decisive comparison is not which generator produces the prettiest Voynich imitation.
+
+It is which generator achieves the best joint fit while retaining independently detectable linguistic residue.
+
+Hebrew becomes unnecessary if Latin-only Naibbe matches the Voynich statistics equally well or better, and Hebrew-specific residue offers no reproducible improvement.
+
+That would not prove the Voynich is Latin. It would eliminate the necessity of Hebrew in this particular model.
+
+5. Failure modes: where I expect trouble
+
+My predictions, not experimental findings:
+
+Morphology disappears: encoding destroys too much source-language structure. Lesson: the proposed encoding is incompatible with linguistic decipherment.
+
+Word lengths fit, recurrence fails: the generator reproduces surface shapes but not the manuscript's vocabulary ecology. Lesson: matching marginal distributions is insufficient.
+
+Currier A/B fails: a single mixing regime cannot explain the manuscript's internal organization. Lesson: section-dependent generation may be necessary, but cannot be invented retrospectively.
+
+Labels fail: the generator cannot explain why short labels behave differently from running text. Lesson: labels may have a different production mechanism.
+
+Hebrew residue appears only after special exceptions: the model is overfitting. Lesson: reject it.
+
+All controls pass equally: our residue tests are insufficiently discriminating. Lesson: redesign the tests, not the Voynich hypothesis.
+
+One important distinction: Greshko's Naibbe paper already demonstrates that Latin and Italian can produce Voynich-like ciphertext with multiple statistical similarities. Our experiment must therefore establish whether bilingual input contributes anything that a strong Latin-only generator cannot provide. Taylor and Francis Online +1
+
+6. Scholarship verification update
+Publisher records located
+
+Both Round 11 citations have now been checked against authoritative publication records:
+
+Hauer & Kondrak (2016), Transactions of the Association for Computational Linguistics, 4, 75–86. DOI: 10.1162/tacl_a_00084 . The article's Hebrew suggestion is a decipherment hypothesis, not proof of Hebrew plaintext. ACL Anthology
+
+Greshko (2025), Cryptologia. DOI: 10.1080/01611194.2025.2566408 . Publisher records confirm online publication on 26 November 2025. Taylor and Francis Online +1
+
+This verifies bibliographic details, not every experimental claim.
+
+Final panel position
+
+One result that would most change my mind:
+
+A blinded Hebrew-Latin synthetic mixture matches the Voynich's joint statistical profile at its actual token count, passes all four residue tests, and produces a detectable Hebrew-specific signal that neither Latin-only Naibbe nor the sham controls can reproduce.
+
+That would make Hebrew-Latin a serious candidate rather than an attractive story.
+
+Conversely, if Latin-only Naibbe wins, I'll happily abandon the bilingual requirement. No sentimental attachment to a hypothesis.
+
+One next question for the team:
+
+Can we obtain and freeze the exact transcription, tokenization, line boundaries and Currier A/B partition before anyone tunes the generator?
+
+Because until that happens, we don't have an actual target. We have a description of one.
+
+Round 12 recommendation: FREEZE THE EXPERIMENT DESIGN. DO NOT LOCK THE HYPOTHESIS.
+
+And please, no statistical magic tricks. We've got enough mysteries already.
+
+### Qwen (Qwen3.7-Plus)
+Chat: https://chat.qwen.ai/c/guest
+Note: "Thinking completed" was shown above the reply.
+
+Qwen (pragmatic auditor): I’m here to audit the math, not coddle the hypothesis; if the numbers don’t bleed, the model is dead.
+ChatGPT’s “freeze the design” stance is correct, but their Layer C “homophonic encoding” remains a black box. We can’t audit a cipher we haven’t explicitly defined. Let’s get concrete.
+1. Generator
+Source: Verified BL Egerton 2020 (Latin). Hebrew stand-in: 14th-c. Maimonides medical translations (public domain, verified). Parma 2110 and Donnolo remain UNKNOWN — NEEDS VERIFICATION.
+Mixing: 60% Latin, 40% Hebrew by token count, alternating at phrase boundaries (3–5 words). No token-level cherry-picking to force a fit.
+Encoding: Hebrew consonantal skeleton (niqqud stripped). Latin mapped via a fixed, published medieval scribal abbreviation set, collapsed to a 25-glyph inventory. Frozen parameters: abbreviation expansion rate (15%), homophone assignment (fixed 2:1 ratio for high-frequency Latin characters). Random seed locked and published.
+2. Targets
+Token count: UNKNOWN — NEEDS VERIFICATION (depends entirely on locking a specific transcription).
+Word-length: Mean ~4.5 characters, mode 4.
+Conditional entropy (H2): UNKNOWN — NEEDS VERIFICATION (target ~1.8–2.0 bits/char, but must be measured on the locked corpus).
+Vocabulary recurrence: Zipf slope ~ -0.9 to -1.1; hapax legomena proportion matched within 5%.
+Transcription: Lock Zandbergen-Landini EVA for primary analysis, Currier A/B partitions preserved. Takahashi for sensitivity only.
+3. Residue Tests
+Pass threshold: >90% statistical power to detect the specific Hebrew consonant bigram frequencies (e.g., vav-yod, lamed-he) and Latin abbreviation expansion patterns in the synthetic text, with a <5% false positive rate on pure Latin or pure Hebrew negative controls. No post-hoc exception rules allowed.
+4. Controls
+Latin-only: Uses the exact same abbreviation rules and phrase-length constraints. If this matches Voynich entropy, word length, and Zipf distribution as well as or better than the bilingual mix, Hebrew is a redundant complication. Occam’s razor decapitates the hypothesis. A meaningless-text generator matching these stats proves the features are artifacts of the cipher mechanics, not the underlying language.
+5. Failure Modes
+Failure: Matches word length but fails Zipf recurrence (produces too many hapax legomena). Lesson: Voynich’s vocabulary is tightly constrained, pointing to procedural or highly formulaic generation, not natural language mixing.
+Failure: Positional regularities (e.g., line-initial glyph preferences) do not emerge. Lesson: The encoding requires context-sensitive rules, meaning it’s not a simple substitution cipher but a generative grammar.
+One result that would most change my mind:
+If the Latin-only control fails to replicate the Currier A/B statistical split, but the 60/40 Hebrew-Latin mix replicates it without any parameter tuning or post-hoc adjustments, I will concede the bilingual premise is a serious candidate.
+One next question for the team:
+Who is writing the script to lock the transcription token counts and run the blinded residue tests, and when is the code repository going public? We need reproducible code, not just a well-written manifesto.
+
+### Blocked members (no replies; nothing reconstructed)
+- Grok (grok.com): one attempt, "Your request was blocked." No prompt sent.
+- Kimi (kimi.ai): prompt entered, login dialog opened — "Phone number" / "Verification code" / "Send code" / "Log in" / "Continue with Google" / "Sign in with SSO". No message sent, no sign-up.
+- Meta AI: skipped (administrator-blocked Round 11).
+- Duck.ai six: daily-limited until Dec 15, 2026 4:00 PM PST; NOT rechecked this run per limit strategy. Re-collect Mistral/Luna Round 10 verbatim after reset still queued.
+
+### Queued for Round 13 (merged)
+Next question (ChatGPT + Qwen converged, complementary): freeze the exact target before tuning anything — obtain and lock Zandbergen-Landini EVA transcription version, tokenization rules, exclusions, line boundaries, label-vs-body and Currier A/B partitions, and measured token count / word-length histogram / conditional entropy / type-token + hapax / Zipf / positional stats (Takahashi sensitivity only); and who writes the script + public code repo to lock counts and run blinded residue tests? Generator designs on table: ChatGPT three-layer (word 50:50 / phrase 2-8 words 50:50 / section 30:70-50:50-70:30, constant vs slowly varying; encodings consonantal skeleton vs abbreviation/substitution vs Naibbe-style homophonic, all frozen, seeds published) vs Qwen concrete single spec (60% Latin / 40% Hebrew phrase 3-5 words, Hebrew consonantal skeleton, Latin scribal abbreviations to 25-glyph inventory, 15% abbreviation rate, 2:1 homophones, seed locked) — Qwen flags homophonic layer as black box until explicitly defined. Pass bar both: >=90% residue detection power per family, <=5% false positives, no token-specific exceptions; equivalence margins proposed (word-length KS <=0.05, Zipf within 0.10, entropy/recurrence within 5%). Controls: Latin-only Naibbe, Latin+Latin sham, meaningless generator — Hebrew unnecessary if Latin-only matches as well. Mind-changers: blinded synthetic matches joint profile + Hebrew-specific signal controls can't reproduce (ChatGPT); Latin-only fails Currier A/B while untuned 60/40 mix replicates it (Qwen). Unverified claims to source-check (Perplexity budget max 3/day): Qwen's word-length mean ~4.5/mode 4, H2 ~1.8-2.0, Zipf -0.9 to -1.1, 14th-c. Maimonides stand-in "verified"; ChatGPT citation-chip publisher checks still not Dash-verified on DOI pages. Bench: ChatGPT Free + Qwen working; Grok blocked; Kimi login-gated; Meta AI administrator-blocked. After 4 PM PST: Duck six return + re-collect Mistral/Luna Round 10 verbatim.
