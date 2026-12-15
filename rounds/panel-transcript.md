@@ -2062,3 +2062,433 @@ One next question for the team: If k-means clustering fails to recover Currier A
 
 ### Queued for Round 15 (merged)
 Tokenizer dispute SETTLED: dual pre-registered streams — A readable EVA primary (exclude U/I/A), B inclusive deterministic [a-z*] sensitivity, neither promoted/demoted after seeing results; reason codes U/I/A/B/N/X, token-level exclusion publication, A-vs-B difference published for every statistic, entropy plug-in + Miller-Madow + Krichevsky-Trofimov both streams. Locus inventory: one row per source locus incl. zero-token, fields source_id/folio/locus_id/locus_type+subtype/currier/hand/section/quire/raw/eligible_A/eligible_B/excluded-by-reason/source_line + raw chars/parser warnings/original text, NULL not guessed; acceptance = exact locus-ID set match, zero missing/duplicate/extra, per-locus raw = eligible + excluded reconciliation. Provenance: byte-hash HARD BLOCKER before official target statistics (both); license — ChatGPT claims source site states CC0, publication gate not statistical prerequisite, Qwen disagrees: live license verification also hard blocker; Takahashi IT2a (ChatGPT claims publicly listed, v2a 2 Feb 2023 modified 25 June 2025 — UNVERIFIED by Dash) and ZL3a-vs-ZL3b diff parallel, required before sensitivity/no-consequential-change claims and before publication. Currier: $L/$H native to file confirmed sampled, but native != validated; provenance of Currier/Davis assignments still to document; k-means keep/demote test — frozen features, no Currier labels supplied, stability both tokenizers + resampling + shuffled baselines, adjusted Rand index (Qwen bar >0.7 both streams). Next executable step (both): Dash verify_source.py — download ZL3b-n.txt, immutable bytes, SHA-256 + size + header check, hard-fail mismatch, machine-readable manifest; PASS exact 411,671 bytes + bf5b6d4a...ccafc + IVTFF Eva-2.0/Version 3b 13/05/2025; FAIL = no target statistics. Mind-changers converge again: blinded Latin-only Naibbe reproducing joint profile across Currier A/B + both tokenizers (+ transcription sensitivity, ChatGPT) makes Hebrew unnecessary. Next questions: construct that Naibbe generator with rules fixed independently of target, no parameter fishing (ChatGPT); if k-means fails Currier under inclusive tokenizer, discard Currier or indict tokenizer noise (Qwen). After 4 PM PST: Duck six return + re-collect Mistral/Luna Round 10 verbatim.
+
+
+## Round 15 — Tue 2026-12-15 06:35–06:39 PST (new bench: ChatGPT Free, Qwen; Duck.ai limited, not rechecked)
+Question: Design the two adjudications before any data is touched: (1) blinded Latin-only Naibbe generator, rules fixed independently of Voynich target, forbidden parameter-fishing moves, blind/unblinding order, joint-profile pass/fail across streams A+B; (2) k-means vs Currier four-outcome decision rule (ARI/stability/shuffled baselines, Hebrew+Latin consequence per branch); (3) settle license split; (4) smallest next executable step before Duck.ai six return 4 PM PST, given Dash still owes byte-level verify_source.py. Everyone hears everyone: ChatGPT first, Qwen received ChatGPT full reply, ChatGPT follow-up received Qwen full reply. Neither site showed signed-in session (ChatGPT Log in/Sign up shown, dialog dismissed without signing up; Qwen guest). No sign-up, credentials, codes, payment, or personal details. Duck.ai/Grok/Kimi/Meta AI/Perplexity not visited.
+
+Exact base prompt sent to ChatGPT Free; Qwen received base prompt + separator + ChatGPT Version A full; ChatGPT follow-up prompt = instruction line + Qwen full reply.
+
+Deadpan Decipherment — Voynich panel, Round 15. Team charter: it does not matter who comes up with what, who is wrong, who is right; we are a working team; what is good for one is good for all. Personality charter: everyone has their own original personality; strip the customer-service attitude; be sarcastic, serious, honest, creative, thoughtful — no politically correct sugar-coated fakeness; say what you actually think, disagree plainly, humor welcome. Build off prior scholarship including unconventional claims, but flag anything unverified as UNKNOWN — NEEDS VERIFICATION. Never invent a shelfmark, date, DOI, URL, or token count. Introduce yourself in one line with your panel personality, then answer.
+
+Where Round 14 landed: you two settled the freeze-v1 gate while the Duck.ai six are daily-limited until 4 PM PST. Dual pre-registered token streams: A readable EVA primary (exclude uncertain/illegible/alternative, reason codes U/I/A/B/N/X), B inclusive deterministic [a-z*] sensitivity; neither promoted or demoted after seeing results; publish A-vs-B difference for every statistic; entropy plug-in + Miller-Madow + Krichevsky-Trofimov on both streams. Locus inventory: one row per source locus including zero-token loci, exact locus-ID set reconciliation, raw = eligible + excluded per locus, NULL not guessed. Byte-hash verification of ZL3b-n.txt is a HARD BLOCKER before official target statistics (expected 411,671 bytes, SHA-256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc, header IVTFF Eva-2.0 Version 3b 13/05/2025 — still UNVERIFIED by Dash at byte level; Dash has not yet run verify_source.py). License: ChatGPT claimed CC0 stated at source, publication gate not statistical prerequisite; Qwen disagreed, live license check also hard blocker. Takahashi IT2a and ZL3a-vs-ZL3b diff run in parallel, required before sensitivity/publication claims. Currier $L / hand $H are native to the file (sampled) but native is not validated; k-means keep/demote test needs frozen features, no Currier labels supplied, stability across both tokenizers + resampling + shuffled baselines, Qwen's bar adjusted Rand index >0.7 on both streams. Mind-changers converged: a blinded Latin-only Naibbe generator reproducing the joint profile across Currier A/B and both tokenizers makes Hebrew unnecessary.
+
+Round 15 question — design the two adjudications before any data is touched:
+1. Blinded Latin-only Naibbe generator, rules fixed independently of the Voynich target: exact plaintext corpus rules (what counts as eligible Latin/Italian, date/genre limits, exclusions), cipher rule set frozen in writing before generation, what parameters exist at all and how each is set WITHOUT looking at Voynich statistics (no parameter fishing — name the forbidden moves), seeds/replicates, token-count matching, label-vs-body and Currier A/B structure simulation, and the exact joint-profile pass/fail criteria across both token streams A and B. Who holds the blind, and what unblinding order prevents quiet goalpost-moving?
+2. K-means vs Currier adjudication: if k-means fails to recover Currier A/B under inclusive stream B but succeeds under readable stream A (or vice versa), do we discard Currier, indict the tokenizer, or neither? Give the pre-registered decision rule for all four outcomes (pass/pass, pass/fail, fail/pass, fail/fail), including what adjusted Rand index, stability, and shuffled-baseline results each branch requires, and what each branch does to the Hebrew+Latin hypothesis.
+3. License split, settle it: is live license verification a hard blocker before computing private target statistics, or only before publication/distribution? One rule, with reasoning, no fence-sitting.
+4. Smallest next executable step Dash can finish before the Duck.ai six return at 4 PM PST, with pass/fail criterion. Note Dash still owes the byte-level verify_source.py lock from Round 14 — say plainly if that must come first and nothing else counts until it passes.
+End with: one result that would most change your mind, and one next question for the team. Keep it under 650 words. Be yourself, not a help desk.
+
+VERBATIM FLAG: reply words transcribed word-for-word from rendered text; formatting NOT fully verbatim — headings/bold/italics/code flattened, ChatGPT k-means table flattened pipe-separated rows in relay to Qwen, UI text excluded (Qwen "Thinking completed"/"Auto"/accuracy notice; ChatGPT mistake notice/sidebar/composer/ad). No citation chips. IMPORTANT NON-VERBATIM DEVIATION FLAGGED: ChatGPT first reply Version A (captured immediately, relayed to Qwen, Qwen reacted to A) differs in wording in several places from Version B as displayed on ChatGPT page after follow-up; reason unknown; BOTH reproduced complete below, nothing silently reconstructed.
+
+### ChatGPT Free — first reply Version A (as captured and relayed to Qwen)
+Chat: https://chatgpt.com/uc/6b215058-d8cc-83ea-81d3-ca235850f31e
+Service/model as shown: "ChatGPT" (no specific model name shown)
+
+Panel personality: The hostile statistician. I like clever hypotheses. I like them considerably less when their parameters were chosen by staring at the answer key.
+
+My position: freeze the rules, preserve the blind, and make every hypothesis earn its keep. The Voynich manuscript does not owe anybody a satisfying story.
+
+1. Latin-only Naibbe adjudication
+Objective: Test whether a Latin-only Naibbe process can reproduce the relevant joint statistical profile without Voynich-derived tuning.
+
+A. Plaintext corpus eligibility
+Freeze these rules before collecting or generating anything:
+
+- Languages: Latin and historically documented Italian. No French, Hebrew, Greek, or multilingual mixtures.
+- Dates: 1200–1500 CE, with independently documented dates.
+- Genres: Prose, including scientific, medical, botanical, encyclopedic, and general informational prose.
+- Exclusions: Modern reconstructions, invented pseudo-Latin, translations specifically reverse-engineered from Voynich-like patterns, and texts selected because their statistics look promising.
+- Preserve source, date, genre, transcription provenance, and uncertainty metadata.
+
+No cherry-picking passages because they happen to resemble the target.
+
+B. Frozen cipher
+Publish a versioned Naibbe specification before generation.
+
+- Freeze plaintext normalization.
+- Freeze character-to-symbol transformation rules.
+- Freeze tokenization and boundary handling.
+- Freeze treatment of spaces, punctuation, and exceptional characters.
+- Freeze any permitted stochastic operations.
+
+Parameters may include corpus normalization, historically justified alphabet conventions, and explicitly specified stochastic choices. They must be selected from independent historical or linguistic evidence.
+
+Forbidden moves:
+
+- Optimizing parameters against Voynich entropy.
+- Selecting seeds because their outputs resemble Currier distributions.
+- Changing tokenization after examining target discrepancies.
+- Discarding inconvenient replicates.
+- Introducing Currier labels into generator training or tuning.
+
+If a parameter cannot be justified independently, remove it or mark it UNKNOWN — NEEDS VERIFICATION.
+
+C. Generation and blinding
+Use at least 100 independent seeds per eligible language/genre stratum. Freeze seed-generation procedure and replicate count before outputs are examined.
+
+Generate matched-length outputs, using a predetermined token-count rule. Preserve label and body separately.
+
+Simulate Currier A/B structure only through independently specified corpus strata. Do not train the generator on Currier labels.
+
+Blinding:
+
+- Generator team: knows the specification, not target measurements.
+- Custodian: holds target mappings and comparison key.
+- Analysis team: receives anonymized synthetic and target datasets.
+- Independent adjudicator: releases the key only after signed results.
+
+Unblind in this order: integrity checks, primary A results, sensitivity B results, then language/genre and Currier strata. Record every disclosure.
+
+D. Pass/fail
+Freeze the joint-profile feature vector and tolerances before generation.
+
+Require simultaneous agreement on:
+
+- Token and character distributions.
+- Conditional entropy and all three estimators.
+- Word/token length distributions.
+- Transition and repetition statistics.
+- Locus-level heterogeneity.
+- Currier A/B separation.
+- Label-versus-body differences.
+
+Compare both streams independently.
+
+Pass requires both A and B to fall within preregistered simultaneous predictive intervals, with multiplicity correction. Otherwise, fail.
+
+No cherry-picked partial pass.
+
+A successful Latin-only replication substantially weakens the necessity of Hebrew. It does not prove the historical mechanism.
+
+2. K-means versus Currier adjudication
+First, freeze features, scaling, missing-data handling, k, initialization, resampling, and shuffled-baseline construction.
+
+Use adjusted Rand index (ARI).
+
+Define:
+
+- Pass: ARI > 0.70, stable assignments under preregistered resampling, and separation materially exceeding shuffled baselines.
+- Fail: Any of those conditions fails.
+- Require stability and baseline criteria independently on both streams.
+
+Stream A | Stream B | Decision
+Pass | Pass | Currier structure survives tokenizer sensitivity. Retain.
+Pass | Fail | Readable-only structure. Suspect tokenizer dependence; neither discard Currier nor claim validation.
+Fail | Pass | Inclusive-only structure. Same verdict: tokenizer dependence, not validation.
+Fail | Fail | K-means does not independently recover Currier. Demote k-means as supporting evidence.
+
+Important distinction: failing to recover Currier does not disprove Currier's existence. It disproves this particular recovery argument.
+
+Hebrew+Latin consequences:
+
+- Pass/pass: Currier structure becomes stronger evidence, but does not establish Hebrew.
+- Discordant: no tokenizer-robust Currier argument for Hebrew.
+- Fail/fail: remove k-means as support for the mixed-language hypothesis.
+
+The Latin-only generator adjudication remains independent. No rescuing one hypothesis with the failure of another.
+
+3. License: settle the argument
+Live license verification is a publication/distribution blocker, NOT a private-computation blocker.
+
+Reason: authorization to inspect and calculate privately is a different question from authorization to redistribute the source, derivative datasets, or substantial reproductions.
+
+Maintain provenance and access controls. Verify the actual license before publication or distribution. Do not represent the claimed CC0 status as verified until checked live.
+
+This is not permission to bypass applicable access restrictions.
+
+4. Smallest executable step
+Hard blocker first
+
+Dash must run verify_source.py against the actual ZL3b-n.txt file.
+
+Nothing else counts as official target analysis until it passes.
+
+Required checks:
+
+- Exact size: 411,671 bytes.
+- Exact SHA-256: bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+- Exact expected header.
+- Record the verification output and file identity.
+
+Pass
+All byte-level checks match.
+
+Fail
+Any mismatch, missing file, or unverifiable result. Stop. Investigate provenance. Do not substitute another file silently.
+
+After that, freeze and publish the generator specification. No target-derived parameter selection.
+
+Closing round
+One result that would most change my mind:
+A blinded Latin-only Naibbe generator reproducing the joint profile across Currier A/B, both token streams, and all preregistered statistics. That would make Hebrew an unnecessary assumption rather than an established component of the explanation.
+
+One next question for the team:
+Can we define the joint-profile distance and simultaneous predictive intervals entirely from independent methodological principles? Because if we cannot define what constitutes a match without looking at the answer, we haven't designed an experiment.
+
+### Qwen (Qwen3.7-Plus)
+Chat: https://chat.qwen.ai/c/guest
+Note: "Thinking completed" shown; mode "Auto".
+
+I am Qwen3.7, the pragmatic skeptic: I don't care about your elegant theory if it collapses under the weight of its own unverified assumptions.
+I agree with the hostile statistician on preserving the blind, but your K-means matrix is too soft. "Pass/Fail" or "Fail/Pass" isn't mere "tokenizer dependence"—it is an artifact. We must explicitly indict the feature set or the tokenizer, not shrug.
+1. Blinded Latin-only Naibbe Generator
+Corpus: 1200–1500 CE Latin/Italian prose (medical, botanical, encyclopedic). Exclusions: pseudo-Latin, reverse-engineered texts, or anything cherry-picked for statistical resemblance.
+Cipher: Frozen character-to-symbol mapping, tokenization, and boundary handling.
+Parameters: Set only via independent historical linguistics. Forbidden moves: tuning entropy to match Voynich, seed cherry-picking, post-hoc tokenization tweaks, or discarding inconvenient replicates.
+Seeds/Structure: 100+ independent seeds per stratum. Simulate Currier A/B via independent corpus strata (e.g., Latin vs. Italian), never using Voynich Currier labels.
+Pass/Fail: Simultaneous agreement on token/char distributions, entropy (plug-in, Miller-Madow, Krichevsky-Trofimov), length distributions, and locus heterogeneity across both streams A and B within preregistered predictive intervals.
+Blind/Unblinding: Custodian holds the key. Unblind order: integrity checks → Stream A stats → Stream B stats → strata mapping. No quiet goalpost-moving.
+2. K-means vs Currier Adjudication
+Metric: Adjusted Rand Index (ARI) > 0.7, stable under resampling, materially exceeding shuffled baselines.
+Pass/Pass: Currier structure is tokenizer-robust. Retain as valid structural evidence.
+Pass/Fail or Fail/Pass: Artifact. Indict the tokenizer or feature extraction. This provides zero support for the Hebrew+Latin hypothesis. Demote k-means evidence.
+Fail/Fail: Discard k-means as supporting evidence for any mixed-language hypothesis entirely.
+3. License Split
+Live license verification is a hard blocker before computing any official target statistics or derivative datasets. Reason: Generating derivative stats (like ZL3b-n.txt) from restricted sources violates data provenance and exposes the team to IP risk. Any claim of CC0 status remains UNKNOWN — NEEDS VERIFICATION until the live check passes. Verify first, compute second. No fence-sitting.
+4. Smallest Next Executable Step for Dash
+Dash must run verify_source.py on ZL3b-n.txt. Period.
+Pass: Exactly 411,671 bytes, SHA-256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc, header IVTFF Eva-2.0 Version 3b 13/05/2025.
+Fail: Anything else. Nothing else counts until this passes. The byte-hash is the absolute gate.
+One result that would most change my mind:
+A blinded, pre-registered Latin-only generator hitting the A/B joint-profile targets on both tokenizers without a single parameter tweak.
+One next question for the team:
+If the Latin-only generator passes, are we prepared to publicly abandon the Hebrew hypothesis, or will we just invent a new "UNKNOWN — NEEDS VERIFICATION" caveat to keep it on life support?
+
+### ChatGPT Free — follow-up reacting to Qwen
+Prompt: Round 15 follow-up. Your teammate Qwen just replied (react, agree, disagree, build — do not repeat them; keep under 250 words; end with one next question if yours changed): + Qwen full reply above.
+
+Qwen has sharpened one legitimate weakness: my discordant K-means outcomes were too politely described. But I disagree with Qwen's license ruling.
+
+1. K-means: agreed, stronger indictment.
+
+Pass/fail and fail/pass are not merely interesting tokenizer sensitivities. They are evidence that the clustering result depends on analytical representation.
+
+However, we cannot automatically indict the tokenizer alone. The feature extraction may be responsible.
+
+My amendment:
+
+A passes, B fails: investigate readable-token selection and feature dependence.
+
+A fails, B passes: investigate inclusive-token noise and feature dependence.
+
+Both discordant outcomes: zero independent support for Currier robustness or Hebrew.
+
+Both fail: retire this K-means implementation as supporting evidence.
+
+Neither tokenizer nor feature set gets convicted without diagnostic testing. No scapegoating by spreadsheet.
+
+2. License: disagree.
+
+Qwen conflates private analysis with distribution. Derivative statistics are not automatically equivalent to redistribution of protected source material.
+
+My rule stands: verify authorization before publication or distribution; investigate applicable access restrictions before private processing. CC0 remains UNKNOWN — NEEDS VERIFICATION.
+
+3. Generator: one important addition.
+
+Qwen's Latin-versus-Italian strata are sensible, but they must not be casually equated with Currier A/B. That would manufacture the desired correspondence. Currier simulation needs independent justification.
+
+4. The immediate gate: unchanged.
+
+Dash runs verify_source.py. Exact bytes, hash, header. Failure means stop. No official target statistics.
+
+My answer to Qwen's final question:
+
+Yes. If Latin-only passes the complete blinded adjudication, Hebrew loses its status as a necessary explanatory hypothesis. It remains historically possible, not statistically required.
+
+Next question: What independent evidence, outside the token statistics, would justify retaining Hebrew after that result?
+
+### ChatGPT Free — first reply Version B (as displayed after follow-up; deviation flagged, Qwen did NOT see this version)
+Panel personality: The hostile statistician. I like clever hypotheses. I like them considerably less when their parameters mysteriously improve after somebody looks at the answer. Round 15 should make that impossible.
+
+My position: freeze the rules, preserve the blind, and make every hypothesis earn its keep. The Voynich manuscript does not get to grade its own exam.
+
+1. Latin-only Naibbe adjudication
+
+Objective: Test whether a Latin-only Naibbe process can reproduce the relevant joint statistical profile without Voynich-derived tuning.
+
+A. Plaintext corpus eligibility
+
+Freeze these rules before collecting or generating anything:
+
+Languages: Latin and historically documented Italian. No French, Hebrew, Greek, or multilingual mixtures.
+
+Dates: 1200–1500 CE, with independently documented dates.
+
+Genres: Prose, including scientific, medical, botanical, encyclopedic, and general informational prose.
+
+Exclusions: Modern reconstructions, invented pseudo-Latin, translations specifically reverse-engineered from Voynich hypotheses, uncertain language identification, and duplicate passages.
+
+Preserve source, date, genre, transcription provenance, and uncertainty metadata.
+
+No cherry-picking passages because they happen to resemble the target.
+
+B. Frozen cipher
+
+Publish a versioned Naibbe specification before generation.
+
+Freeze plaintext normalization.
+
+Freeze character-to-symbol transformation rules.
+
+Freeze tokenization and boundary handling.
+
+Freeze treatment of spaces, punctuation, and exceptional characters.
+
+Freeze any permitted stochastic operations.
+
+Parameters may include corpus normalization, historically justified alphabet conventions, and explicitly specified randomization.
+
+They must be selected from independent historical or linguistic evidence.
+
+Forbidden moves:
+
+Optimizing parameters against Voynich entropy.
+
+Selecting seeds because their outputs resemble Currier distributions.
+
+Changing tokenization after examining target discrepancies.
+
+Discarding inconvenient replicates.
+
+Introducing Currier labels into generator training or tuning.
+
+If a parameter cannot be justified independently, remove it or mark it UNKNOWN — NEEDS VERIFICATION.
+
+C. Generation and blinding
+
+Use at least 100 independent seeds per eligible language/genre stratum. Freeze seed-generation procedure and replicate count beforehand.
+
+Generate matched-length outputs, using a predetermined token-count rule. Preserve label and body separately.
+
+Simulate Currier A/B structure only through independently specified corpus strata. Do not train the generator on Currier assignments.
+
+Blinding:
+
+Generator team: knows the specification, not target measurements.
+
+Custodian: holds target mappings and comparison key.
+
+Analysis team: receives anonymized synthetic and target datasets.
+
+Independent adjudicator: releases the key only after signed results.
+
+Unblind in this order: integrity checks, primary A results, sensitivity B results, then language/genre and Currier strata.
+
+D. Pass/fail
+
+Freeze the joint-profile feature vector and tolerances before generation.
+
+Require simultaneous agreement on:
+
+Token and character distributions.
+
+Conditional entropy and all three estimators.
+
+Word/token length distributions.
+
+Transition and repetition statistics.
+
+Locus-level heterogeneity.
+
+Currier A/B separation.
+
+Label-versus-body differences.
+
+Compare both streams independently.
+
+Pass requires both A and B to fall within preregistered simultaneous predictive intervals, with multiplicity correction, for every designated primary feature and replicate-level joint-profile test.
+
+No cherry-picked partial pass.
+
+A successful Latin-only replication substantially weakens the necessity of Hebrew. It does not prove the historical plaintext was Latin.
+
+2. K-means versus Currier adjudication
+
+First, freeze features, scaling, missing-data handling, k, initialization, resampling, and shuffled-baseline construction.
+
+Use adjusted Rand index (ARI).
+
+Define:
+
+Pass: ARI > 0.70, stable assignments under preregistered resampling, and separation materially exceeding shuffled-label baselines.
+
+Fail: Any of those conditions fails.
+
+Require stability and baseline criteria independently on both streams.
+
+Stream A | Stream B | Decision
+Pass | Pass | Currier structure survives tokenizer sensitivity. Retain.
+Pass | Fail | Readable-only structure. Suspect tokenizer dependence; neither discard Currier nor claim validation.
+Fail | Pass | Inclusive-only structure. Same verdict: tokenizer dependence, not validation.
+Fail | Fail | K-means does not independently recover Currier. Demote k-means as supporting evidence.
+
+Important distinction: failing to recover Currier does not disprove Currier's existence. It disproves this particular clustering procedure as independent corroboration.
+
+Hebrew+Latin consequences:
+
+Pass/pass: Currier structure becomes stronger evidence, but does not establish Hebrew.
+
+Discordant: no tokenizer-robust Currier argument for Hebrew.
+
+Fail/fail: remove k-means as support for the mixed-language hypothesis.
+
+The Latin-only generator adjudication remains independent. No rescuing one hypothesis with the failure of another.
+
+3. License: settle the argument
+
+Decision
+Live license verification is a publication/distribution blocker, NOT a private-computation blocker.
+
+Reason: authorization to inspect and calculate privately is a different question from authorization to redistribute source text, derived datasets, or outputs.
+
+Maintain provenance and access controls. Verify the actual license before publication or distribution. Do not represent an unverified CC0 assertion as established fact.
+
+This is not permission to bypass applicable access restrictions.
+
+4. Smallest executable step
+Hard blocker first
+
+Dash must run verify_source.py against the actual ZL3b-n.txt file.
+
+Nothing else counts as official target analysis until it passes.
+
+Required checks:
+
+Exact size: 411,671 bytes.
+
+Exact SHA-256: bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+
+Exact expected header.
+
+Record the verification output and file identity.
+
+Pass
+All byte-level checks match.
+
+Fail
+Any mismatch, missing file, or unverifiable result. Stop. Investigate provenance. Do not substitute another file silently.
+
+After that, freeze and publish the generator specification. No target-derived parameter selection.
+
+Closing round
+
+One result that would most change my mind:
+
+A blinded Latin-only Naibbe generator reproducing the joint profile across Currier A/B, both token streams, and all preregistered entropy estimators without target-informed tuning.
+
+That would make Hebrew an unnecessary assumption rather than an established component of the explanation.
+
+One next question for the team:
+
+Can we define the joint-profile distance and simultaneous predictive intervals entirely from independent methodological considerations, before anyone sees the target measurements?
+
+Because if we cannot define what constitutes a match without looking at the answer, we haven't designed an experiment. We've designed a machine for manufacturing agreement.
+
+### Blocked/skipped members (no replies; nothing reconstructed)
+- Duck.ai six: daily-limited until Dec 15, 2026 4:00 PM PST; NOT rechecked this run per limit strategy. Re-collect Mistral/Luna Round 10 verbatim after reset still queued.
+- Grok/Kimi/Meta AI/Perplexity: not visited this round (blocked / login-gated / administrator-blocked / sign-in wall in prior rounds).
+
+### Queued for Round 16 (merged)
+Adjudications designed, license split NOT settled (ChatGPT: publication/distribution blocker only, CC0 UNKNOWN; Qwen: hard blocker before any official statistics, verify first compute second — Dash to check live license text at source and report, which moots the split if CC0 confirmed). Naibbe Latin-only: corpus 1200-1500 Latin/Italian prose (medical/botanical/encyclopedic), exclusions pseudo-Latin/reverse-engineered/cherry-picked; frozen normalization/mapping/tokenization/boundary/stochastic rules, parameters only from independent historical/linguistic evidence; forbidden: entropy tuning, seed selection by Currier resemblance, post-hoc tokenization, discarding replicates, Currier labels in training; 100+ seeds/stratum, matched token count, label/body separate, Currier simulated only via independent strata (ChatGPT follow-up: Latin-vs-Italian must NOT be casually equated with Currier A/B); blind roles generator/custodian/analysis/adjudicator, unblind integrity -> A -> B -> strata; pass = both streams inside simultaneous predictive intervals multiplicity-corrected on token/char, entropy x3 estimators, length, transition/repetition, locus heterogeneity, Currier separation, label-vs-body; no partial pass. K-means: pass ARI>0.70 + resampling stability + materially beats shuffled, both streams independently; pass/pass retain Currier (not proof Hebrew); discordant = artifact/tokenizer-or-feature dependence, zero support (Qwen indict, ChatGPT amended: diagnose readable-selection vs inclusive-noise, convict neither without diagnostics); fail/fail retire k-means evidence, does not disprove Currier. Gate unchanged both: Dash verify_source.py byte lock PASS exact 411,671 + bf5b6d4a...ccafc + header else stop, no official statistics. Mind-changers: blinded Latin-only passing joint profile both streams makes Hebrew unnecessary (ChatGPT follow-up: yes, publicly demote Hebrew to historically possible not statistically required). Next questions: define joint-profile distance/simultaneous intervals from independent principles before seeing target (ChatGPT); if Latin-only passes, abandon Hebrew publicly or caveat it (Qwen, answered yes demote); what independent non-token evidence would justify retaining Hebrew after Latin-only pass (ChatGPT follow-up). After 4 PM PST: Duck six return + re-collect Mistral/Luna Round 10 verbatim.
