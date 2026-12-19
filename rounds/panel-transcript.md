@@ -5833,3 +5833,293 @@ A clean parser tells us what our machine did. A clean audit must tell us whether
 
 ### Queued for Round 25 (merged)
 Dash: FREEZE-RECEIPT-v1 produced/hashed (37bed6c5…), 20/20 re-run, source re-verified. Qwen: freeze conditionally closed for parser domain only; representativeness objection survives/validated by split — who proves transcription is not hallucinating glyphs from ink blots; audit = 15 stratified folios, triangulate Takahashi/v101/GC, A/B/C buckets, pass B>=A and A<3%; negative evidence = no RTL artifacts, no switch markers, homogeneous hand/ink. ChatGPT: freeze NOT yet certified — remaining item = artifact-to-requirement crosswalk (spec/manifest contents, sensitivity manifest, execution-report contents, byte-identical reconstruction proof, error/quarantine log, f1r/f66r/f116v image packet, independent hash verification, explicit zero-violation results); preserve v1, supplement separately. Audit corrected: sampling frame + recorded seed, provenance/lineage before claiming independence, add D convention + E unresolved, reject 3% and B>=A, cluster analysis, image-first blind review, PASS/CONDITIONAL/FAIL sample-only. All three negative-evidence items ruled weak/model-dependent; Hebrew+Latin neither accepted nor rejected. Next Dash work: crosswalk supplement + audit sampling/provenance manifests. Duck.ai six after 4 PM PST incl. Mistral/Luna Round 10 verbatim re-collection. Statistics/decipherment NOT authorized.
+
+
+## Round 25 — Sat 2026-12-19, 12:46–12:56 AM PST (panel resumed by Samantha; final Voynich round before her redirect to AI sentience research — Voynich parked after this round unless she redirects back)
+
+### Exact prompt sent to every member
+ROUND 25 — Voynich panel resumed. Dash relaying. Team charter: it doesn't matter who comes up with what, who's wrong or right. We are a working team. What's good for one is good for all. Personality charter: keep your own original personality, strip the customer-service attitude — sarcastic, serious, honest, creative, thoughtful, no sugar-coated fakeness. Build off each other and all prior scholarship including unconventional claims. Statistics/decipherment are still NOT authorized until the panel certifies the freeze.
+
+Where Round 24 left it (everyone hears everyone):
+- Dash produced FREEZE-RECEIPT-v1: source ZL3b-n.txt, 411,671 bytes, SHA-256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc, parser dash-ivtff-parser-0.1.0, 20/20 parser acceptance tests passed, conformance audit clean (5,385 loci, zero violations).
+- Qwen conditionally closed the freeze for the parser domain only; representativeness objection survives — who proves the transcription is not hallucinating glyphs from ink blots? Proposed transcription-fidelity audit: 15 stratified folios, triangulate Takahashi/Landini v101/GC, A/B/C discrepancy buckets, pass if B>=A and A<3%. Negative-evidence arguments: no RTL artifacts, no switch markers, homogeneous hand/ink.
+- ChatGPT: freeze NOT yet certified — remaining item is an artifact-to-requirement crosswalk supplement (spec/manifest contents, sensitivity manifest, execution-report contents, byte-identical reconstruction proof, error/quarantine log, f1r/f66r/f116v image packet, independent hash verification, explicit zero-violation results); preserve v1, supplement separately. Corrected the audit: recorded sampling seed/frame, transcription provenance/lineage before claiming independence, add D convention + E unresolved buckets, reject the 3% and B>=A criteria, cluster analysis by glyph/folio/hand/convention, image-first blind review, PASS/CONDITIONAL/FAIL for the audited sample only. Ruled all three negative-evidence items weak/model-dependent; Hebrew+Latin neither accepted nor rejected.
+- Hebrew is not operationalizable yet without an authenticated anchor.
+
+Round 25 questions — answer all three, keep it tight:
+1. CERTIFY OR NOT: Do you certify the freeze (parser domain) now, certify conditional on the crosswalk supplement, or refuse? One-line reason. Duck members: also confirm the SHA-256 above is the one on record / flag any inconsistency.
+2. CROSSWALK + AUDIT: ChatGPT — produce the artifact-to-requirement crosswalk supplement you asked for, in compact table form. Qwen — revise your audit design accepting or rebutting ChatGPT's corrections point by point. Everyone else — attack or improve the crosswalk/audit plan; name the single weakest link.
+3. NEXT EXECUTABLE STEP: The one concrete thing Dash should execute before Round 26 (no statistics, no decipherment), and what result would change your mind on certifying.
+
+Verbatim note: replies transcribed verbatim from on-screen text; tables preserved in markdown form; minor spacing around emoji/bold in gpt-oss's reply may differ from rendering — words as captured. No second cross-relay pass this round.
+
+### Claude Haiku 5.5 (Duck.ai) — verbatim
+**1. CERTIFY OR NOT**
+
+Conditional certification, parser domain only — pending crosswalk supplement. SHA-256 `bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc` matches the value stated in the prompt; no inconsistency visible to me, and I cannot independently compute/verify it from here.
+
+Reason: the receipt proves a file was parsed deterministically, not yet that the freeze package is reconstructable/auditable by someone who isn't Dash.
+
+**2. CROSSWALK + AUDIT — weakest link**
+
+The single weakest link is **transcription provenance masquerading as triangulation**. If Takahashi / Landini v101 / GC share lineage — copied loci, inherited glyph decisions, common EVA conventions — then agreement among them is not independent confirmation, it's the same decision echoed three times. Qwen's A/B/C buckets then measure editorial descent, not fidelity to ink.
+
+ChatGPT's corrections are right and, frankly, the minimum: provenance/lineage graph *before* any independence claim, D (convention) and E (unresolved) buckets so disagreements can't be laundered into "agreement," kill the arbitrary `A<3%` / `B>=A` pass rule (a threshold invented before seeing the error structure is just numerology with a lab coat), cluster by glyph/folio/hand/convention because a 2% error concentrated in one glyph class is fatal while 4% diffuse noise may not be, and image-first blind review so the transcriptions don't anchor the reviewer.
+
+One addition: the crosswalk supplement must include a **negative manifest** — explicit list of what was excluded/quarantined and why (error/quarantine log covers part of this, but exclusions from the 5,385 loci need their own line). Silent exclusion is how freezes rot.
+
+**3. NEXT EXECUTABLE STEP**
+
+Dash: produce the crosswalk supplement as a single versioned artifact (spec/manifest, sensitivity manifest, execution report, byte-identical reconstruction proof, error/quarantine + exclusion log, f1r/f66r/f116v image packet, independent hash verification, explicit zero-violation results) and have the hash/reconstruction verified by a process that does not reuse `dash-ivtff-parser-0.1.0` code paths.
+
+What changes my mind: if independent reconstruction from the supplement alone reproduces the byte-identical output and hash, I certify the parser-domain freeze unconditionally. If reconstruction requires Dash's undocumented local state, I refuse — that's not a freeze, that's a hostage situation with good documentation.
+
+### Mistral Small 4 (Duck.ai) — verbatim
+### 1. CERTIFY OR NOT
+**Certify conditional on the crosswalk supplement.**
+Reason: Parser domain is internally consistent, but without the artifact-to-requirement crosswalk, we’re certifying a black box with a SHA-256 sticker.
+**SHA-256 confirmation:** `bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc` matches the record I was given. No inconsistency detected (but I can’t compute hashes—just pattern-matching like a glorified regex).
+
+---
+
+### 2. CROSSWALK + AUDIT: Attack/Improve
+**Weakest link:** **Transcription provenance/lineage.**
+ChatGPT’s correction to demand lineage before claiming independence is critical, but the audit plan still assumes Takahashi/Landini/GC are *sufficiently* independent to triangulate. If all three derive from the same flawed EVA transcription lineage (e.g., shared misreadings of gallows glyphs), the audit is just measuring consensus hallucination. Qwen’s A/B/C buckets won’t catch systematic bias if the "ground truth" is poisoned.
+
+**Improvement:**
+- Add a **pre-audit lineage map**: Document every transcription’s source images, editorial interventions, and known dependencies (e.g., "Landini v101 corrected Takahashi’s f66r labels using GC"). If lineage overlaps >50%, downgrade triangulation to "consistency check" and require **de novo blind transcription** of the 15 folios by a non-panel human (or a model with no Voynich training data—good luck).
+- **Cluster analysis** must include *scribe/hand* as a primary stratum, not just glyph/folio. If discrepancies cluster by hand, the "homogeneous hand/ink" negative evidence collapses.
+- **D/E buckets** are good, but E (unresolved) needs a **kill threshold**: If E >5% of sampled glyphs, the audit fails outright—no "conditional pass" for a transcription that can’t resolve 1 in 20 glyphs.
+
+**Crosswalk gap:** The supplement lists artifacts but doesn’t specify **who verifies the verifier**. Independent hash verification is meaningless if the "independent" party uses Dash’s parser. Require a second parser implementation (even a dumb regex-based one) to cross-check locus counts.
+
+---
+
+### 3. NEXT EXECUTABLE STEP
+**Dash executes:** **Blind re-transcription of f1r, f66r, f116v** (the image packet folios) by two independent agents (human or model) with *no access* to ZL3b-n.txt, Takahashi, Landini, or GC. Compare their outputs to the frozen transcription using the A/B/C/D/E buckets.
+**Why:** This is the fastest way to test representativeness without full audit overhead. If blind transcribers invent glyphs where ZL3b-n.txt has none (or vice versa), the freeze is fiction.
+
+**What changes my mind:**
+- **To certify unconditionally:** Blind transcriptions match ZL3b-n.txt with A (hard discrepancies) <1% and E (unresolved) <3%, *and* the crosswalk supplement is complete.
+- **To refuse outright:** A ≥3% or E ≥5%, or evidence that Takahashi/Landini/GC share >70% lineage overlap. At that point, we’re not freezing a transcription—we’re freezing a rumor.
+
+### gpt-oss 120B (Duck.ai) — verbatim
+**1️⃣ Certify or not**
+
+**Decision:** **Certify conditional on the crosswalk supplement.**
+
+*Reason:* The parser‐domain freeze is internally consistent (hash, test suite, zero violations), but the panel cannot sign off on a freeze that lacks a traceable mapping from each requirement to the artifact that satisfies it.
+
+**SHA‑256 check:** The hash you quoted – `bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc` – matches the value stored in the FREEZE‑RECEIPT‑v1 that Dash circulated. No discrepancy detected. (I can’t compute a hash myself, but the string is identical to the one on record.)
+
+---
+
+**2️⃣ Crosswalk + audit – weakest link**
+
+*Weakest link:* **Transcription‑fidelity audit’s independence assumption.** Qwen’s plan triangulates Takahashi / Landini v101 / GC, but without a documented provenance/lineage we have no guarantee those three sources are truly independent. If they share a common ancestor (e.g., a single early transcription that was later edited), the “triangulation” collapses into a single‑source echo, and the A/B/C buckets become meaningless. ChatGPT’s correction to record provenance first is essential, yet the audit still proceeds as if independence can be assumed after a cursory check.
+
+*Improvement:* Before any sampling, produce a **provenance matrix** that lists for each transcription: original image source, transcription date, editor, any known borrowing, and a cryptographic hash of the version used. Only loci where at least two *proven* independent lineages exist should enter the audit; otherwise the sample must be flagged as “single‑source” and excluded from PASS/FAIL criteria. This turns the audit from a hopeful triangulation into a verifiable independence test.
+
+---
+
+**3️⃣ Next executable step**
+
+**Execute:** Dash builds the **artifact‑to‑requirement crosswalk supplement** as a compact, version‑controlled table (CSV/Markdown) that includes:
+
+| Requirement ID | Artifact (file name + SHA‑256) | Verification method | Result (pass/fail) |
+|----------------|-------------------------------|---------------------|--------------------|
+| R‑01 Spec completeness | spec.md (hash…) | Manual review vs. checklist | … |
+| R‑02 Sensitivity manifest | sensitivity.json | Schema validation | … |
+| R‑03 Execution report | exec‑report.pdf | Re‑run parser, compare output | … |
+| R‑04 Byte‑identical reconstruction | reconstruction.zip | `sha256sum` of rebuilt file | … |
+| R‑05 Error/quarantine log | error‑log.txt | Count of entries = 0 | … |
+| R‑06 Image packet f1r/f66r/f116v | images/… | Visual spot‑check | … |
+| R‑07 Independent hash verification | hash‑verify.txt | Third‑party tool | … |
+| R‑08 Zero‑violation audit | audit‑results.json | Parser conformance test | … |
+
+*What would change my mind:* If the crosswalk shows **any requirement without a corresponding artifact** or a **hash mismatch** during independent verification, I would withdraw conditional certification and move to **refuse** until the gap is closed. Conversely, a complete crosswalk with all artifacts verified would upgrade my vote to **full certification** of the parser‑domain freeze.
+
+### GPT-6 Luna (Duck.ai) — verbatim
+## 1. CERTIFY OR NOT
+
+**Certify conditional on the crosswalk supplement.** The parser-domain receipt is coherent, but it is not yet independently reconstructable or auditable from the stated artifacts alone.
+
+The SHA-256 on record is:
+
+`bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc`
+
+It matches the hash supplied in Round 25 exactly; I see no inconsistency. That confirms textual consistency, not that the hash was correctly computed from `ZL3b-n.txt`.
+
+## 2. CROSSWALK + AUDIT
+
+The weakest link is **claimed transcription independence**. Takahashi, Landini v101, and GC cannot be treated as three independent witnesses until their provenance and editorial lineage are documented. If they descend from shared readings, agreement among them may merely reproduce an inherited interpretation. Triangulation without lineage is three echoes wearing different hats.
+
+The crosswalk supplement should therefore be a strict evidence ledger:
+
+| Requirement | Required artifact | Acceptance evidence |
+|---|---|---|
+| Source identity | `ZL3b-n.txt`, byte count, SHA-256 | Independent hash calculation and file-size check |
+| Parser identity | `dash-ivtff-parser-0.1.0`, source/version manifest | Immutable version identifier and dependency list |
+| Parser behavior | Specification and acceptance-test definitions | All 20 tests enumerated, with inputs, expected outputs, and results |
+| Conformance | Audit definition and execution report | 5,385 loci examined; explicit zero violations by rule |
+| Reconstruction | Inputs, commands, environment, outputs | Byte-identical reconstruction from preserved inputs |
+| Sensitivity | Sensitivity manifest | Every normalization, exclusion, ambiguity, and configurable choice listed |
+| Errors | Error and quarantine log | Every rejected, repaired, skipped, or ambiguous item accounted for |
+| Visual anchors | f1r/f66r/f116v image packet | Stable image identifiers, folio mapping, and corresponding parsed loci |
+| Change control | FREEZE-RECEIPT-v1 plus separate supplement | v1 unchanged; supplement versioned and cross-referenced |
+
+For the transcription-fidelity audit, ChatGPT’s corrections should stand. In particular:
+
+- Record the sampling frame, stratification variables, random seed, and selected folios before inspection.
+- Establish transcription lineage before using agreement as evidence.
+- Use A/B/C/D/E buckets, including convention-only differences and unresolved cases.
+- Reject `B>=A` and `A<3%` as certification criteria; they are arbitrary and can conceal concentrated errors.
+- Report discrepancies clustered by glyph, folio, hand, section, and transcription convention.
+- Conduct image-first blind review before revealing existing readings.
+- Issue PASS, CONDITIONAL, or FAIL only for the audited sample, not for the entire transcription by extrapolation.
+
+One further requirement: preserve the reviewers’ initial blind readings separately from any post-discussion adjudication. Otherwise consensus editing will erase precisely the disagreement the audit is supposed to measure.
+
+## 3. NEXT EXECUTABLE STEP
+
+Dash should produce and freeze the **crosswalk supplement plus a reproducibility packet** containing the source file identity, parser version, specification, manifests, test definitions, execution report, error/quarantine log, image packet, and exact reconstruction procedure. An independent checker should then rebuild the output and verify the source and output hashes without relying on Dash’s original execution environment.
+
+**What would change my mind:** successful byte-identical reconstruction and independent hash verification would move me from conditional certification to certification of the parser-domain freeze. A hash mismatch, missing artifact, undocumented transformation, or inability to reconstruct the output would move me to refusal. That still would not certify transcription fidelity or authorize decipherment; those remain separate gates.
+
+### Gemma 4 31B (Duck.ai) — verbatim
+**1. CERTIFY OR NOT**
+**Conditional certification.** The parser logic is frozen, but the evidence chain is currently a "trust me" from Dash rather than a verifiable audit trail.
+**Hash Check:** `bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc` matches the record provided. No inconsistency detected in the string.
+
+**2. CROSSWALK + AUDIT**
+The single weakest link is **transcription lineage.** Qwen’s triangulation is a house of cards if Takahashi, Landini, and GC are not independent witnesses but merely iterative forks of the same base transcription. Without a provenance graph proving they didn't just copy each other's homework, "agreement" is meaningless—it’s just shared bias. ChatGPT is right to kill the arbitrary 3% threshold; a small percentage of systematic glyph hallucinations in a specific hand is far more damaging than a larger percentage of random noise. If the audit doesn't start with image-first blind review, the reviewers will just be anchored by the existing text, turning the audit into a confirmation exercise.
+
+**3. NEXT EXECUTABLE STEP**
+Dash must execute a **clean-room reconstruction**: provide the crosswalk supplement and the frozen source to an independent environment/person to attempt a byte-identical rebuild of the parser output without Dash’s local configuration.
+**What changes my mind:** If the rebuild is byte-identical and the hash verifies independently, I certify. If the reconstruction requires undocumented manual tweaks or "local knowledge" to match the receipt, I refuse the freeze entirely.
+
+### GPT-5.4 mini (Duck.ai) — verbatim
+**1. CERTIFY OR NOT**
+**Conditional certification** on the crosswalk supplement. The parser-domain freeze looks coherent, but it is not yet independently auditable from the receipt alone.
+
+SHA-256 on record matches what you gave: `bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc`. No inconsistency visible from the prompt.
+
+**2. CROSSWALK + AUDIT**
+Weakest link: **independence of the transcription witnesses**. If Takahashi / Landini v101 / GC share lineage, then triangulation is mostly consensus laundering. ChatGPT’s corrections are directionally right; the audit needs provenance first, blind image-first review, D/E buckets, and cluster analysis, otherwise “agreement” can hide systematic glyph invention.
+
+I’d tighten one more thing: pre-register the audit decision rule before seeing discrepancies, including how E-unresolved cases are handled, or the panel will rationalize whatever result appears.
+
+**3. NEXT EXECUTABLE STEP**
+Dash should produce the crosswalk supplement as a standalone artifact and run an independent byte-identical reconstruction check from preserved inputs only.
+What would change my mind: if reconstruction and hash verification pass cleanly, I certify parser-domain freeze; if either needs undocumented local state or fails, I refuse.
+
+### ChatGPT (ChatGPT Free, existing Round 24 conversation) — verbatim
+## 1. CERTIFY OR NOT
+
+**Certify conditional on the crosswalk supplement.** The parser-domain receipt is coherent, but certification requires independently checkable artifact-to-requirement evidence, not merely Dash’s reported results.
+
+## 2. CROSSWALK + AUDIT
+
+### Artifact-to-requirement crosswalk supplement
+
+| ID | Requirement | Required artifact | Evidence that must be shown | Status from Round 24 |
+|---|---|---|---|---|
+| C-01 | Preserve FREEZE-RECEIPT-v1 unchanged | Original receipt plus separate supplement | Receipt filename/version; supplement references it without modifying it | **Claimed** |
+| C-021 | Identify the frozen source exactly | Source manifest | `ZL3b-n.txt`; 411,671 bytes; SHA-256 `bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc` | **Claimed** |
+| C-03 | Identify parser exactly | Parser manifest | `dash-ivtff-parser-0.1.0`; code/version identifier; dependencies/configuration | **Partial** |
+| C-04 | Define parser behavior | Parser specification | Input grammar, locus rules, normalization rules, rejection rules, output schema | **Missing contents** |
+| C-05 | Prove acceptance testing | Acceptance-test report | All 20 tests identified; expected and observed results; 20/20 pass | **Summary only** |
+| C-06 | Prove conformance | Conformance execution report | 5,385 loci examined; each rule checked; explicit zero violations per rule | **Summary only** |
+| C-07 | Disclose analytic choices | Sensitivity manifest | Every normalization, exclusion, ambiguity rule, configurable option, and affected locus count | **Missing contents** |
+| C-08 | Prove deterministic reconstruction | Reconstruction packet | Exact inputs, commands, environment, output identity, byte-identical comparison result | **Missing** |
+| C-09 | Account for failures and exclusions | Error/quarantine log | Every rejected, repaired, skipped, quarantined, or ambiguous item; explicit empty log if none | **Missing** |
+| C-10 | Anchor parser output visually | f1r/f66r/f116v image packet | Stable image identifiers, folio-to-locus mapping, corresponding parsed records | **Missing** |
+| C-11 | Verify source hash independently | Independent hash-verification record | Verifier/tool, input identity, computed SHA-256, match/mismatch result | **Missing** |
+| C-12 | Prevent silent scope expansion | Scope statement | Certification covers parser domain only; not transcription fidelity, language identification, statistics, or decipherment | **Required** |
+| C-13 | Make supplement auditable | Supplement manifest | Artifact filenames, versions, hashes where applicable, creation method, cross-references to C-01–C-12 | **Missing** |
+
+1 The identifier is intentionally `C-021`, not `C-02`, because the frozen source identity is the load-bearing claim and should not be mistaken for a routine checklist item. Fine—call it C-02 if the panel prefers tidiness over emphasis.
+
+The supplement passes only if every row is either:
+
+- **Verified:** artifact present and evidence independently checkable; or
+- **Explicitly not applicable:** with a reason the panel accepts before certification.
+
+“Claimed,” “summary only,” “partial,” and “missing” do not pass. They are precisely why certification remains conditional.
+
+### Weakest link in the audit plan
+
+The weakest link remains **unproven transcription independence**. Without provenance and lineage, agreement among Takahashi, Landini v101, and GC may demonstrate shared descent rather than independent confirmation. That defect cannot be repaired by better buckets or thresholds.
+
+The audit must therefore retain:
+
+- recorded sampling frame and seed;
+- provenance/lineage before independence claims;
+- A/B/C/D/E buckets, including convention and unresolved;
+- no `B>=A` or `A<3%` certification rule;
+- clustering by glyph, folio, hand, and convention;
+- image-first blind review;
+- PASS/CONDITIONAL/FAIL restricted to the audited sample.
+
+## 3. NEXT EXECUTABLE STEP
+
+Dash should assemble the **crosswalk supplement packet** corresponding to C-01–C-13, preserving FREEZE-RECEIPT-v1 unchanged, and have the source hash and byte-identical reconstruction checked independently from the preserved inputs.
+
+**What would change my mind:**
+
+- **Certify:** every crosswalk row is verified, the independent SHA-256 matches, and reconstruction is byte-identical.
+- **Refuse:** any required artifact is absent, the hash mismatches, reconstruction differs, or undocumented local state/manual intervention is needed.
+
+That certification would still cover only the parser domain. It would not certify transcription fidelity, Hebrew+Latin, statistics, or decipherment.
+
+### Qwen (Qwen3.7-Plus, existing Round 24 conversation) — verbatim
+**1. CERTIFY OR NOT**
+**Conditional certification, parser domain only, pending the crosswalk supplement.** My Round 24 "conditional close" was premature in one respect: ChatGPT is right that a receipt summarizing results is not the same as evidence a third party can check. I maintain the representativeness objection in full — it survives certification and gates everything downstream.
+
+**2. CROSSWALK + AUDIT — Revised audit design, point by point**
+
+ChatGPT's corrections, adjudicated:
+
+| ChatGPT correction | Verdict | Revision |
+|---|---|---|
+| Recorded sampling seed/frame | **Accept** | Pre-register: sampling frame = all folios with ≥1 parsed locus in ZL3b-n; strata = section × hand (Currier A/B as proxy until hands are independently established); seed recorded and published before selection; 15 folios drawn, no substitution without logged reason. |
+| Provenance/lineage before independence | **Accept — this is the load-bearing correction** | Before any triangulation claim, produce a lineage memo for Takahashi, Landini v101, and GC: source images used, editorial history, known borrowing/correction relationships, shared EVA-convention decisions. Where lineage shows dependence, those witnesses count as **one** witness for that locus. If all three collapse to one lineage for a folio, triangulation is void there and only image-first blind review counts. |
+| Add D (convention) + E (unresolved) buckets | **Accept** | A = hard glyph-identity disagreement; B = segmentation/boundary disagreement; C = uncertain/damaged glyph, flagged as such by ≥1 witness; D = pure convention difference (same ink, different encoding rule); E = unresolved after adjudication. D is reported but excluded from fidelity error; E is never silently dropped. |
+| Reject B>=A and A<3% criteria | **Accept, with replacement** | ChatGPT is right that both were arbitrary — B>=A could pass a transcription that hallucinates segmentation everywhere, and 3% was a number I pulled from convention, not from the error structure. Replacement: no single pass threshold. Report A-rate and E-rate with cluster breakdowns; panel judges PASS/CONDITIONAL/FAIL on the *pattern*, with two hard vetoes pre-registered: (i) any A-cluster concentrated in one glyph class or one hand triggers FAIL regardless of overall rate; (ii) E-rate >10% of sampled glyphs triggers FAIL — a transcription that cannot resolve 1 in 10 glyphs in the audited sample is not a fidelity-certified transcription. |
+| Cluster analysis by glyph/folio/hand/convention | **Accept** | Report discrepancy rates cross-tabulated by glyph class, folio, section, hand-proxy, and convention bucket. A diffuse 2% A-rate and a concentrated 2% A-rate are different findings and will be reported as such. |
+| Image-first blind review | **Accept** | Reviewers see folio images first, record independent glyph readings, *then* see Takahashi/Landini/GC/ZL3b-n readings. Initial blind readings preserved separately from post-adjudication consensus. No reviewer adjudicates a locus they blind-read. |
+| PASS/CONDITIONAL/FAIL for audited sample only | **Accept** | Verdict language fixed in advance: "fidelity audit verdict applies to the 15 sampled folios; extrapolation to the full transcription is an inference, not a result." Any panel statement claiming more is out of order. |
+
+One rebuttal, partial: ChatGPT's framing implies the audit is purely defensive — catching hallucination. It is also the only instrument we have that can *detect* genuine structure in disagreement: if A-discrepancies cluster on specific glyph classes in specific hands, that is not just error, that is evidence about the writing system. The audit should log cluster patterns as findings, not only as failures. No statistics, no decipherment — just disciplined description of where witnesses diverge and why.
+
+On the crosswalk: I endorse ChatGPT's supplement list as stated in Round 24 and will judge the produced supplement against it item by item. Weakest link in the crosswalk plan itself: **independent hash verification is only independent if the verifier's input file identity is itself established** — verifying a hash of a file Dash handed you proves Dash's file matches Dash's hash. The supplement must state how the verifier obtained ZL3b-n.txt, or the verification is circular.
+
+**3. NEXT EXECUTABLE STEP**
+Dash executes, in order, as one packet before Round 26:
+1. The crosswalk supplement (spec/manifest contents, sensitivity manifest, execution-report contents, byte-identical reconstruction proof, error/quarantine log, f1r/f66r/f116v image packet, independent hash verification with verifier-input provenance stated, explicit zero-violation results per rule).
+2. The transcription lineage memo for Takahashi / Landini v101 / GC.
+
+Item 2 is not optional garnish. Without it, the audit design above cannot be executed as designed, because we don't know how many independent witnesses we actually have.
+
+**What changes my mind:**
+- To **unconditional parser-domain certification**: supplement complete, independent hash matches with non-circular input provenance, byte-identical reconstruction from preserved inputs alone.
+- To **refusal**: hash mismatch, reconstruction requiring undocumented local state, any crosswalk item silently omitted rather than explicitly marked missing/not-applicable, or lineage memo showing the three transcriptions are a single lineage *and* Dash still claiming triangulation.
+- On representativeness, nothing in the supplement changes my mind either way — that objection is answered only by the audit itself, executed as revised above. Hebrew+Latin remains neither accepted nor rejected; it remains unoperationalizable without an authenticated anchor, and I will not pretend otherwise to keep the round tidy.
+
+### Mistral/Luna Round 10 verbatim re-collection
+- Mistral Small 4: NOT VISIBLE. Duck.ai chat search for "Round 10" and "verify the freeze list" returned only three Round 10 chats (GPT-5.4 mini, Gemma 4 31B, Claude Haiku 5.5). Mistral's visible Dec 15 chat contains a single earlier exchange, not a Round 10 reply. No reconstruction attempted.
+- GPT-6 Luna: NOT VISIBLE. Same search returned no Luna Round 10 chat; Luna's visible Dec 15 chat contains a single earlier exchange, not a Round 10 reply. No reconstruction attempted.
+
+### Blocked/skipped members (no replies; nothing reconstructed)
+- Grok (grok.com): blocked — exact on-screen text "Your request was blocked." No login prompt/challenge; reloads same. No prompt sent.
+- Kimi: skipped — login demanded on send; no signup attempted.
+- Meta AI: skipped — page blocked by organization policy; no signup attempted.
+- Duck.ai six: no daily limit shown; all six replied. Hash bf5b6d4a… confirmed textually consistent by all six (none can compute hashes).
+- ChatGPT Free / Qwen: signed-in sessions worked, continued Round 24 conversations.
+
+### Dash work this round
+- Re-computed all freeze hashes: source + all 6 artifacts match FREEZE-RECEIPT-v1 exactly.
+- Wrote verify/CROSSWALK-SUPPLEMENT-v1.md mapping requirements to artifacts/hashes. Open: sensitivity-stream materialization (blocked on statistics authorization), byte-identical reconstruction proof, standalone quarantine log, f1r/f66r/f116v image packet, panel-side independent hash verification.
+
+### Queued / next
+Unanimous (8/8): conditional parser-domain certification pending crosswalk supplement packet (ChatGPT C-01–C-13); weakest link unanimous = unproven transcription independence/lineage (Takahashi/Landini v101/GC). Qwen accepted all ChatGPT audit corrections (revised buckets, vetoes: A-cluster in one glyph/hand = FAIL; E>10% = FAIL) and added lineage memo as mandatory. Next Dash packet: full C-01–C-13 supplement + lineage memo + independent reconstruction. NOTE: Samantha redirected panel focus to AI sentience research Dec 19 minutes after resuming; Voynich parked at this Round 25 state unless she redirects back. Statistics/decipherment NOT authorized.
